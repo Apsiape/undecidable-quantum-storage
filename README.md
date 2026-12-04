@@ -1,6 +1,6 @@
 # Undecidable quantum storage: no algorithm can tell from the noise rate whether a fixed circuit remembers
 
-Seth Douglas and Nidhal Mghirbi. Preprint, version 3.2.0, December 2026. [Archive DOI](https://doi.org/10.5281/zenodo.24254845) (all versions); version 3.1.0: [10.5281/zenodo.24431439](https://doi.org/10.5281/zenodo.24431439); version 3.0.0: [10.5281/zenodo.24354983](https://doi.org/10.5281/zenodo.24354983); version 2.2.0: [10.5281/zenodo.24350319](https://doi.org/10.5281/zenodo.24350319); version 2.1.0: [10.5281/zenodo.24289384](https://doi.org/10.5281/zenodo.24289384); version 2.0.0: [10.5281/zenodo.24269020](https://doi.org/10.5281/zenodo.24269020); version 1.0.0: [10.5281/zenodo.24254846](https://doi.org/10.5281/zenodo.24254846)
+Seth Douglas and Nidhal Mghirbi. Preprint, version 3.2.0, December 2026. [Archive DOI](https://doi.org/10.5281/zenodo.24254845) (all versions); version 3.2.0: [10.5281/zenodo.24804804](https://doi.org/10.5281/zenodo.24804804); version 3.1.0: [10.5281/zenodo.24431439](https://doi.org/10.5281/zenodo.24431439); version 3.0.0: [10.5281/zenodo.24354983](https://doi.org/10.5281/zenodo.24354983); version 2.2.0: [10.5281/zenodo.24350319](https://doi.org/10.5281/zenodo.24350319); version 2.1.0: [10.5281/zenodo.24289384](https://doi.org/10.5281/zenodo.24289384); version 2.0.0: [10.5281/zenodo.24269020](https://doi.org/10.5281/zenodo.24269020); version 1.0.0: [10.5281/zenodo.24254846](https://doi.org/10.5281/zenodo.24254846)
 
 Version 3.1.0 is also [arXiv:2611.29134](https://arxiv.org/abs/2611.29134).
 
