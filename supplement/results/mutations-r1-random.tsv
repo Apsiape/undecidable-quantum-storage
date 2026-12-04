@@ -1,0 +1,2049 @@
+pc	k	old	v	description	local	whole
+27351	op	SEEK	FLAGS	seeded		
+37066	move	0	2	seeded		
+13174	op	SEEK	FLAGS	seeded		
+13038	immediate	153	83	seeded		
+24901	dest	7	2	seeded	set 24900..24901 trial 0 stationary dispatch.decode.constant	
+37463	dest	5	2	seeded	sub 37450..37465 trial 0 stationary compact.repetition.step	plan-45 / body offset 73
+28984	immediate	569	230	seeded	word 28980..28985 trial 0 head slot 230 vs 569	represented PUBLISH / body offset 115
+40358	a	4	5	seeded	sub 40355..40370 trial 0 stationary subtract.complement	
+13176	next	13177	30742	seeded	capture 13176..13177 trial 0 exit 30742 vs 13178	plan-0 / body offset 4
+22409	immediate	506	546	seeded	set 22409..22410 trial 0 head slot 546 vs 506	
+41132	dest	4	6	seeded	word 41131..41136 trial 1 stationary compact.packet.test	
+39062	move	0	2	seeded		
+40001	a	4	1	seeded	word 39996..40001 trial 1 stationary compact.packet.test	
+38001	op	PASS	PUBLISH	seeded		
+36004	move	0	2	seeded		
+38364	immediate	471	493	seeded	word 38362..38365 trial 0 head slot 493 vs 471	
+939	zero	998	13970	seeded	branch 938..939 trial 0 exit 13970 vs 998	
+13818	immediate	156	206	seeded	set 13818..13819 trial 0 head slot 206 vs 156	
+33996	next	33997	35733	seeded	word 33994..33997 trial 0 exit 35733 vs 33998	
+40899	immediate	159	146	seeded	word 40899..40904 trial 6 stationary compact.packet.test	
+9068	b	5	6	seeded	word 9063..9068 trial 0 stationary compact.packet.test	
+15032	move	0	2	seeded		
+38339	move	0	2	seeded		
+5629	next	5630	414	seeded	capture 5629..5630 trial 0 exit 414 vs 5631	plan-0 / liveness
+33936	next	33937	11928	seeded	word 33933..33936 trial 0 exit 11928 vs 33937	
+36063	a	4	6	seeded	word 36060..36063 trial 0 stationary division.mask	
+17381	op	SEEK	FLAGS	seeded		plan-4 / body offset 93
+30813	next	30814	37290	seeded	word 30813..30818 trial 0 exit 37290 vs 30819	
+35929	next	35930	39445	seeded	word 35926..35931 trial 0 exit 39445 vs 35932	
+21738	op	SEEK	FLAGS	seeded		
+36513	next	36514	31502	seeded	word 36511..36514 trial 0 exit 31502 vs 36515	
+20655	next	20656	18244	seeded	word 20652..20657 trial 0 exit 18244 vs 20658	
+25485	immediate	95	499	seeded	branch 25485..25486 trial 0 head slot 499 vs 95	
+14502	next	14503	3104	seeded	word 14502..14505 trial 0 exit 3104 vs 14506	
+16793	dest	4	1	seeded	sub 16782..16797 trial 0 stationary division.remainder	
+30855	next	30856	7039	seeded	word 30854..30859 trial 0 exit 7039 vs 30860	
+41183	immediate	92	218	seeded	sub 41171..41186 trial 1 stationary compact.packet.abs	
+35347	next	35348	20097	seeded	set 35347..35348 trial 0 exit 20097 vs 35349	
+10624	move	0	2	seeded		
+39155	next	39156	14766	seeded	branch 39155..39156 trial 0 exit 14766 vs 39215	
+19222	dest	5	2	seeded	sub 19209..19224 trial 0 stationary compact.packet.abs	plan-26 / body offset 113
+22426	immediate	157	581	seeded	word 22426..22431 trial 2 stationary compact.packet.test	
+9715	zero	9732	16587	seeded	branch 9714..9715 trial 0 exit 16587 vs 9732	plan-0 / body offset 4
+9213	immediate	296	112	seeded	word 9211..9214 trial 0 head slot 112 vs 296	
+37696	move	0	2	seeded		
+33405	immediate	574	437	seeded	word 33405..33410 trial 2 stationary dispatch.decode.temp	
+21758	next	21759	17997	seeded	sub 21754..21769 trial 0 exit 17997 vs 21770	plan-33 / body offset 68
+30105	alu	COPY	LT	seeded	word 30104..30107 trial 0 stationary dispatch.decode.aHi	
+31586	next	31587	1220	seeded	set 31585..31586 trial 0 exit 1220 vs 31587	
+29207	dest	4	2	seeded	word 29206..29211 trial 0 stationary dispatch.decode.test	
+42100	move	0	1	seeded		
+6437	immediate	5	57181	seeded	set 6436..6437 trial 0 stationary compact.packet.value	
+19461	immediate	160	251	seeded	word 19459..19464 trial 2 stationary compact.packet.test	
+9127	next	9128	23584	seeded	word 9122..9127 trial 0 exit 23584 vs 9128	plan-0 / body offset 4
+30939	next	30940	2848	seeded	word 30937..30942 trial 0 exit 2848 vs 30943	
+27416	next	27417	6186	seeded	branch 27416..27417 trial 0 exit 6186 vs 27427	
+610	next	611	13262	seeded	branch 609..610 trial 1 exit 13262 vs 611	
+3500	op	SET	QUOTE	seeded		
+38494	next	38495	24243	seeded	branch 38494..38495 trial 0 exit 24243 vs 38508	
+35288	next	35289	5486	seeded	sub 35282..35297 trial 0 exit 5486 vs 35298	
+42751	move	0	2	seeded		
+35188	op	SEEK	FLAGS	seeded		
+4995	op	SEEK	FLAGS	seeded		
+38749	move	0	1	seeded		
+16010	dest	7	4	seeded	set 16009..16010 trial 0 stationary compact.packet.value	
+22580	op	SEEK	FLAGS	seeded		
+22593	a	4	0	seeded	word 22590..22593 trial 0 stationary dispatch.left.word.0.hi	
+642	dest	7	3	seeded	word 639..642 trial 2 stationary decode.offset	
+2989	move	0	2	seeded		
+3755	next	3756	11106	seeded	word 3751..3756 trial 0 exit 11106 vs 3757	left move clamps / liveness
+18386	alu	COPY	POPCOUNT	seeded	word 18383..18386 trial 1 stationary compact.tuple.3.mail.0.hi	
+26743	a	4	5	seeded	word 26740..26743 trial 0 stationary dispatch.decode.aHi	
+3607	next	3608	30764	seeded	word 3605..3610 trial 0 exit 30764 vs 3611	plan-0 / body offset 4
+36165	op	SEEK	FLAGS	seeded		
+19280	dest	5	1	seeded	sub 19267..19282 trial 0 stationary compact.packet.abs	
+15267	immediate	157	201	seeded	word 15263..15268 trial 0 head slot 201 vs 157	
+5397	immediate	3	33758	seeded	set 5396..5397 trial 0 stationary compact.packet.left	
+38362	next	38363	39511	seeded	word 38362..38365 trial 0 exit 39511 vs 38366	plan-47 / body offset 52
+39016	alu	EQ	SHR	seeded	word 39011..39016 trial 0 stationary compact.packet.sum	
+9057	op	SEEK	FLAGS	seeded		strict equality stays / liveness
+16198	a	7	2	seeded	word 16195..16200 trial 0 stationary right.fromRight	
+12821	next	12822	29314	seeded	sub 12819..12834 trial 0 exit 29314 vs 12835	plan-0 / body offset 4
+33334	immediate	570	83	seeded		
+34835	op	SEEK	FLAGS	seeded		
+34425	next	34426	1512	seeded	set 34424..34425 trial 0 exit 1512 vs 34426	
+40702	next	40703	3593	seeded	branch 40702..40703 trial 0 exit 3593 vs 40707	
+36756	next	36757	38873	seeded	word 36756..36759 trial 0 exit 38873 vs 36760	
+39837	immediate	92	535	seeded	sub 39833..39848 trial 0 stationary subtract.complement	
+28418	next	28419	33617	seeded	word 28418..28423 trial 0 exit 33617 vs 28424	
+19637	next	19638	796	seeded	word 19633..19638 trial 0 exit 796 vs 19639	
+7808	dest	7	3	seeded	capture 7807..7808 trial 0 stationary compact.packet.tag	
+3036	op	SEEK	FLAGS	seeded		plan-0 / body offset 46
+25860	dest	5	0	seeded	word 25857..25862 trial 0 stationary division.test	
+43385	op	SEEK	FLAGS	seeded		
+8106	move	0	2	seeded		
+15436	move	0	2	seeded		
+16634	op	SEEK	FLAGS	seeded		
+28942	immediate	574	423	seeded	word 28940..28943 trial 0 head slot 423 vs 574	
+22248	a	7	2	seeded	word 22247..22252 trial 1 stationary compact.packet.test	
+36588	alu	COPY	ZERO	seeded	word 36587..36590 trial 0 stationary dispatch.decode.aLo	
+43514	move	0	1	seeded		
+6183	immediate	158	322	seeded	set 6183..6184 trial 0 head slot 322 vs 158	
+10325	move	0	1	seeded		
+12667	next	12668	33110	seeded	word 12667..12670 trial 0 exit 33110 vs 12671	plan-0 / body offset 4
+32354	next	32355	7487	seeded	word 32353..32356 trial 0 exit 7487 vs 32357	
+41611	alu	COPY	EQ	seeded	sub 41606..41621 trial 0 stationary subtract.complement	
+7693	next	7694	30932	seeded	sub 7687..7702 trial 0 exit 30932 vs 7703	plan-0 / body offset 4
+36339	next	36340	29034	seeded	sub 36327..36342 trial 0 exit 29034 vs 36343	
+2531	move	0	1	seeded		
+14008	a	4	1	seeded	word 14003..14008 trial 0 stationary compact.packet.test	
+33192	alu	EQ	NOT	seeded	word 33187..33192 trial 0 stationary dispatch.decode.test	
+32385	a	7	1	seeded	word 32384..32387 trial 0 stationary dispatch.right.word.0.hi	
+2441	next	2442	5982	seeded	word 2440..2445 trial 0 exit 5982 vs 2446	
+40472	next	40473	31760	seeded	sub 40471..40486 trial 0 exit 31760 vs 40487	
+37499	dest	4	0	seeded	word 37498..37503 trial 1 stationary compact.repetition.test	
+19907	next	19908	5907	seeded	sub 19905..19920 trial 0 exit 5907 vs 19921	
+4598	move	0	2	seeded		
+40280	immediate	92	311	seeded	sub 40268..40283 trial 1 stationary compact.packet.abs	
+29580	op	SEEK	FLAGS	seeded		
+37859	op	SEEK	FLAGS	seeded		plan-47 / body offset 93
+44249	immediate	0	283	seeded		
+37217	a	7	3	seeded	word 37216..37219 trial 0 stationary dispatch.right.word.5.hi	
+29944	immediate	578	453	seeded	word 29942..29945 trial 0 head slot 453 vs 578	
+17697	move	0	1	seeded		
+20573	next	20574	4763	seeded	set 20573..20574 trial 0 exit 4763 vs 20575	
+16967	alu	COPY	ZERO	seeded	word 16966..16971 trial 1 stationary compact.packet.test	
+2587	a	7	4	seeded	branch 2586..2587 trial 0 exit 2654 vs 2588	
+4414	next	4415	33730	seeded	word 4414..4419 trial 0 exit 33730 vs 4420	plan-0 / body offset 4
+40198	immediate	1	30806	seeded	set 40197..40198 trial 0 stationary compact.packet.width	
+18041	dest	7	5	seeded	set 18040..18041 trial 1 stationary compact.tuple.3.mail.0.tag	
+9364	next	9365	29555	seeded	branch 9363..9364 trial 1 exit 29555 vs 9365	plan-0 / body offset 4
+39519	move	0	2	seeded		
+18498	op	SET	QUOTE	seeded		
+14945	move	0	1	seeded		
+19164	alu	COPY	AND	seeded	sub 19151..19166 trial 1 stationary compact.packet.abs	
+33389	move	0	2	seeded		
+6734	immediate	157	322	seeded	branch 6734..6735 trial 0 head slot 322 vs 157	
+42029	move	0	2	seeded		plan-0 / body offset 55
+25588	op	SEEK	FLAGS	seeded		
+19601	next	19602	11169	seeded	sub 19586..19601 trial 0 exit 11169 vs 19602	plan-26 / liveness
+31223	next	31224	3210	seeded	word 31218..31223 trial 0 exit 3210 vs 31224	
+39147	move	0	1	seeded		
+35032	next	35033	11029	seeded	word 35027..35032 trial 0 exit 11029 vs 35033	
+11789	dest	5	3	seeded	word 11786..11791 trial 0 stationary compact.packet.ptr	plan-0 / liveness
+17371	dest	7	3	seeded	word 17368..17371 trial 2 stationary compact.tuple.3.inputs.0.tag	plan-3 / body offset 58
+14505	move	0	1	seeded		
+23128	move	0	1	seeded		
+5813	next	5814	41966	seeded	word 5810..5815 trial 0 exit 41966 vs 5816	
+11640	next	11641	14719	seeded	word 11640..11645 trial 0 exit 14719 vs 11646	plan-0 / liveness
+35484	next	35485	27432	seeded	sub 35471..35486 trial 0 exit 27432 vs 35487	
+29426	next	29427	37177	seeded	word 29424..29429 trial 0 exit 37177 vs 29430	
+7747	next	7748	1063	seeded	set 7747..7748 trial 0 exit 1063 vs 7749	
+7167	immediate	157	178	seeded	word 7163..7168 trial 0 head slot 178 vs 157	
+39545	immediate	92	526	seeded	sub 39543..39558 trial 0 stationary subtract.complement	
+17875	immediate	303	475	seeded	word 17875..17878 trial 2 stationary compact.tuple.3.inputs.0.tag	plan-12 / body offset 58
+16982	immediate	65	484	seeded	word 16980..16985 trial 4 stationary compact.packet.test	
+44108	next	44109	14799	seeded	word 44103..44108 trial 0 exit 14799 vs 44109	
+34519	next	34520	99	seeded	word 34516..34521 trial 0 exit 99 vs 34522	
+33994	next	33995	39842	seeded	word 33994..33997 trial 0 exit 39842 vs 33998	
+3004	move	0	2	seeded		
+1511	alu	COPY	OR	seeded	sub 1506..1521 trial 1 stationary subtract.complement	
+35161	next	35162	2568	seeded	branch 35160..35161 trial 1 exit 2568 vs 35162	
+17632	immediate	532	488	seeded	word 17632..17637 trial 2 stationary compact.repetition.size	
+27368	next	27369	28735	seeded	word 27365..27368 trial 0 exit 28735 vs 27369	
+25017	op	SEEK	FLAGS	seeded		
+27033	a	7	0	seeded	sub 27020..27035 trial 0 stationary dispatch.decode.pieces	
+33739	move	0	2	seeded		
+20288	op	SEEK	FLAGS	seeded		
+23503	op	SEEK	FLAGS	seeded		
+23133	next	23173	26616	seeded	go 23133..23133 trial 0 exit 26616 vs 23173	
+34070	move	0	2	seeded		
+6619	zero	7959	40057	seeded	branch 6618..6619 trial 0 exit 40057 vs 7959	
+18350	dest	5	3	seeded	word 18347..18352 trial 0 stationary compact.repetition.size	
+28961	next	28962	35943	seeded	word 28960..28965 trial 0 exit 35943 vs 28966	represented SEEK_WORD / body offset 116
+35807	op	SEEK	FLAGS	seeded		
+29046	next	29047	27649	seeded	set 29045..29046 trial 0 exit 27649 vs 29047	represented PUBLISH / body offset 115
+433	move	0	2	seeded		
+29707	next	29708	18420	seeded	set 29707..29708 trial 0 exit 18420 vs 29709	
+31746	next	31747	34181	seeded	word 31743..31746 trial 0 exit 34181 vs 31747	
+28754	move	0	1	seeded		
+17978	a	7	2	seeded	word 17977..17980 trial 0 stationary compact.tuple.3.mail.0.lo	plan-14 / body offset 91
+24614	move	0	1	seeded		
+5942	a	4	0	seeded	word 5937..5942 trial 0 stationary compact.packet.test	
+19689	op	SEEK	FLAGS	seeded		
+21846	dest	7	3	seeded	word 21841..21846 trial 0 stationary compact.packet.test	
+23002	immediate	561	418	seeded	word 23002..23005 trial 2 stationary dispatch.decode.vLo	
+19390	dest	5	7	seeded	sub 19383..19398 trial 0 stationary subtract.complement	
+1227	immediate	118	116	seeded	word 1223..1228 trial 0 head slot 116 vs 118	
+35810	next	35811	26207	seeded	word 35807..35810 trial 0 exit 26207 vs 35811	
+31033	immediate	95	163	seeded	word 31029..31034 trial 0 head slot 163 vs 95	
+41121	op	SEEK	FLAGS	seeded		
+4469	move	0	2	seeded		
+31229	dest	5	0	seeded	word 31226..31231 trial 0 stationary division.remainder	
+12390	op	SEEK	FLAGS	seeded		
+4641	immediate	0	28240	seeded	set 4640..4641 trial 0 stationary compact.tuple.0.inputs.2.tag	
+20786	move	0	1	seeded		
+15064	op	SEEK	FLAGS	seeded		
+22405	a	7	6	seeded	word 22404..22407 trial 0 stationary compact.tuple.3.external.2.hi	
+32200	immediate	574	315	seeded		
+11464	op	SEEK	FLAGS	seeded		plan-0 / liveness
+2148	next	2149	34668	seeded	word 2148..2151 trial 0 exit 34668 vs 2152	plan-0 / body offset 4
+29470	a	7	2	seeded	word 29469..29474 trial 0 stationary dispatch.decode.test	
+22295	next	22296	10611	seeded	word 22295..22298 trial 0 exit 10611 vs 22299	plan-35 / body offset 1
+13151	op	SEEK	FLAGS	seeded		plan-0 / liveness
+31753	immediate	95	10	seeded	branch 31753..31754 trial 0 head slot 10 vs 95	
+42484	dest	5	1	seeded	word 42481..42486 trial 1 stationary compact.packet.tag	plan-0 / body offset 79
+11060	op	SEEK	FLAGS	seeded		plan-0 / liveness
+38158	op	SEEK	FLAGS	seeded		plan-45 / body offset 73
+37249	move	0	2	seeded		
+1186	move	0	1	seeded		
+8145	move	0	1	seeded		
+11611	immediate	152	525	seeded	word 11611..11616 trial 2 stationary compact.packet.ptr	plan-0 / liveness
+40470	op	PASS	PUBLISH	seeded		
+38827	immediate	471	394	seeded	set 38827..38828 trial 0 head slot 394 vs 471	
+38148	immediate	158	142	seeded	set 38148..38149 trial 0 head slot 142 vs 158	plan-45 / body offset 73
+26191	move	0	2	seeded		
+4496	immediate	156	531	seeded	branch 4496..4497 trial 0 head slot 531 vs 156	
+21451	next	21452	25277	seeded	word 21450..21455 trial 0 exit 25277 vs 21456	
+41279	alu	COPY	XOR	seeded	word 41276..41281 trial 0 stationary compact.packet.test	
+7165	next	7166	306	seeded	word 7163..7168 trial 0 exit 306 vs 7169	plan-0 / liveness
+36502	move	0	2	seeded		
+30043	next	30044	14386	seeded	set 30042..30043 trial 0 exit 14386 vs 30044	
+43482	next	43483	38446	seeded	word 43479..43484 trial 0 exit 38446 vs 43485	
+22398	next	22399	750	seeded	branch 22398..22399 trial 0 exit 750 vs 22409	
+39215	immediate	96	472	seeded	word 39215..39218 trial 2 stationary compact.packet.abs	
+43170	dest	4	6	seeded	word 43169..43174 trial 0 stationary compact.packet.tag	
+40443	dest	4	5	seeded	sub 40442..40457 trial 0 stationary subtract.complement	
+28489	immediate	575	372	seeded	word 28489..28494 trial 3 stationary dispatch.decode.vLo	
+33842	alu	COPY	LT	seeded	word 33841..33844 trial 0 stationary dispatch.decode.aHi	
+1758	next	1759	41541	seeded	branch 1757..1758 trial 1 exit 41541 vs 1759	plan-0 / body offset 4
+33286	immediate	575	488	seeded	word 33286..33289 trial 2 stationary dispatch.decode.vHi	
+25337	immediate	569	483	seeded	word 25333..25338 trial 0 head slot 483 vs 569	
+41658	next	41659	14234	seeded	word 41653..41658 trial 0 exit 14234 vs 41659	
+15337	move	0	2	seeded		
+22606	next	22607	3756	seeded	word 22606..22609 trial 0 exit 3756 vs 22610	
+37466	next	37467	37899	seeded	set 37466..37467 trial 0 exit 37899 vs 37468	plan-45 / body offset 73
+27830	move	0	2	seeded		
+28099	next	28100	29201	seeded	word 28099..28102 trial 0 exit 29201 vs 28103	
+21831	op	SEEK	FLAGS	seeded		
+272	move	0	1	seeded		
+43669	dest	5	6	seeded	word 43666..43671 trial 0 stationary compact.packet.ptr	plan-0 / body offset 167
+36068	next	36069	14364	seeded	word 36065..36068 trial 0 exit 14364 vs 36069	
+24191	next	24192	29768	seeded	word 24188..24193 trial 0 exit 29768 vs 24194	
+19820	next	19821	1501	seeded	sub 19818..19833 trial 0 exit 1501 vs 19834	
+24505	alu	COPY	ZERO	seeded	word 24502..24507 trial 0 stationary dispatch.decode.test	
+2332	move	0	2	seeded		
+3739	op	SEEK	FLAGS	seeded		
+43655	next	43656	13979	seeded	set 43655..43656 trial 0 exit 13979 vs 43657	
+39076	move	0	2	seeded		
+9408	immediate	158	374	seeded	set 9408..9409 trial 0 head slot 374 vs 158	plan-0 / liveness
+18255	next	18256	14680	seeded	word 18254..18257 trial 0 exit 14680 vs 18258	
+31830	op	SEEK	FLAGS	seeded		
+26911	alu	COPY	SHR	seeded	sub 26900..26915 trial 1 stationary division.remainder	
+33732	next	33733	15231	seeded	set 33732..33733 trial 0 exit 15231 vs 33734	
+38365	next	38366	19659	seeded	word 38362..38365 trial 0 exit 19659 vs 38366	plan-47 / body offset 97
+34219	immediate	570	220	seeded		
+3573	move	0	2	seeded		
+8584	op	SEEK	FLAGS	seeded		lock copies mask / liveness
+21718	next	21719	35586	seeded	word 21718..21723 trial 0 exit 35586 vs 21724	plan-32 / body offset 108
+4001	immediate	158	325	seeded		
+35971	next	35972	43269	seeded	word 35971..35974 trial 0 exit 43269 vs 35975	
+14664	op	SEEK	FLAGS	seeded		
+13099	next	13100	20442	seeded	word 13097..13102 trial 0 exit 20442 vs 13103	
+26172	next	26173	17727	seeded	word 26171..26176 trial 0 exit 17727 vs 26177	
+7968	move	0	1	seeded		
+26733	b	5	7	seeded		
+32217	a	4	0	seeded	word 32212..32217 trial 0 stationary dispatch.decode.test	represented SET / body offset 160
+16750	a	7	1	seeded	branch 16749..16750 trial 0 exit 16751 vs 16809	
+3233	dest	5	7	seeded	word 3230..3235 trial 0 stationary verifier.last	final shift / body offset 186
+31190	next	31191	9307	seeded	word 31187..31190 trial 0 exit 9307 vs 31191	
+39178	alu	ADD	NOT	seeded	word 39173..39178 trial 0 stationary division.remainder	
+38460	op	SEEK	FLAGS	seeded		
+34887	next	34888	7102	seeded	word 34884..34887 trial 0 exit 7102 vs 34888	
+39241	move	0	1	seeded		
+20247	alu	COPY	NOT	seeded	word 20246..20251 trial 1 stationary compact.packet.test	
+32743	move	0	2	seeded		
+9332	immediate	157	410	seeded	word 9328..9333 trial 0 head slot 410 vs 157	
+39898	move	0	2	seeded		
+34083	move	0	1	seeded		
+4642	next	4643	16182	seeded	set 4642..4643 trial 0 exit 16182 vs 4644	plan-0 / liveness
+10610	next	10611	22003	seeded	branch 10610..10611 trial 0 exit 22003 vs 12096	plan-0 / body offset 4
+17890	op	SEEK	FLAGS	seeded		plan-13 / body offset 63
+18675	next	18676	7914	seeded	word 18675..18680 trial 0 exit 7914 vs 18681	
+6826	next	6827	13482	seeded	word 6823..6826 trial 0 exit 13482 vs 6827	plan-0 / liveness
+4976	next	4977	10815	seeded	set 4975..4976 trial 0 exit 10815 vs 4977	
+42246	next	42247	18241	seeded	word 42244..42249 trial 0 exit 18241 vs 42250	plan-0 / liveness
+14834	op	SEEK	FLAGS	seeded		
+30609	a	7	2	seeded	word 30608..30613 trial 0 stationary dispatch.decode.test	
+10309	immediate	2	32713	seeded	set 10308..10309 trial 0 stationary compact.packet.value	plan-0 / liveness
+15240	next	15241	24138	seeded	branch 15240..15241 trial 0 exit 24138 vs 16233	plan-0 / body offset 4
+12415	op	SEEK	FLAGS	seeded		
+36158	op	SEEK	FLAGS	seeded		
+30655	immediate	95	93	seeded	word 30651..30656 trial 0 head slot 93 vs 95	
+6563	move	0	1	seeded		
+19119	next	19120	31512	seeded	set 19119..19120 trial 0 exit 31512 vs 19121	
+6470	move	0	2	seeded		
+18552	next	18553	30224	seeded	word 18548..18553 trial 0 exit 30224 vs 18554	plan-24 / body offset 90
+9828	next	12096	29854	seeded	branch 9827..9828 trial 1 exit 29854 vs 12096	
+19983	immediate	160	230	seeded	word 19981..19986 trial 2 stationary compact.packet.test	
+15322	next	15323	7257	seeded	word 15321..15326 trial 0 exit 7257 vs 15327	
+2434	immediate	96	37	seeded	word 2432..2435 trial 0 head slot 37 vs 96	
+6370	a	4	3	seeded	sub 6367..6382 trial 0 stationary subtract.complement	
+30365	next	30366	19645	seeded	word 30362..30367 trial 0 exit 19645 vs 30368	
+39634	op	SEEK	FLAGS	seeded		
+3972	next	3973	27474	seeded		plan-0 / body offset 4
+16681	dest	5	7	seeded	word 16678..16683 trial 1 stationary compact.packet.test	
+34830	move	0	1	seeded		
+28639	immediate	558	485	seeded		
+38474	immediate	303	242	seeded	word 38474..38477 trial 2 stationary compact.tuple.3.outputs.0.tag	plan-49 / body offset 73
+20510	move	0	1	seeded		
+20626	alu	COPY	POPCOUNT	seeded	word 20623..20628 trial 3 stationary compact.packet.test	
+33067	move	0	2	seeded		
+18358	next	18359	21335	seeded	word 18353..18358 trial 0 exit 21335 vs 18359	plan-21 / body offset 90
+13764	dest	7	1	seeded	word 13759..13764 trial 0 stationary compact.packet.ptr	
+23136	immediate	558	142	seeded		
+30282	a	7	3	seeded	word 30281..30286 trial 0 stationary division.remainder	
+26927	immediate	97	132	seeded	word 26927..26930 trial 2 stationary dispatch.decode.tiny	
+4653	immediate	154	406	seeded	capture 4653..4654 trial 0 head slot 406 vs 154	
+24287	move	0	1	seeded		
+2635	immediate	116	20	seeded	set 2635..2636 trial 0 head slot 20 vs 116	stay before verifier / body offset 198
+14674	dest	7	6	seeded	capture 14673..14674 trial 0 stationary compact.packet.word	
+22395	a	7	5	seeded	branch 22394..22395 trial 0 exit 22396 vs 22414	
+20103	immediate	160	17	seeded	word 20101..20106 trial 2 stationary compact.packet.test	
+36643	alu	SHR	OR	seeded	word 36640..36643 trial 0 stationary division.half	
+43573	next	43574	37948	seeded		
+27250	immediate	254	632	seeded	word 27250..27253 trial 2 stationary dispatch.decode.aHi	
+7446	dest	4	1	seeded	word 7445..7450 trial 0 stationary compact.packet.ptr	
+16782	immediate	133	439	seeded	sub 16782..16797 trial 2 stationary subtract.complement	
+30877	op	SEEK	FLAGS	seeded		
+5262	a	5	1	seeded	capture 5261..5262 trial 0 stationary compact.packet.tag	
+6212	alu	ADD	COPY	seeded	sub 6203..6218 trial 0 stationary subtract.complement	
+18483	alu	COPY	SHL	seeded	word 18480..18483 trial 1 stationary compact.tuple.3.mail.0.tag	plan-23 / body offset 88
+5204	move	0	1	seeded		
+43793	op	SEEK	FLAGS	seeded		
+12005	immediate	86	631	seeded	word 12003..12008 trial 2 stationary compact.packet.test	plan-0 / liveness
+20216	move	0	2	seeded		
+34090	next	34091	33239	seeded	branch 34090..34091 trial 0 exit 33239 vs 34101	
+41458	op	SEEK	FLAGS	seeded		
+29616	next	30038	22990	seeded	go 29616..29616 trial 0 exit 22990 vs 30038	
+29834	b	5	4	seeded	word 29829..29834 trial 2 stationary dispatch.decode.test	
+10502	immediate	155	630	seeded	word 10500..10503 trial 0 head slot 630 vs 155	
+15062	op	SEEK	FLAGS	seeded		
+26577	next	26578	32090	seeded	word 26572..26577 trial 0 exit 32090 vs 26578	
+15323	op	SEEK	FLAGS	seeded		
+248	immediate	1	399	seeded	word 248..253 trial 2 stationary division.test	left donor / liveness
+20101	immediate	159	63	seeded	word 20101..20106 trial 2 stationary compact.packet.test	
+1439	move	0	2	seeded		
+11028	next	11029	5707	seeded	capture 11027..11028 trial 0 exit 5707 vs 11029	
+7262	next	7263	18087	seeded		plan-0 / body offset 4
+21957	op	SEEK	FLAGS	seeded		plan-34 / body offset 133
+41641	immediate	75	290	seeded	sub 41635..41650 trial 0 stationary subtract.complement	
+22933	dest	6	4	seeded		
+1658	next	1659	33456	seeded	word 1654..1659 trial 0 exit 33456 vs 1660	plan-0 / body offset 4
+18148	op	SET	QUOTE	seeded		
+24701	alu	COPY	OR	seeded	word 24700..24703 trial 0 stationary dispatch.decode.vLo	
+39871	next	39872	37833	seeded	sub 39862..39877 trial 0 exit 37833 vs 39878	
+9082	dest	7	5	seeded	set 9081..9082 trial 0 stationary compact.packet.mask	plan-0 / liveness
+33358	immediate	579	164	seeded	set 33358..33359 trial 0 head slot 164 vs 579	
+22016	move	0	1	seeded		
+7133	move	0	1	seeded		
+27909	op	SEEK	FLAGS	seeded		represented U_TABLE / body offset 158
+20932	op	SEEK	FLAGS	seeded		
+7681	immediate	7	414	seeded	word 7677..7682 trial 0 head slot 414 vs 7	final shift / body offset 186
+6199	op	SEEK	FLAGS	seeded		
+770	move	0	2	seeded		
+33266	next	33267	4068	seeded	word 33264..33269 trial 0 exit 4068 vs 33270	
+18336	alu	COPY	EQ	seeded	sub 18323..18338 trial 1 stationary compact.repetition.step	plan-52 / body offset 74
+2055	a	4	1	seeded	word 2052..2055 trial 0 stationary division.mask	plan-0 / body offset 73
+32386	immediate	626	455	seeded	word 32384..32387 trial 0 head slot 455 vs 626	plan-37 / body offset 71
+39454	move	0	2	seeded		
+36387	next	36388	4733	seeded	word 36385..36388 trial 0 exit 4733 vs 36389	
+11921	next	11922	29347	seeded	word 11921..11926 trial 0 exit 29347 vs 11927	plan-0 / body offset 4
+12977	op	SEEK	FLAGS	seeded		
+16685	zero	16817	3930	seeded	branch 16684..16685 trial 0 exit 3930 vs 16817	
+43169	immediate	154	625	seeded	word 43169..43174 trial 2 stationary compact.packet.tag	plan-0 / body offset 115
+20806	immediate	5	62321	seeded	set 20805..20806 trial 0 stationary compact.repetition.type	
+27881	alu	COPY	NOT	seeded	word 27880..27885 trial 0 stationary dispatch.decode.test	represented PASS / body offset 117
+24362	dest	7	3	seeded	word 24359..24362 trial 2 stationary dispatch.decode.vHi	
+35201	immediate	92	317	seeded	sub 35193..35208 trial 0 stationary subtract.complement	
+40599	op	SEEK	FLAGS	seeded		
+38698	alu	COPY	EQ	seeded	word 38697..38700 trial 1 stationary compact.tuple.3.outputs.0.lo	plan-52 / body offset 76
+18171	alu	COPY	OR	seeded	word 18170..18175 trial 0 stationary compact.repetition.size	
+11570	dest	4	2	seeded	word 11569..11572 trial 0 stationary compact.tuple.1.parameter.6.hi	plan-0 / body offset 181
+20759	b	5	1	seeded	sub 20750..20765 trial 0 stationary subtract.complement	
+15449	op	SEEK	FLAGS	seeded		plan-0 / liveness
+27321	next	27322	32676	seeded	branch 27321..27322 trial 0 exit 32676 vs 27332	
+4175	next	4176	30364	seeded	branch 4174..4175 trial 1 exit 30364 vs 4176	plan-0 / body offset 4
+29139	op	PASS	PUBLISH	seeded		
+5592	next	5593	15531	seeded	word 5589..5594 trial 0 exit 15531 vs 5595	
+12872	a	4	2	seeded	word 12869..12872 trial 0 stationary compact.tuple.2.inputs.1.lo	
+19607	alu	COPY	NOT	seeded	word 19604..19609 trial 0 stationary compact.packet.test	plan-26 / body offset 113
+17111	op	SEEK	FLAGS	seeded		
+33246	move	0	1	seeded		
+33258	dest	5	3	seeded	word 33255..33260 trial 0 stationary dispatch.decode.vHi	
+6129	immediate	75	561	seeded	sub 6123..6138 trial 0 stationary subtract.complement	
+30726	next	30727	26590	seeded	set 30726..30727 trial 0 exit 26590 vs 30728	
+25954	a	7	0	seeded	word 25951..25956 trial 0 stationary division.remainder	
+29782	next	29783	32873	seeded	set 29782..29783 trial 0 exit 32873 vs 29784	
+29443	next	29444	13957	seeded	word 29439..29444 trial 0 exit 13957 vs 29445	
+15642	next	15643	10354	seeded	word 15640..15645 trial 0 exit 10354 vs 15646	
+12024	move	0	2	seeded		
+40932	immediate	157	321	seeded	word 40928..40933 trial 0 head slot 321 vs 157	
+39664	dest	4	2	seeded	sub 39659..39674 trial 0 stationary subtract.complement	
+18840	immediate	157	629	seeded	word 18836..18841 trial 0 head slot 629 vs 157	plan-26 / body offset 113
+10074	op	SEEK	FLAGS	seeded		
+27989	a	7	0	seeded	word 27988..27991 trial 0 stationary dispatch.decode.aHi	
+39883	alu	COPY	SHL	seeded	word 39880..39885 trial 2 stationary compact.packet.test	
+1146	op	SEEK	FLAGS	seeded		
+27694	op	SEEK	FLAGS	seeded		
+37453	a	4	1	seeded	sub 37450..37465 trial 0 stationary subtract.complement	plan-45 / body offset 73
+10596	immediate	152	481	seeded	word 10596..10601 trial 2 stationary compact.packet.ptr	plan-0 / liveness
+43375	move	0	1	seeded		
+21961	next	21962	21318	seeded	word 21961..21964 trial 0 exit 21318 vs 21965	plan-34 / body offset 138
+21945	next	21946	37446	seeded	word 21945..21950 trial 0 exit 37446 vs 21951	plan-34 / body offset 134
+12975	next	12976	3161	seeded	sub 12967..12982 trial 0 exit 3161 vs 12983	plan-0 / liveness
+9437	a	7	1	seeded	word 9436..9439 trial 0 stationary compact.packet.mask	plan-0 / liveness
+42321	immediate	153	228	seeded		plan-0 / body offset 70
+40806	immediate	92	98	seeded	sub 40794..40809 trial 1 stationary compact.packet.abs	
+43448	alu	COPY	SHL	seeded	word 43445..43450 trial 0 stationary compact.packet.ptr	plan-0 / body offset 154
+32940	next	32941	27522	seeded	word 32938..32941 trial 0 exit 27522 vs 32942	
+17251	immediate	471	178	seeded	set 17251..17252 trial 0 head slot 178 vs 471	
+36224	immediate	95	318	seeded	branch 36224..36225 trial 0 head slot 318 vs 95	
+11101	op	SEEK	FLAGS	seeded		
+4506	a	6	7	seeded	capture 4505..4506 trial 0 stationary compact.packet.word	
+967	b	5	0	seeded	word 962..967 trial 0 stationary division.test	
+23149	next	23150	17420	seeded	word 23148..23151 trial 0 exit 17420 vs 23152	
+10560	next	10561	9339	seeded		plan-0 / liveness
+15511	move	0	1	seeded		
+39315	move	0	1	seeded		
+18093	next	18094	16289	seeded	word 18091..18094 trial 0 exit 16289 vs 18095	plan-16 / liveness
+2985	move	0	1	seeded		
+17134	dest	7	4	seeded	word 17129..17134 trial 2 stationary compact.repetition.rightIn	
+38093	dest	4	6	seeded	word 38092..38095 trial 0 stationary compact.tuple.3.mail.0.tag	
+17483	op	SEEK	FLAGS	seeded		plan-5 / body offset 93
+27438	alu	COPY	SHL	seeded	word 27437..27440 trial 1 stationary dispatch.left.word.6.lo	
+399	op	SEEK	FLAGS	seeded		
+41594	move	0	1	seeded		
+33553	op	SEEK	FLAGS	seeded		
+42991	op	SEEK	FLAGS	seeded		plan-0 / body offset 108
+36728	dest	7	0	seeded	set 36727..36728 trial 0 stationary division.mask	
+23004	op	SEEK	FLAGS	seeded		
+30071	op	SEEK	FLAGS	seeded		
+16171	next	16172	3564	seeded	word 16167..16172 trial 0 exit 3564 vs 16173	
+16901	dest	7	3	seeded	word 16898..16901 trial 1 stationary division.remainder	plan-33 / body offset 68
+7092	alu	COPY	SHR	seeded		
+6036	move	0	2	seeded		
+16666	immediate	157	340	seeded	word 16662..16667 trial 0 head slot 340 vs 157	
+24325	next	24498	37716	seeded	go 24325..24325 trial 0 exit 37716 vs 24498	
+17543	op	SEEK	FLAGS	seeded		
+30295	move	0	2	seeded		
+17167	next	17168	40111	seeded	word 17167..17172 trial 0 exit 40111 vs 17173	plan-0 / body offset 51
+43074	a	4	5	seeded	word 43069..43074 trial 0 stationary compact.packet.tag	strict equality stays / body offset 113
+32956	move	0	1	seeded		
+17782	op	SEEK	FLAGS	seeded		
+24665	move	0	1	seeded		
+29832	dest	5	2	seeded	word 29829..29834 trial 0 stationary dispatch.decode.test	
+17379	move	0	1	seeded		
+44157	immediate	75	226	seeded	word 44155..44160 trial 1 stationary compact.packet.tag	
+22009	immediate	536	508	seeded	word 22009..22012 trial 2 stationary compact.repetition.temporary	plan-34 / body offset 134
+35196	alu	NOT	ADD	seeded	sub 35193..35208 trial 0 stationary subtract.complement	
+8253	immediate	165	87	seeded	word 8251..8256 trial 4 stationary compact.packet.test	plan-0 / liveness
+4247	next	4248	15894	seeded	sub 4237..4252 trial 0 exit 15894 vs 4253	plan-0 / liveness
+15904	next	15905	26907	seeded	branch 15904..15905 trial 0 exit 26907 vs 16233	plan-0 / body offset 4
+24069	op	SEEK	FLAGS	seeded		
+3381	next	3382	29079	seeded		plan-0 / liveness
+17269	b	5	6	seeded	sub 17254..17269 trial 0 stationary compact.repetition.step	plan-34 / body offset 98
+38097	dest	4	6	seeded	word 38096..38099 trial 0 stationary compact.tuple.3.mail.0.lo	
+12374	alu	NOT	OR	seeded	sub 12371..12386 trial 0 stationary subtract.complement	
+11510	a	7	5	seeded	branch 11509..11510 trial 0 exit 11511 vs 12096	
+1359	op	SEEK	FLAGS	seeded		
+19247	move	0	2	seeded		
+9361	immediate	157	220	seeded	word 9357..9362 trial 0 head slot 220 vs 157	
+12120	next	12121	25156	seeded		plan-0 / body offset 4
+2029	move	0	2	seeded		
+39956	dest	5	4	seeded	sub 39949..39964 trial 0 stationary subtract.complement	
+1737	op	SEEK	FLAGS	seeded		
+44091	alu	COPY	EQ	seeded	sub 44078..44093 trial 0 stationary compact.packet.left	plan-0 / liveness
+16156	op	SEEK	FLAGS	seeded		
+21749	next	21750	34838	seeded	set 21749..21750 trial 0 exit 34838 vs 21751	
+1079	a	7	4	seeded	word 1078..1083 trial 0 stationary division.quotient	
+1251	next	1252	19967	seeded	sub 1237..1252 trial 0 exit 19967 vs 1253	missing center / liveness
+23658	next	23659	33343	seeded	word 23656..23661 trial 0 exit 33343 vs 23662	
+38079	a	7	3	seeded	word 38076..38081 trial 0 stationary compact.repetition.size	plan-44 / body offset 73
+25434	next	25435	5520	seeded	word 25434..25437 trial 0 exit 5520 vs 25438	
+17240	immediate	470	455	seeded	word 17238..17241 trial 0 head slot 455 vs 470	plan-1 / body offset 71
+29982	dest	5	6	seeded	word 29979..29984 trial 0 stationary dispatch.decode.test	
+41510	op	SEEK	FLAGS	seeded		
+9446	next	9447	1086	seeded	sub 9440..9455 trial 0 exit 1086 vs 9456	plan-0 / liveness
+10282	alu	LT	SHL	seeded	word 10277..10282 trial 1 stationary compact.packet.test	plan-0 / liveness
+19976	alu	COPY	NOT	seeded	sub 19963..19978 trial 0 stationary compact.packet.abs	
+13204	op	SEEK	FLAGS	seeded		
+19933	op	PASS	PUBLISH	seeded		
+18133	next	18134	2333	seeded	word 18132..18135 trial 0 exit 2333 vs 18136	plan-17 / body offset 88
+21263	op	SEEK	FLAGS	seeded		
+44205	next	44206	6917	seeded	branch 44205..44206 trial 0 exit 6917 vs 44249	
+18945	next	18946	14171	seeded	set 18945..18946 trial 0 exit 14171 vs 18947	
+9983	next	9984	32977	seeded	branch 9983..9984 trial 0 exit 32977 vs 10049	plan-0 / body offset 4
+25259	a	7	3	seeded	branch 25258..25259 trial 0 exit 25260 vs 25269	
+16710	next	16711	11482	seeded	sub 16710..16725 trial 0 exit 11482 vs 16726	plan-0 / body offset 1
+20486	immediate	539	69	seeded	set 20486..20487 trial 0 head slot 69 vs 539	
+23758	op	PASS	PUBLISH	seeded		
+971	op	SEEK	FLAGS	seeded		
+21087	next	21088	9293	seeded	word 21087..21092 trial 0 exit 9293 vs 21093	
+20560	alu	COPY	OR	seeded	sub 20547..20562 trial 0 stationary compact.packet.abs	
+6492	immediate	152	42	seeded	word 6488..6493 trial 0 head slot 42 vs 152	
+17824	move	0	1	seeded		
+42255	move	0	2	seeded		
+37197	immediate	579	277	seeded	word 37197..37200 trial 2 stationary dispatch.right.word.4.hi	
+32439	alu	COPY	XOR	seeded	word 32436..32439 trial 0 stationary dispatch.right.word.7.lo	
+7145	dest	7	4	seeded	word 7142..7145 trial 2 stationary compact.tuple.0.parameter.1.hi	
+7394	move	0	2	seeded		
+4217	op	SEEK	FLAGS	seeded		
+15847	op	SEEK	FLAGS	seeded		plan-0 / liveness
+33929	immediate	569	635	seeded	word 33925..33930 trial 0 head slot 635 vs 569	
+42707	b	5	7	seeded	word 42702..42707 trial 0 stationary compact.packet.ptr	plan-0 / liveness
+32814	next	32815	26819	seeded	set 32814..32815 trial 0 exit 26819 vs 32816	
+5486	move	0	1	seeded		
+41376	op	SEEK	FLAGS	seeded		
+26807	next	26808	37684	seeded	word 26804..26809 trial 0 exit 37684 vs 26810	
+5865	next	5866	36350	seeded	word 5865..5870 trial 0 exit 36350 vs 5871	plan-0 / body offset 4
+28796	a	7	6	seeded	branch 28795..28796 trial 0 exit 28797 vs 28978	represented SEEK_WORD / body offset 116
+24285	immediate	579	171	seeded	word 24283..24286 trial 0 head slot 171 vs 579	
+7717	immediate	1	6169	seeded	set 7716..7717 trial 0 stationary compact.packet.mask	
+6446	next	6447	42807	seeded	word 6446..6449 trial 0 exit 42807 vs 6450	plan-0 / liveness
+6854	next	6855	38085	seeded	word 6852..6855 trial 0 exit 38085 vs 6856	plan-0 / body offset 4
+7334	next	7335	18101	seeded	word 7329..7334 trial 0 exit 18101 vs 7335	plan-0 / body offset 4
+38205	a	4	1	seeded	word 38202..38205 trial 0 stationary compact.tuple.3.outputs.2.tag	
+34527	move	0	1	seeded		
+29547	dest	5	4	seeded	word 29544..29549 trial 0 stationary dispatch.decode.test	
+14441	immediate	75	70	seeded	word 14439..14444 trial 0 stationary compact.packet.ptr	
+16479	move	0	1	seeded		
+4323	immediate	75	379	seeded	sub 4317..4332 trial 0 stationary subtract.complement	
+4545	op	SEEK	FLAGS	seeded		
+9136	next	9137	37276	seeded	sub 9132..9147 trial 0 exit 37276 vs 9148	plan-0 / body offset 4
+7418	immediate	75	326	seeded	word 7416..7421 trial 0 stationary compact.packet.ptr	
+33107	dest	7	2	seeded	word 33102..33107 trial 0 stationary dispatch.decode.test	
+30834	next	30835	28666	seeded	word 30832..30835 trial 0 exit 28666 vs 30836	
+20152	a	7	6	seeded	sub 20141..20156 trial 0 stationary compact.packet.abs	
+5762	next	5763	13377	seeded	sub 5747..5762 trial 0 exit 13377 vs 5763	plan-0 / liveness
+12170	a	6	7	seeded	capture 12169..12170 trial 0 stationary compact.packet.word	
+10314	immediate	157	473	seeded	word 10310..10315 trial 0 head slot 473 vs 157	
+15563	immediate	431	48	seeded	word 15561..15564 trial 0 head slot 48 vs 431	
+41383	b	5	4	seeded	sub 41374..41389 trial 0 stationary subtract.complement	
+14532	dest	5	3	seeded	word 14529..14534 trial 0 stationary compact.packet.test	
+18548	immediate	531	299	seeded	word 18548..18553 trial 3 stationary compact.packet.test	represented WORD / body offset 116
+2652	alu	ADD	AND	seeded	sub 2637..2652 trial 1 stationary decode.offset	
+17800	b	5	0	seeded	sub 17785..17800 trial 0 stationary compact.repetition.step	carry unary mask / body offset 168
+11586	op	SEEK	FLAGS	seeded		plan-0 / liveness
+702	next	703	11229	seeded	branch 701..702 trial 1 exit 11229 vs 703	
+8730	op	SEEK	FLAGS	seeded		
+25916	immediate	94	141	seeded	word 25916..25921 trial 2 stationary division.test	
+21964	dest	7	0	seeded	word 21961..21964 trial 2 stationary compact.repetition.temporary	plan-34 / body offset 136
+16787	next	16788	42399	seeded	sub 16782..16797 trial 0 exit 42399 vs 16798	plan-0 / liveness
+22114	dest	7	4	seeded	word 22111..22114 trial 1 stationary compact.repetition.temporary	plan-34 / body offset 142
+20565	immediate	159	55	seeded	word 20565..20570 trial 7 stationary compact.packet.test	
+10691	immediate	153	525	seeded		plan-0 / liveness
+31726	move	0	1	seeded		
+27578	a	4	2	seeded	sub 27569..27584 trial 0 stationary subtract.complement	represented PASS / body offset 116
+8520	next	8521	30081	seeded	word 8516..8521 trial 0 exit 30081 vs 8522	plan-0 / body offset 4
+21805	next	21806	37288	seeded	sub 21803..21818 trial 0 exit 37288 vs 21819	plan-34 / body offset 98
+16971	move	0	1	seeded		
+39594	next	39595	18043	seeded	word 39590..39595 trial 0 exit 18043 vs 39596	
+7535	a	7	1	seeded	word 7532..7537 trial 0 stationary compact.packet.ptr	
+41193	immediate	157	574	seeded	word 41189..41194 trial 0 head slot 574 vs 157	
+43046	immediate	153	148	seeded		plan-0 / liveness
+2579	op	PASS	PUBLISH	seeded		
+8922	move	0	1	seeded		
+23233	next	23234	25344	seeded	word 23232..23237 trial 0 exit 25344 vs 23238	
+23221	op	SEEK	FLAGS	seeded		
+10329	zero	12096	18406	seeded	branch 10328..10329 trial 0 exit 18406 vs 12096	
+24048	dest	4	1	seeded	word 24047..24050 trial 0 stationary dispatch.decode.aHi	
+37707	dest	7	1	seeded	set 37706..37707 trial 1 stationary division.quotient	
+7916	move	0	1	seeded		
+23304	move	0	2	seeded		
+25917	next	25918	18454	seeded	word 25916..25921 trial 0 exit 18454 vs 25922	
+16253	alu	EQ	AND	seeded	word 16248..16253 trial 0 stationary compact.packet.test	
+14786	dest	6	3	seeded		
+9969	next	9970	21812	seeded	word 9969..9974 trial 0 exit 21812 vs 9975	scalar one / body offset 4
+26893	op	SEEK	FLAGS	seeded		
+1801	alu	COPY	EQ	seeded	word 1798..1803 trial 4 stationary bond.a	
+5811	next	5812	5593	seeded	word 5810..5815 trial 0 exit 5593 vs 5816	
+3702	a	7	5	seeded	word 3699..3704 trial 0 stationary compact.lambda.plane.1.lo	
+21645	next	21646	34093	seeded	sub 21632..21647 trial 0 exit 34093 vs 21648	plan-31 / body offset 108
+28896	next	28897	3484	seeded	word 28894..28899 trial 0 exit 3484 vs 28900	
+37592	next	37593	1589	seeded	word 37588..37593 trial 0 exit 1589 vs 37594	
+12081	next	12082	23729	seeded	sub 12068..12083 trial 0 exit 23729 vs 12084	plan-0 / body offset 4
+11825	dest	4	6	seeded	sub 11824..11839 trial 0 stationary subtract.complement	
+17851	next	17852	6759	seeded	sub 17839..17854 trial 0 exit 6759 vs 17855	
+38526	immediate	305	388	seeded	word 38526..38529 trial 2 stationary compact.tuple.3.outputs.2.hi	
+38602	alu	ADD	SHL	seeded	sub 38587..38602 trial 1 stationary compact.repetition.step	plan-52 / body offset 74
+36508	a	4	0	seeded	word 36503..36508 trial 0 stationary dispatch.decode.test	
+18514	op	SEEK	FLAGS	seeded		plan-52 / body offset 74
+12344	alu	COPY	XOR	seeded	word 12341..12346 trial 0 stationary compact.packet.test	
+14103	a	4	2	seeded	word 14100..14103 trial 0 stationary compact.tuple.2.validationLetter.0.hi	
+991	next	992	21930	seeded	word 987..992 trial 0 exit 21930 vs 993	
+20173	next	20174	11081	seeded	sub 20170..20185 trial 0 exit 11081 vs 20186	
+7381	immediate	0	2	seeded		
+28087	next	28088	44143	seeded	word 28084..28087 trial 0 exit 44143 vs 28088	represented WORD / body offset 0
+24300	op	SEEK	FLAGS	seeded		
+38252	next	38253	20805	seeded	set 38251..38252 trial 0 exit 20805 vs 38253	plan-46 / body offset 75
+40779	op	SEEK	FLAGS	seeded		
+42318	dest	7	5	seeded	word 42313..42318 trial 1 stationary compact.packet.tag	plan-0 / body offset 68
+16702	op	SEEK	FLAGS	seeded		
+15851	next	15852	9875	seeded	word 15851..15856 trial 0 exit 9875 vs 15857	
+5770	next	5771	13793	seeded	branch 5770..5771 trial 0 exit 13793 vs 7959	plan-0 / liveness
+26293	next	26294	15247	seeded	word 26290..26293 trial 0 exit 15247 vs 26294	
+216	move	0	1	seeded		
+11389	immediate	158	639	seeded		plan-0 / liveness
+7649	op	SEEK	FLAGS	seeded		plan-0 / liveness
+39026	alu	COPY	SHR	seeded	word 39025..39030 trial 1 stationary compact.packet.test	
+22213	next	22214	10862	seeded	set 22212..22213 trial 0 exit 10862 vs 22214	plan-35 / body offset 1
+34815	immediate	34	4241	seeded	set 34814..34815 trial 0 stationary dispatch.decode.constant	
+21924	dest	4	6	seeded	word 21923..21926 trial 0 stationary compact.tuple.3.tape.words.2.hi	plan-34 / body offset 151
+11779	next	11780	35534	seeded		plan-0 / body offset 4
+2815	immediate	120	271	seeded	word 2815..2820 trial 2 stationary temporary.flag	
+9453	alu	COPY	EQ	seeded	sub 9440..9455 trial 0 stationary compact.packet.left	plan-0 / liveness
+24646	immediate	9	11000	seeded	set 24645..24646 trial 0 stationary dispatch.decode.constant	
+1783	immediate	67	76	seeded	word 1781..1786 trial 2 stationary bond.b	
+20657	dest	7	6	seeded	word 20652..20657 trial 1 stationary compact.packet.test	
+13011	immediate	158	540	seeded		
+23674	immediate	239	353	seeded	word 23674..23677 trial 2 stationary dispatch.decode.aLo	
+11374	next	11375	36992	seeded		plan-0 / body offset 4
+32520	move	0	2	seeded		
+19155	next	19156	17952	seeded	sub 19151..19166 trial 0 exit 17952 vs 19167	plan-26 / body offset 90
+32445	alu	COPY	ADD	seeded	word 32444..32449 trial 0 stationary dispatch.decode.test	
+22500	op	SEEK	FLAGS	seeded		
+4972	move	0	2	seeded		
+43307	b	5	2	seeded	sub 43298..43313 trial 0 stationary subtract.complement	plan-0 / body offset 139
+11341	op	SEEK	FLAGS	seeded		plan-0 / liveness
+22418	immediate	540	204	seeded	word 22414..22419 trial 0 head slot 204 vs 540	
+3304	immediate	120	408	seeded	word 3300..3305 trial 0 head slot 408 vs 120	final shift / body offset 186
+15542	a	5	0	seeded	capture 15541..15542 trial 0 stationary compact.packet.tag	
+28894	op	SEEK	FLAGS	seeded		
+28208	move	0	1	seeded		
+23436	a	7	3	seeded	word 23435..23440 trial 0 stationary dispatch.decode.test	
+41088	op	SEEK	FLAGS	seeded		
+38644	next	38645	42704	seeded	set 38644..38645 trial 0 exit 42704 vs 38646	
+37744	dest	7	1	seeded	sub 37741..37756 trial 0 stationary subtract.complement	
+20698	next	20699	43059	seeded	sub 20692..20707 trial 0 exit 43059 vs 20708	
+26433	next	26434	27070	seeded	sub 26433..26448 trial 0 exit 27070 vs 26449	
+22710	move	0	2	seeded		
+30595	a	4	5	seeded	word 30590..30595 trial 0 stationary division.quotient	
+14249	dest	4	7	seeded	word 14248..14251 trial 0 stationary compact.tuple.2.validationLetter.1.hi	
+28939	a	7	0	seeded	branch 28938..28939 trial 0 exit 28940 vs 28949	
+31832	immediate	573	490	seeded	word 31832..31835 trial 2 stationary division.half	
+23714	op	SEEK	FLAGS	seeded		
+33136	next	33137	42588	seeded	word 33134..33137 trial 0 exit 42588 vs 33138	
+9152	a	7	2	seeded	word 9149..9154 trial 0 stationary compact.packet.test	plan-0 / liveness
+16236	next	16237	11845	seeded	set 16235..16236 trial 0 exit 11845 vs 16237	
+22913	op	SEEK	FLAGS	seeded		
+38086	next	38087	2336	seeded	word 38082..38087 trial 0 exit 2336 vs 38088	plan-44 / body offset 90
+42780	alu	COPY	SHL	seeded		plan-0 / body offset 96
+9762	move	0	2	seeded		
+40065	immediate	160	72	seeded	sub 40065..40080 trial 2 stationary subtract.complement	
+43520	move	0	2	seeded		
+7404	a	7	2	seeded	word 7403..7406 trial 0 stationary compact.tuple.0.parameter.6.lo	
+13129	next	13130	23560	seeded	sub 13115..13130 trial 0 exit 23560 vs 13131	plan-0 / body offset 4
+26195	dest	4	1	seeded	word 26194..26199 trial 1 stationary division.test	
+4826	a	7	5	seeded	word 4823..4828 trial 0 stationary compact.packet.test	
+1125	op	PASS	PUBLISH	seeded		
+20458	move	0	1	seeded		
+10689	next	10690	10383	seeded	set 10689..10690 trial 0 exit 10383 vs 10691	plan-0 / liveness
+40804	op	SEEK	FLAGS	seeded		
+2240	op	SEEK	FLAGS	seeded		
+38357	a	4	6	seeded	word 38354..38357 trial 0 stationary compact.tuple.3.mail.1.tag	plan-47 / body offset 93
+18387	next	18394	36088	seeded	go 18387..18387 trial 0 exit 36088 vs 18394	
+3784	alu	COPY	OR	seeded		
+4906	next	4907	40586	seeded	word 4904..4909 trial 0 exit 40586 vs 4910	plan-0 / body offset 4
+38111	move	0	2	seeded		
+27581	op	SEEK	FLAGS	seeded		represented PASS / body offset 118
+21607	immediate	545	227	seeded		plan-30 / body offset 58
+35267	next	35268	22819	seeded	word 35267..35272 trial 0 exit 22819 vs 35273	
+25855	immediate	96	465	seeded	word 25851..25856 trial 0 head slot 465 vs 96	
+16883	next	16884	7184	seeded	word 16879..16884 trial 0 exit 7184 vs 16885	
+43650	a	7	0	seeded	word 43649..43654 trial 0 stationary compact.packet.ptr	plan-0 / liveness
+22381	alu	COPY	POPCOUNT	seeded	word 22380..22385 trial 1 stationary compact.packet.test	
+16860	move	0	2	seeded		
+15548	alu	COPY	LT	seeded		
+36096	immediate	93	281	seeded	word 36096..36099 trial 2 stationary division.mask	
+27703	alu	SHL	AND	seeded	word 27700..27703 trial 1 stationary dispatch.decode.shift	represented PUBLISH / body offset 115
+33884	zero	34053	42316	seeded	branch 33883..33884 trial 0 exit 42316 vs 34053	
+3484	op	SET	QUOTE	seeded		
+21080	next	21081	20907	seeded	sub 21069..21084 trial 0 exit 20907 vs 21085	
+34667	alu	COPY	ZERO	seeded	word 34666..34671 trial 0 stationary dispatch.decode.test	
+33767	immediate	575	353	seeded	word 33765..33768 trial 0 head slot 353 vs 575	
+17656	next	17657	25138	seeded	branch 17656..17657 trial 0 exit 25138 vs 17680	plan-8 / body offset 93
+16844	alu	COPY	LT	seeded	word 16843..16848 trial 1 stationary compact.repetition.test	
+12993	dest	4	7	seeded		plan-0 / liveness
+17125	immediate	545	203	seeded		
+745	dest	7	2	seeded	word 740..745 trial 0 stationary temporary.agePlus	left donor / body offset 3
+11103	next	11104	11481	seeded	branch 11103..11104 trial 0 exit 11481 vs 12096	plan-0 / liveness
+36581	op	SEEK	FLAGS	seeded		
+8920	alu	OR	ZERO	seeded	word 8915..8920 trial 0 stationary compact.packet.test	strict equality stays / liveness
+27344	op	SEEK	FLAGS	seeded		
+26460	next	26461	33595	seeded	word 26460..26463 trial 0 exit 33595 vs 26464	
+13999	op	SEEK	FLAGS	seeded		
+25748	op	SEEK	FLAGS	seeded		
+37565	immediate	135	620	seeded	word 37563..37568 trial 3 stationary compact.packet.test	
+30672	next	30673	34373	seeded	branch 30671..30672 trial 1 exit 34373 vs 30673	
+34802	alu	COPY	AND	seeded	word 34801..34806 trial 1 stationary dispatch.decode.test	
+32358	dest	4	0	seeded	word 32357..32360 trial 0 stationary dispatch.center.word.7.hi	represented GEOMETRY / body offset 161
+34765	dest	4	5	seeded	word 34764..34767 trial 0 stationary dispatch.decode.vLo	
+7941	immediate	156	400	seeded	sub 7931..7946 trial 2 stationary compact.packet.left	
+30945	next	30946	43658	seeded	word 30943..30948 trial 0 exit 43658 vs 30949	
+18511	next	18512	42051	seeded	sub 18500..18515 trial 0 exit 42051 vs 18516	plan-24 / liveness
+18872	next	18873	9195	seeded	sub 18857..18872 trial 0 exit 9195 vs 18873	plan-26 / body offset 1
+27467	op	SEEK	FLAGS	seeded		
+16541	a	7	1	seeded	word 16540..16543 trial 0 stationary compact.tuple.3.parameter.2.lo	plan-0 / body offset 172
+469	immediate	75	240	seeded	word 467..472 trial 0 stationary division.remainder	left donor / liveness
+42385	next	42386	6584	seeded	word 42383..42388 trial 0 exit 6584 vs 42389	
+32142	move	0	1	seeded		
+42947	op	SEEK	FLAGS	seeded		plan-0 / body offset 106
+37704	next	37705	18999	seeded	set 37704..37705 trial 0 exit 18999 vs 37706	plan-39 / body offset 98
+16487	alu	COPY	LT	seeded	word 16484..16487 trial 0 stationary compact.tuple.3.tape.words.6.lo	plan-0 / body offset 158
+41834	next	41835	35277	seeded		plan-0 / liveness
+11577	move	0	1	seeded		
+39122	immediate	0	8928	seeded	set 39121..39122 trial 0 stationary compact.tuple.3.X.lo	
+17592	next	17593	19503	seeded	branch 17592..17593 trial 0 exit 19503 vs 17607	plan-7 / body offset 96
+30911	next	30912	23512	seeded	word 30910..30913 trial 0 exit 23512 vs 30914	
+221	next	222	27303	seeded	word 221..226 trial 0 exit 27303 vs 227	left donor / body offset 3
+42001	dest	7	2	seeded	sub 41986..42001 trial 0 stationary compact.packet.left	plan-0 / liveness
+38213	move	0	2	seeded		
+976	move	0	1	seeded		
+9146	op	SEEK	FLAGS	seeded		plan-0 / liveness
+23988	op	SEEK	FLAGS	seeded		
+28975	immediate	621	192	seeded	word 28973..28976 trial 0 head slot 192 vs 621	
+25484	dest	7	0	seeded	word 25479..25484 trial 1 stationary division.test	
+42010	next	42011	39346	seeded		
+22221	zero	22352	29479	seeded	branch 22220..22221 trial 0 exit 29479 vs 22352	represented QUOTE / body offset 117
+14378	dest	7	3	seeded	set 14377..14378 trial 0 stationary compact.packet.value	
+30965	move	0	1	seeded		
+27661	immediate	97	128	seeded	word 27657..27662 trial 0 head slot 128 vs 97	represented TEST / body offset 117
+18028	move	0	1	seeded		
+8185	immediate	156	291	seeded	branch 8185..8186 trial 0 head slot 291 vs 156	plan-0 / liveness
+36484	op	SEEK	FLAGS	seeded		
+17239	alu	COPY	ADD	seeded	word 17238..17241 trial 0 stationary compact.tuple.3.mail.1.lo	
+36425	a	4	0	seeded	sub 36416..36431 trial 0 stationary subtract.complement	
+16437	a	7	4	seeded	word 16436..16439 trial 0 stationary compact.tuple.3.tape.words.0.lo	
+15325	immediate	157	211	seeded	word 15321..15326 trial 0 head slot 211 vs 157	
+13421	immediate	155	0	seeded	word 13419..13422 trial 0 head slot 0 vs 155	
+43572	op	SEEK	FLAGS	seeded		
+42945	immediate	153	133	seeded		plan-0 / liveness
+9157	immediate	152	271	seeded		plan-0 / liveness
+21579	immediate	532	571	seeded	sub 21579..21594 trial 2 stationary subtract.complement	plan-30 / body offset 58
+38250	a	7	3	seeded	branch 38249..38250 trial 0 exit 38251 vs 38317	plan-46 / body offset 75
+4480	immediate	201	494	seeded	branch 4480..4481 trial 0 head slot 494 vs 201	
+27962	a	4	3	seeded	word 27957..27962 trial 0 stationary dispatch.decode.test	
+11047	immediate	154	165	seeded	word 11047..11050 trial 2 stationary compact.tuple.1.external.0.hi	plan-0 / body offset 163
+13610	move	0	2	seeded		
+14785	move	0	1	seeded		
+40434	move	0	2	seeded		
+26567	dest	7	4	seeded	set 26566..26567 trial 0 stationary division.mask	
+26939	op	SEEK	FLAGS	seeded		
+3291	op	SEEK	FLAGS	seeded		
+21517	move	0	1	seeded		
+40776	a	7	4	seeded	sub 40765..40780 trial 0 stationary compact.packet.abs	
+32955	next	32956	13214	seeded	branch 32955..32956 trial 0 exit 13214 vs 32966	
+6799	dest	4	0	seeded		plan-0 / liveness
+34946	alu	EQ	NOT	seeded	word 34941..34946 trial 0 stationary dispatch.decode.test	
+7399	next	7400	4333	seeded	word 7395..7400 trial 0 exit 4333 vs 7401	
+36394	a	7	1	seeded	word 36393..36398 trial 1 stationary division.test	
+24976	next	24977	13615	seeded	set 24975..24976 trial 0 exit 13615 vs 24977	
+31870	zero	31877	37127	seeded	branch 31869..31870 trial 0 exit 37127 vs 31877	
+28652	move	0	2	seeded		
+41297	next	41298	35982	seeded	sub 41287..41302 trial 0 exit 35982 vs 41303	
+7037	immediate	154	111	seeded	capture 7037..7038 trial 0 head slot 111 vs 154	
+3459	immediate	186	455	seeded	capture 3459..3460 trial 0 head slot 455 vs 186	
+4722	next	4723	30740	seeded		plan-0 / body offset 4
+43389	immediate	152	530	seeded		plan-0 / liveness
+16933	immediate	92	448	seeded	sub 16929..16944 trial 0 stationary subtract.complement	plan-52 / body offset 74
+1639	alu	AND	POPCOUNT	seeded	word 1634..1639 trial 1 stationary bond.a	
+44070	next	44071	7803	seeded	word 44068..44073 trial 0 exit 7803 vs 44074	plan-0 / liveness
+17465	next	17466	23220	seeded	word 17461..17466 trial 0 exit 23220 vs 17467	plan-5 / body offset 93
+9272	immediate	157	238	seeded	word 9268..9273 trial 0 head slot 238 vs 157	
+42075	next	42076	26443	seeded	sub 42070..42085 trial 0 exit 26443 vs 42086	
+8476	dest	7	6	seeded	word 8471..8476 trial 1 stationary compact.packet.test	
+12328	a	2	5	seeded		
+26607	immediate	96	109	seeded	word 26607..26612 trial 2 stationary division.remainder	
+23270	immediate	559	301	seeded		
+16575	alu	COPY	XOR	seeded	word 16572..16575 trial 0 stationary compact.tuple.3.parameter.6.lo	plan-0 / body offset 180
+20159	immediate	159	282	seeded	word 20159..20164 trial 3 stationary compact.packet.test	
+6570	next	6571	10572	seeded		plan-0 / liveness
+8436	op	SEEK	FLAGS	seeded		
+31531	next	31532	20380	seeded	sub 31519..31534 trial 0 exit 20380 vs 31535	
+31172	op	PASS	PUBLISH	seeded		
+33428	immediate	574	572	seeded	word 33428..33431 trial 2 stationary dispatch.decode.vLo	
+21495	immediate	478	393	seeded	word 21493..21496 trial 0 head slot 393 vs 478	plan-28 / body offset 108
+1992	op	PASS	PUBLISH	seeded		
+41806	op	SEEK	FLAGS	seeded		
+5231	a	4	6	seeded	word 5228..5231 trial 0 stationary compact.tuple.0.outputs.2.hi	
+33912	op	SEEK	FLAGS	seeded		
+8369	b	5	1	seeded	word 8364..8369 trial 0 stationary center.cn	plan-0 / body offset 56
+38105	next	38106	43187	seeded	set 38105..38106 trial 0 exit 43187 vs 38107	
+13945	a	7	6	seeded	word 13944..13949 trial 0 stationary compact.packet.test	
+25051	move	0	2	seeded		
+17893	a	7	2	seeded	sub 17888..17903 trial 0 stationary subtract.complement	plan-13 / body offset 63
+9530	b	5	0	seeded	word 9525..9530 trial 0 stationary compact.packet.test	
+34008	a	7	1	seeded	branch 34007..34008 trial 0 exit 34009 vs 34018	
+13399	op	SEEK	FLAGS	seeded		
+10915	next	10916	41641	seeded	word 10915..10920 trial 0 exit 41641 vs 10921	plan-0 / body offset 4
+39777	op	SEEK	FLAGS	seeded		
+39056	move	0	1	seeded		
+4712	immediate	165	255	seeded	word 4710..4715 trial 3 stationary compact.packet.test	
+33741	a	7	4	seeded	branch 33740..33741 trial 0 exit 33742 vs 33751	
+14521	op	SEEK	FLAGS	seeded		plan-0 / liveness
+42097	immediate	75	113	seeded	word 42095..42100 trial 1 stationary compact.packet.tag	
+25356	zero	25357	25921	seeded	branch 25355..25356 trial 0 exit 25921 vs 25357	
+5391	dest	5	7	seeded	word 5388..5393 trial 0 stationary compact.packet.test	
+8927	op	SEEK	FLAGS	seeded		plan-0 / liveness
+40622	next	40623	28688	seeded	sub 40620..40635 trial 0 exit 28688 vs 40636	
+27477	next	27478	31189	seeded	word 27475..27478 trial 0 exit 31189 vs 27479	
+12069	next	12070	19569	seeded	sub 12068..12083 trial 0 exit 19569 vs 12084	plan-0 / body offset 4
+9753	immediate	306	456	seeded	word 9753..9758 trial 13 stationary compact.packet.test	
+502	op	SEEK	FLAGS	seeded		left donor / liveness
+11521	dest	7	0	seeded	capture 11520..11521 trial 0 stationary compact.packet.tag	plan-0 / liveness
+27479	immediate	317	408	seeded	word 27479..27482 trial 2 stationary dispatch.center.invalid	plan-37 / body offset 115
+3305	move	0	2	seeded		
+7290	dest	7	2	seeded	word 7287..7290 trial 2 stationary compact.tuple.0.parameter.4.lo	
+38358	next	38359	12231	seeded	word 38358..38361 trial 0 exit 12231 vs 38362	
+14750	dest	4	7	seeded	word 14749..14752 trial 0 stationary compact.tuple.2.tape.words.1.lo	
+15734	a	7	2	seeded	branch 15733..15734 trial 0 exit 15735 vs 16233	
+34778	move	0	1	seeded		
+38640	immediate	469	535	seeded	set 38640..38641 trial 0 head slot 535 vs 469	
+37211	next	37212	20540	seeded	branch 37210..37211 trial 1 exit 20540 vs 37212	
+28481	next	28482	17843	seeded	branch 28480..28481 trial 1 exit 17843 vs 28482	
+31659	move	0	2	seeded		
+8495	alu	COPY	ADD	seeded	capture 8494..8495 trial 0 stationary compact.packet.word	
+7397	op	SEEK	FLAGS	seeded		
+24445	alu	COPY	AND	seeded	word 24442..24447 trial 1 stationary dispatch.decode.test	
+40311	next	40312	10629	seeded	sub 40297..40312 trial 0 exit 10629 vs 40313	
+7912	dest	7	1	seeded	set 7911..7912 trial 0 stationary compact.packet.value	
+10829	next	10830	4305	seeded	word 10828..10833 trial 0 exit 4305 vs 10834	
+19270	alu	NOT	POPCOUNT	seeded	sub 19267..19282 trial 0 stationary subtract.complement	plan-26 / body offset 113
+23429	move	0	1	seeded		
+28813	next	28814	5184	seeded	word 28811..28814 trial 0 exit 5184 vs 28815	
+8049	next	8050	22573	seeded	branch 8048..8049 trial 1 exit 22573 vs 8050	plan-0 / body offset 4
+12584	dest	5	4	seeded	word 12581..12586 trial 0 stationary right.temp	
+33209	next	33210	8239	seeded	set 33208..33209 trial 0 exit 8239 vs 33210	
+42447	next	42448	3991	seeded		
+17955	next	17956	7134	seeded	word 17955..17960 trial 0 exit 7134 vs 17961	
+10733	next	10734	42870	seeded		plan-0 / body offset 0
+30693	next	30694	33227	seeded	word 30690..30695 trial 0 exit 33227 vs 30696	
+21608	dest	4	5	seeded	word 21607..21612 trial 0 stationary compact.packet.test	plan-30 / body offset 58
+3510	next	44252	6833	seeded	branch 3509..3510 trial 1 exit 6833 vs 44252	
+20272	next	20273	20488	seeded	sub 20257..20272 trial 0 exit 20488 vs 20273	
+23620	alu	ZERO	LT	seeded	word 23617..23620 trial 4 stationary dispatch.decode.vLo	
+1333	alu	COPY	ADD	seeded	word 1330..1335 trial 0 stationary temporary.agePlus	
+22048	alu	SHL	OR	seeded	word 22045..22048 trial 0 stationary compact.repetition.temporary	plan-34 / body offset 141
+20073	dest	4	3	seeded	word 20072..20077 trial 1 stationary compact.packet.test	
+32859	next	32860	26090	seeded	word 32854..32859 trial 0 exit 26090 vs 32860	
+32670	move	0	1	seeded		
+1077	b	5	7	seeded	sub 1062..1077 trial 1 stationary division.remainder	
+16490	immediate	499	531	seeded	word 16488..16491 trial 0 head slot 531 vs 499	
+16260	immediate	13	39	seeded	word 16260..16263 trial 2 stationary compact.tuple.3.pi.value	
+6830	immediate	0	2	seeded		
+25111	dest	7	6	seeded	set 25110..25111 trial 0 stationary dispatch.decode.constant	
+37733	a	7	3	seeded	word 37732..37737 trial 1 stationary division.test	
+42429	dest	5	3	seeded	sub 42422..42437 trial 0 stationary subtract.complement	
+14503	move	0	2	seeded		
+13398	dest	7	5	seeded	word 13393..13398 trial 0 stationary compact.packet.test	
+42540	next	42541	33676	seeded	set 42540..42541 trial 0 exit 33676 vs 42542	
+22263	op	SEEK	FLAGS	seeded		
+6052	move	0	2	seeded		
+5979	move	0	1	seeded		
+24419	dest	7	5	seeded	word 24416..24419 trial 2 stationary dispatch.decode.vHi	
+3025	immediate	109	483	seeded	word 3023..3028 trial 2 stationary temporary.flag	
+42642	dest	7	6	seeded	set 42641..42642 trial 0 stationary compact.packet.left	plan-0 / body offset 88
+38456	next	38457	13511	seeded	word 38456..38461 trial 0 exit 13511 vs 38462	
+35551	move	0	1	seeded		
+13681	next	13682	3124	seeded		
+38652	a	7	0	seeded	sub 38647..38662 trial 0 stationary subtract.complement	plan-52 / body offset 74
+38768	dest	7	3	seeded	set 38767..38768 trial 1 stationary compact.tuple.3.tau.value	
+24417	alu	COPY	OR	seeded	word 24416..24419 trial 0 stationary dispatch.decode.vHi	
+29278	move	0	1	seeded		
+19192	op	SEEK	FLAGS	seeded		
+19880	immediate	92	93	seeded	sub 19876..19891 trial 0 stationary subtract.complement	
+14902	move	0	1	seeded		
+35955	op	SEEK	FLAGS	seeded		
+35015	a	7	4	seeded	branch 35014..35015 trial 0 exit 35016 vs 35025	
+14390	alu	COPY	ADD	seeded	word 14387..14392 trial 0 stationary compact.tuple.2.validationBit.1.value	
+125	op	SEEK	FLAGS	seeded		
+34263	immediate	437	454	seeded	word 34263..34266 trial 2 stationary dispatch.decode.vLo	
+544	dest	7	3	seeded	set 543..544 trial 0 stationary decode.op	
+6517	op	SEEK	FLAGS	seeded		plan-0 / liveness
+28088	move	0	1	seeded		
+4758	op	SEEK	FLAGS	seeded		plan-0 / liveness
+23456	next	23457	3858	seeded	word 23455..23460 trial 0 exit 3858 vs 23461	
+30187	immediate	558	23	seeded		
+11305	alu	EQ	XOR	seeded	word 11300..11305 trial 0 stationary compact.packet.test	plan-0 / liveness
+1003	alu	COPY	EQ	seeded	word 1002..1005 trial 1 stationary decode.mainRemainder	
+29481	next	30038	11493	seeded	go 29481..29481 trial 0 exit 11493 vs 30038	
+40938	move	0	2	seeded		
+20532	op	SEEK	FLAGS	seeded		
+2310	immediate	94	18	seeded	word 2310..2315 trial 2 stationary division.test	
+36099	next	36100	38335	seeded	word 36096..36099 trial 0 exit 38335 vs 36100	
+37714	immediate	97	487	seeded	word 37714..37717 trial 2 stationary division.quotient	
+18341	immediate	532	276	seeded	word 18341..18346 trial 2 stationary compact.repetition.size	
+29564	dest	7	4	seeded	word 29559..29564 trial 0 stationary dispatch.decode.test	
+29201	immediate	579	105	seeded	word 29199..29202 trial 0 head slot 105 vs 579	
+3811	a	7	6	seeded	branch 3810..3811 trial 0 exit 3812 vs 3820	
+21271	immediate	539	632	seeded	set 21271..21272 trial 0 head slot 632 vs 539	
+21522	a	4	0	seeded	sub 21519..21534 trial 0 stationary subtract.complement	plan-52 / body offset 74
+11732	op	SEEK	FLAGS	seeded		
+13598	immediate	157	524	seeded	word 13594..13599 trial 0 head slot 524 vs 157	
+18721	immediate	162	26	seeded	word 18719..18724 trial 2 stationary compact.packet.test	
+16752	a	7	5	seeded	word 16751..16754 trial 0 stationary division.remainder	
+43189	a	4	0	seeded	word 43184..43189 trial 0 stationary compact.packet.ptr	plan-0 / liveness
+20057	alu	NOT	AND	seeded	sub 20054..20069 trial 0 stationary subtract.complement	
+31610	immediate	569	149	seeded	word 31606..31611 trial 0 head slot 149 vs 569	
+10489	alu	COPY	ZERO	seeded	word 10486..10491 trial 0 stationary compact.packet.test	represented PASS / liveness
+12487	op	SEEK	FLAGS	seeded		
+34479	next	34480	8436	seeded	word 34479..34482 trial 0 exit 8436 vs 34483	
+34375	next	34376	27927	seeded	word 34374..34377 trial 0 exit 27927 vs 34378	
+23245	a	7	3	seeded	word 23244..23247 trial 0 stationary dispatch.decode.bHi	
+10081	move	0	2	seeded		
+37213	a	7	1	seeded	word 37212..37215 trial 0 stationary dispatch.right.word.5.lo	
+29009	op	SEEK	FLAGS	seeded		
+16353	next	16354	16977	seeded	word 16352..16355 trial 0 exit 16977 vs 16356	plan-0 / body offset 1
+40781	next	40782	34440	seeded	set 40781..40782 trial 0 exit 34440 vs 40783	
+29414	move	0	1	seeded		
+3933	op	SEEK	FLAGS	seeded		
+12154	immediate	156	111	seeded	word 12152..12155 trial 0 head slot 111 vs 156	
+41997	a	7	6	seeded	sub 41986..42001 trial 0 stationary compact.packet.left	plan-0 / body offset 52
+27990	next	27991	24218	seeded	word 27988..27991 trial 0 exit 24218 vs 27992	
+30501	next	30502	7001	seeded	word 30501..30506 trial 0 exit 7001 vs 30507	
+34524	op	SEEK	FLAGS	seeded		
+27772	dest	7	3	seeded	capture 27771..27772 trial 0 stationary dispatch.decode.sourceA	represented PUBLISH / body offset 115
+21278	op	SEEK	FLAGS	seeded		
+25938	dest	7	6	seeded	word 25935..25938 trial 1 stationary division.remainder	
+28528	alu	EQ	POPCOUNT	seeded	word 28523..28528 trial 0 stationary dispatch.decode.test	
+14817	dest	7	3	seeded	capture 14816..14817 trial 0 stationary compact.packet.tag	
+194	alu	COPY	ADD	seeded	word 193..198 trial 0 stationary temporary.flag	
+14757	alu	COPY	ADD	seeded		
+43787	op	SEEK	FLAGS	seeded		plan-0 / liveness
+6986	move	0	2	seeded		
+20050	move	0	2	seeded		
+21843	next	21844	42261	seeded	word 21841..21846 trial 0 exit 42261 vs 21847	plan-34 / liveness
+36455	op	SEEK	FLAGS	seeded		
+4263	next	4264	15879	seeded	set 4262..4263 trial 0 exit 15879 vs 4264	plan-0 / liveness
+19514	a	4	1	seeded	sub 19499..19514 trial 0 stationary compact.packet.abs	plan-26 / body offset 113
+22984	dest	4	6	seeded	word 22983..22988 trial 0 stationary dispatch.decode.test	
+34646	immediate	578	459	seeded	word 34644..34647 trial 0 head slot 459 vs 578	
+18141	a	7	3	seeded	word 18140..18143 trial 0 stationary compact.tuple.3.mail.0.hi	plan-17 / body offset 92
+21308	next	21309	32843	seeded	sub 21305..21320 trial 0 exit 32843 vs 21321	
+22299	next	22300	6794	seeded	word 22299..22302 trial 0 exit 6794 vs 22303	
+4607	alu	COPY	AND	seeded	capture 4606..4607 trial 0 stationary compact.packet.word	
+35758	a	7	1	seeded	branch 35757..35758 trial 0 exit 35759 vs 35760	
+8097	next	8098	5108	seeded	word 8097..8100 trial 0 exit 5108 vs 8101	
+24597	op	SEEK	FLAGS	seeded		
+27254	next	27256	33548	seeded	go 27254..27254 trial 0 exit 33548 vs 27256	
+16996	next	16997	21330	seeded	word 16996..17001 trial 0 exit 21330 vs 17002	plan-0 / body offset 73
+2445	b	5	1	seeded	word 2440..2445 trial 1 stationary division.test	
+11492	a	5	2	seeded	capture 11491..11492 trial 0 stationary compact.packet.tag	plan-0 / liveness
+34365	immediate	4	41222	seeded	set 34364..34365 trial 0 stationary dispatch.decode.constant	
+37027	next	37028	7002	seeded	word 37025..37028 trial 0 exit 7002 vs 37029	
+37674	next	37675	13968	seeded	word 37670..37675 trial 0 exit 13968 vs 37676	
+3253	dest	7	3	seeded	word 3248..3253 trial 2 stationary out.leftLane	
+37383	a	4	0	seeded	word 37380..37383 trial 0 stationary compact.tuple.3.tape.words.4.lo	
+36087	move	0	2	seeded		
+677	op	SEEK	FLAGS	seeded		
+40377	next	40378	13467	seeded	word 40373..40378 trial 0 exit 13467 vs 40379	
+34822	immediate	569	520	seeded	branch 34822..34823 trial 0 head slot 520 vs 569	
+8680	immediate	155	164	seeded	word 8678..8681 trial 0 head slot 164 vs 155	plan-0 / body offset 63
+8363	move	0	1	seeded		
+40445	alu	NOT	XOR	seeded	sub 40442..40457 trial 0 stationary subtract.complement	
+5649	immediate	154	463	seeded	word 5649..5652 trial 2 stationary compact.tuple.0.Y.lo	
+27132	next	27133	18203	seeded	word 27132..27135 trial 0 exit 18203 vs 27136	
+15508	next	15509	10457	seeded		
+22626	op	SEEK	FLAGS	seeded		
+41702	alu	ADD	LT	seeded	sub 41693..41708 trial 2 stationary subtract.complement	
+28194	immediate	332	17	seeded	word 28194..28197 trial 2 stationary dispatch.decode.bLo	
+609	immediate	95	191	seeded	branch 609..610 trial 0 head slot 191 vs 95	
+29108	next	29109	27652	seeded	word 29104..29109 trial 0 exit 27652 vs 29110	
+6229	next	6230	15966	seeded	word 6228..6231 trial 0 exit 15966 vs 6232	plan-0 / liveness
+35850	a	7	6	seeded	sub 35849..35864 trial 0 stationary subtract.complement	
+14549	immediate	399	604	seeded	word 14549..14554 trial 2 stationary compact.tuple.2.tape.head.value	
+5490	move	0	1	seeded		
+2780	a	7	4	seeded	word 2779..2784 trial 0 stationary temporary.b	
+29189	immediate	570	427	seeded		
+40715	op	SEEK	FLAGS	seeded		
+44142	immediate	156	366	seeded	sub 44128..44143 trial 0 head slot 366 vs 156	plan-0 / liveness
+38881	next	38882	23346	seeded	set 38881..38882 trial 0 exit 23346 vs 38883	left donor / body offset 3
+18749	op	SEEK	FLAGS	seeded		
+8341	alu	ADD	LT	seeded	word 8336..8341 trial 2 stationary compact.packet.ptr	plan-0 / liveness
+41321	next	41322	22352	seeded	sub 41316..41331 trial 0 exit 22352 vs 41332	
+41581	next	41582	2021	seeded	sub 41577..41592 trial 0 exit 2021 vs 41593	
+27902	move	0	1	seeded		
+6839	alu	COPY	ADD	seeded	word 6836..6841 trial 0 stationary compact.packet.ptr	
+39705	move	0	1	seeded		
+30180	immediate	333	125	seeded	word 30180..30183 trial 2 stationary dispatch.decode.aHi	
+7539	dest	7	1	seeded	set 7538..7539 trial 0 stationary compact.packet.value	
+41022	zero	41026	7312	seeded	branch 41021..41022 trial 0 exit 7312 vs 41026	
+5215	dest	5	3	seeded	word 5212..5217 trial 0 stationary compact.packet.ptr	
+1192	next	1193	3013	seeded	sub 1192..1207 trial 0 exit 3013 vs 1208	
+27086	next	27087	26327	seeded	word 27086..27091 trial 0 exit 26327 vs 27092	
+40906	move	0	2	seeded		
+824	immediate	97	313	seeded	word 824..827 trial 2 stationary division.quotient	
+10133	immediate	152	369	seeded		plan-0 / liveness
+11923	immediate	76	619	seeded	word 11921..11926 trial 3 stationary compact.packet.test	plan-0 / liveness
+9537	next	9538	22362	seeded	set 9537..9538 trial 0 exit 22362 vs 9539	plan-0 / body offset 4
+32772	a	7	2	seeded	word 32771..32774 trial 0 stationary dispatch.right.move	
+26143	dest	5	3	seeded	word 26140..26145 trial 0 stationary division.remainder	
+28255	move	0	1	seeded		
+32039	immediate	2	29991	seeded	set 32038..32039 trial 0 stationary dispatch.decode.constant	
+42735	immediate	75	434	seeded	word 42733..42738 trial 1 stationary compact.packet.tag	plan-0 / body offset 93
+13568	a	7	6	seeded	word 13567..13572 trial 0 stationary compact.tuple.2.mail.0.tag	
+11912	next	11913	8361	seeded	sub 11904..11919 trial 0 exit 8361 vs 11920	plan-0 / liveness
+3216	next	3217	26960	seeded	set 3215..3216 trial 0 exit 26960 vs 3217	
+43457	op	SEEK	FLAGS	seeded		plan-0 / liveness
+19045	immediate	159	622	seeded	sub 19035..19050 trial 2 stationary compact.packet.abs	plan-26 / body offset 113
+15328	next	15329	18873	seeded	branch 15327..15328 trial 1 exit 18873 vs 15329	plan-0 / body offset 4
+10751	next	10752	5943	seeded	word 10749..10754 trial 0 exit 5943 vs 10755	
+4412	a	4	1	seeded	sub 4397..4412 trial 0 stationary compact.packet.left	
+28906	op	SEEK	FLAGS	seeded		
+29745	op	SEEK	FLAGS	seeded		
+38744	a	4	6	seeded	word 38741..38744 trial 0 stationary compact.tuple.3.outputs.2.lo	
+377	dest	4	0	seeded	word 376..381 trial 0 stationary division.remainder	left donor / liveness
+40378	move	0	1	seeded		
+33956	op	SEEK	FLAGS	seeded		
+5436	alu	COPY	XOR	seeded	word 5433..5438 trial 0 stationary compact.packet.test	
+34874	op	SEEK	FLAGS	seeded		
+17225	move	0	2	seeded		
+37180	immediate	632	364	seeded	word 37178..37181 trial 0 head slot 364 vs 632	
+19100	a	7	4	seeded	sub 19093..19108 trial 0 stationary subtract.complement	
+18883	op	SEEK	FLAGS	seeded		
+13181	alu	COPY	SHL	seeded	word 13178..13183 trial 0 stationary compact.packet.ptr	
+9367	op	SEEK	FLAGS	seeded		
+20377	next	20378	41371	seeded	sub 20373..20388 trial 0 exit 41371 vs 20389	
+39714	immediate	443	595	seeded	set 39714..39715 trial 0 head slot 595 vs 443	
+14528	next	14529	22147	seeded	set 14527..14528 trial 0 exit 22147 vs 14529	plan-0 / body offset 4
+31738	move	0	2	seeded		
+36185	op	SEEK	FLAGS	seeded		
+22349	op	SEEK	FLAGS	seeded		
+32594	alu	COPY	NOT	seeded	word 32593..32596 trial 0 stationary dispatch.decode.shift	
+15480	a	4	1	seeded		plan-0 / liveness
+1707	next	1708	31812	seeded	word 1705..1710 trial 0 exit 31812 vs 1711	
+42405	immediate	153	418	seeded		
+29464	next	29465	40841	seeded	word 29462..29465 trial 0 exit 40841 vs 29466	
+30029	b	5	1	seeded	word 30024..30029 trial 0 stationary dispatch.decode.test	
+36703	alu	ADD	POPCOUNT	seeded	sub 36694..36709 trial 0 stationary subtract.complement	
+34880	immediate	569	597	seeded	word 34876..34881 trial 0 head slot 597 vs 569	
+22786	next	22787	42557	seeded		
+32555	dest	4	5	seeded	word 32554..32559 trial 0 stationary division.quotient	
+19266	next	21321	34630	seeded	go 19266..19266 trial 0 exit 34630 vs 21321	
+25567	immediate	93	41	seeded	word 25565..25570 trial 2 stationary division.test	
+24956	move	0	2	seeded		
+37909	immediate	531	207	seeded	sub 37899..37914 trial 2 stationary compact.repetition.step	plan-42 / body offset 73
+13763	next	13764	31544	seeded	word 13759..13764 trial 0 exit 31544 vs 13765	plan-0 / body offset 4
+32773	op	SEEK	FLAGS	seeded		
+33907	dest	4	7	seeded	word 33906..33911 trial 0 stationary dispatch.decode.test	
+39335	a	7	4	seeded	sub 39328..39343 trial 0 stationary subtract.complement	
+24242	op	PASS	PUBLISH	seeded		
+16176	next	16177	22000	seeded	word 16175..16180 trial 0 exit 22000 vs 16181	plan-0 / body offset 4
+21592	next	21593	11279	seeded	sub 21579..21594 trial 0 exit 11279 vs 21595	plan-30 / body offset 1
+20651	immediate	1	38953	seeded	set 20650..20651 trial 0 stationary compact.packet.width	
+24329	alu	COPY	OR	seeded	word 24328..24333 trial 0 stationary dispatch.decode.test	
+17399	immediate	531	427	seeded	word 17399..17404 trial 2 stationary compact.packet.test	plan-4 / body offset 96
+23722	move	0	2	seeded		
+18382	next	18383	10441	seeded	word 18379..18382 trial 0 exit 10441 vs 18383	plan-21 / body offset 1
+12744	next	12745	27865	seeded	word 12742..12747 trial 0 exit 27865 vs 12748	plan-0 / body offset 4
+40088	a	4	5	seeded	word 40083..40088 trial 3 stationary compact.packet.test	
+8249	a	4	0	seeded	sub 8234..8249 trial 0 stationary compact.packet.left	plan-0 / liveness
+10803	next	10804	18802	seeded	word 10799..10804 trial 0 exit 18802 vs 10805	plan-0 / body offset 4
+20608	alu	NOT	LT	seeded	sub 20605..20620 trial 0 stationary subtract.complement	
+15490	move	0	1	seeded		
+15650	next	15651	22781	seeded	word 15648..15651 trial 0 exit 22781 vs 15652	plan-0 / body offset 4
+7984	a	1	7	seeded		plan-0 / liveness
+28852	dest	7	5	seeded	word 28849..28852 trial 2 stationary dispatch.decode.aHi	
+13337	dest	7	4	seeded	word 13332..13337 trial 0 stationary compact.packet.ptr	
+29136	a	7	2	seeded	word 29135..29138 trial 0 stationary dispatch.decode.aHi	
+13954	next	13955	7599	seeded	word 13952..13955 trial 0 exit 7599 vs 13956	
+30238	op	SEEK	FLAGS	seeded		
+9778	next	9779	639	seeded	word 9778..9783 trial 0 exit 639 vs 9784	plan-0 / liveness
+4432	a	7	4	seeded	word 4431..4436 trial 0 stationary compact.packet.ptr	
+29324	op	SEEK	FLAGS	seeded		
+26449	immediate	97	71	seeded	word 26449..26454 trial 2 stationary division.quotient	
+16596	op	SEEK	FLAGS	seeded		
+28827	dest	4	6	seeded	word 28826..28829 trial 0 stationary dispatch.decode.aLo	
+11713	dest	7	0	seeded	set 11712..11713 trial 0 stationary compact.packet.value	plan-0 / liveness
+7682	b	5	0	seeded	word 7677..7682 trial 0 stationary left.rightLane	final shift / body offset 186
+22650	next	22651	12508	seeded	word 22650..22655 trial 0 exit 12508 vs 22656	
+34099	dest	7	3	seeded	word 34096..34099 trial 2 stationary dispatch.decode.vHi	
+20914	move	0	1	seeded		
+17582	immediate	157	203	seeded	branch 17582..17583 trial 0 head slot 203 vs 157	plan-7 / body offset 96
+34185	next	34186	21873	seeded	branch 34185..34186 trial 0 exit 21873 vs 34196	
+36461	next	36462	21041	seeded	branch 36461..36462 trial 0 exit 21041 vs 36887	
+1451	dest	7	6	seeded	set 1450..1451 trial 0 stationary division.mask	
+4921	a	7	1	seeded	word 4920..4923 trial 0 stationary compact.tuple.0.outputs.0.hi	
+37316	move	0	1	seeded		
+1961	dest	7	0	seeded	set 1960..1961 trial 0 stationary decode.op	
+22906	next	22907	41645	seeded		
+25796	dest	5	4	seeded	word 25793..25798 trial 0 stationary division.quotient	
+11765	next	11766	13277	seeded	word 11761..11766 trial 0 exit 13277 vs 11767	plan-0 / liveness
+25558	alu	COPY	XOR	seeded	word 25557..25560 trial 0 stationary division.remainder	
+35863	next	35864	23896	seeded	sub 35849..35864 trial 0 exit 23896 vs 35865	
+16235	immediate	24	572	seeded	set 16235..16236 trial 0 head slot 572 vs 24	
+11195	alu	COPY	SHR	seeded	word 11192..11195 trial 1 stationary compact.tuple.1.parameter.0.lo	plan-0 / body offset 168
+41278	next	41279	24136	seeded	word 41276..41281 trial 0 exit 24136 vs 41282	
+2204	next	2205	9479	seeded	word 2201..2206 trial 0 exit 9479 vs 2207	
+35316	immediate	561	92	seeded		
+8606	a	7	5	seeded	word 8605..8610 trial 0 stationary compact.packet.test	plan-0 / liveness
+17173	immediate	157	398	seeded	branch 17173..17174 trial 0 head slot 398 vs 157	
+20638	immediate	92	3	seeded	sub 20634..20649 trial 0 stationary subtract.complement	
+24858	dest	4	1	seeded	word 24857..24862 trial 0 stationary dispatch.decode.test	
+19324	move	0	1	seeded		
+25341	next	25342	23452	seeded	set 25341..25342 trial 0 exit 23452 vs 25343	
+13397	immediate	157	464	seeded	word 13393..13398 trial 0 head slot 464 vs 157	
+30548	alu	COPY	ZERO	seeded	word 30547..30550 trial 0 stationary division.quotient	
+43517	immediate	152	119	seeded	word 43513..43518 trial 0 head slot 119 vs 152	plan-0 / body offset 157
+37622	move	0	2	seeded		
+17355	b	5	4	seeded	word 17350..17355 trial 3 stationary compact.packet.test	plan-3 / body offset 58
+40728	a	7	0	seeded	word 40725..40730 trial 0 stationary compact.packet.test	
+7563	move	0	2	seeded		
+15222	next	15223	4207	seeded	capture 15222..15223 trial 0 exit 4207 vs 15224	
+36052	op	SEEK	FLAGS	seeded		
+17907	move	0	2	seeded		
+42732	zero	42775	35481	seeded	branch 42731..42732 trial 0 exit 35481 vs 42775	
+14815	a	2	5	seeded		
+40356	alu	COPY	SHL	seeded	sub 40355..40370 trial 1 stationary subtract.complement	
+25307	op	PASS	PUBLISH	seeded		
+5145	immediate	155	171	seeded	word 5145..5148 trial 2 stationary compact.packet.mask	
+18887	move	0	2	seeded		
+28023	next	28024	39342	seeded	word 28022..28025 trial 0 exit 39342 vs 28026	
+14278	move	0	2	seeded		
+37712	op	SEEK	FLAGS	seeded		
+22150	next	22151	19111	seeded	word 22149..22152 trial 0 exit 19111 vs 22153	
+24146	dest	7	2	seeded	word 24143..24146 trial 2 stationary dispatch.decode.aHi	
+9128	immediate	155	225	seeded	word 9128..9131 trial 2 stationary compact.packet.mask	plan-0 / liveness
+28922	next	28923	24240	seeded	word 28921..28924 trial 0 exit 24240 vs 28925	
+28737	move	0	2	seeded		
+25629	next	25630	29407	seeded	word 25627..25632 trial 0 exit 29407 vs 25633	
+38493	next	38494	22860	seeded	word 38488..38493 trial 0 exit 22860 vs 38494	
+29147	next	29148	43192	seeded	word 29147..29150 trial 0 exit 43192 vs 29151	represented PUBLISH / liveness
+6037	op	SEEK	FLAGS	seeded		
+5098	immediate	155	12	seeded	set 5098..5099 trial 0 head slot 12 vs 155	
+38865	op	SEEK	FLAGS	seeded		
+32548	next	32549	7806	seeded	sub 32538..32553 trial 0 exit 7806 vs 32554	
+16094	dest	4	1	seeded	word 16093..16098 trial 0 stationary compact.packet.test	
+39361	zero	39365	6267	seeded	branch 39360..39361 trial 0 exit 6267 vs 39365	
+9848	op	SEEK	FLAGS	seeded		plan-0 / liveness
+14125	move	0	2	seeded		
+19330	a	7	2	seeded	sub 19325..19340 trial 0 stationary subtract.complement	
+9908	a	7	3	seeded	branch 9907..9908 trial 0 exit 9909 vs 12096	plan-0 / liveness
+19825	dest	5	6	seeded	sub 19818..19833 trial 0 stationary subtract.complement	
+15808	op	SEEK	FLAGS	seeded		plan-0 / liveness
+42281	alu	COPY	EQ	seeded		plan-0 / body offset 66
+39364	op	PASS	PUBLISH	seeded		
+13735	immediate	156	90	seeded	sub 13725..13740 trial 2 stationary compact.packet.left	
+28239	op	SEEK	FLAGS	seeded		
+29684	next	29685	2390	seeded	word 29679..29684 trial 0 exit 2390 vs 29685	
+28031	op	SEEK	FLAGS	seeded		
+15963	immediate	92	46	seeded	sub 15961..15976 trial 0 stationary out.op	
+32158	next	32159	25208	seeded	branch 32157..32158 trial 1 exit 25208 vs 32159	
+18306	dest	7	0	seeded	word 18303..18306 trial 2 stationary compact.tuple.3.mail.0.tag	plan-20 / body offset 88
+19154	dest	7	6	seeded	sub 19151..19166 trial 0 stationary subtract.complement	plan-26 / body offset 113
+26515	alu	AND	LT	seeded	word 26510..26515 trial 1 stationary division.test	
+14584	immediate	140	145	seeded	word 14584..14587 trial 2 stationary compact.packet.left	
+37613	next	37614	18300	seeded	word 37612..37615 trial 0 exit 18300 vs 37616	
+8081	move	0	1	seeded		
+16581	a	7	2	seeded	word 16580..16583 trial 0 stationary compact.tuple.3.parameter.7.lo	plan-0 / body offset 182
+27384	immediate	579	169	seeded	word 27384..27387 trial 2 stationary dispatch.left.word.3.hi	
+38931	op	SEEK	FLAGS	seeded		
+32621	immediate	0	2708	seeded		
+9434	next	9435	21805	seeded	word 9430..9435 trial 0 exit 21805 vs 9436	plan-0 / body offset 4
+31046	a	7	1	seeded	word 31043..31048 trial 0 stationary division.test	
+9189	next	9190	11573	seeded		plan-0 / liveness
+38713	next	38714	9113	seeded	branch 38713..38714 trial 0 exit 9113 vs 38727	plan-52 / body offset 1
+35392	immediate	96	378	seeded	sub 35382..35397 trial 2 stationary division.remainder	
+10106	dest	5	1	seeded	word 10103..10108 trial 0 stationary compact.packet.test	plan-0 / liveness
+31987	immediate	623	211	seeded	word 31983..31988 trial 0 head slot 211 vs 623	
+21411	alu	COPY	POPCOUNT	seeded		
+28787	op	SEEK	FLAGS	seeded		represented SEEK_WORD / body offset 116
+32430	next	32431	31726	seeded	word 32428..32431 trial 0 exit 31726 vs 32432	plan-37 / liveness
+553	a	7	4	seeded	branch 552..553 trial 0 exit 554 vs 657	
+6880	zero	7959	10962	seeded	branch 6879..6880 trial 0 exit 10962 vs 7959	
+32676	alu	SHR	LT	seeded		
+3221	immediate	16	564	seeded	word 3221..3224 trial 2 stationary out.leftLane	
+9181	next	9182	15929	seeded	branch 9180..9181 trial 1 exit 15929 vs 9182	plan-0 / liveness
+26083	move	0	2	seeded		
+42432	immediate	156	414	seeded	sub 42422..42437 trial 2 stationary compact.packet.left	plan-0 / liveness
+17744	dest	7	2	seeded	sub 17729..17744 trial 1 stationary compact.repetition.step	plan-10 / body offset 93
+9097	a	7	0	seeded	word 9094..9099 trial 0 stationary compact.packet.ptr	plan-0 / liveness
+14227	next	14228	16644	seeded		plan-0 / body offset 4
+26244	next	26245	17223	seeded	sub 26244..26259 trial 0 exit 17223 vs 26260	
+4589	next	4590	43321	seeded	word 4587..4592 trial 0 exit 43321 vs 4593	plan-0 / body offset 0
+38757	a	7	0	seeded	sub 38750..38765 trial 0 stationary subtract.complement	
+29838	alu	COPY	XOR	seeded	word 29837..29840 trial 0 stationary dispatch.decode.vLo	
+8413	dest	7	6	seeded	capture 8412..8413 trial 0 stationary compact.packet.tag	plan-0 / liveness
+27176	op	SEEK	FLAGS	seeded		
+1868	immediate	93	453	seeded	word 1868..1871 trial 2 stationary division.mask	plan-0 / liveness
+35536	immediate	97	410	seeded	set 35536..35537 trial 0 head slot 410 vs 97	
+2469	op	SEEK	FLAGS	seeded		
+33423	alu	COPY	SHR	seeded	word 33420..33425 trial 1 stationary dispatch.decode.test	
+26162	move	0	2	seeded		
+35609	alu	SHR	NOT	seeded	word 35606..35609 trial 0 stationary division.half	
+6387	a	7	2	seeded	word 6384..6389 trial 0 stationary compact.packet.test	
+23243	a	4	0	seeded	word 23240..23243 trial 0 stationary dispatch.decode.bLo	
+12066	op	SEEK	FLAGS	seeded		
+28885	immediate	574	365	seeded	word 28883..28886 trial 0 head slot 365 vs 574	
+36014	dest	7	5	seeded	word 36011..36014 trial 1 stationary division.quotient	
+22121	op	SEEK	FLAGS	seeded		plan-34 / body offset 133
+40349	b	5	2	seeded	word 40344..40349 trial 0 stationary compact.packet.test	
+13974	op	SEEK	FLAGS	seeded		plan-0 / liveness
+16712	op	SEEK	FLAGS	seeded		
+7495	next	7496	17330	seeded		plan-0 / body offset 4
+43337	alu	COPY	AND	seeded		
+37360	op	SEEK	FLAGS	seeded		
+30123	next	30124	25986	seeded	word 30123..30126 trial 0 exit 25986 vs 30127	
+34938	move	0	1	seeded		
+35590	alu	COPY	XOR	seeded	word 35587..35592 trial 0 stationary division.quotient	
+8733	next	8734	16113	seeded	word 8732..8735 trial 0 exit 16113 vs 8736	plan-0 / liveness
+12599	immediate	92	547	seeded	sub 12591..12606 trial 0 stationary subtract.complement	
+4191	a	7	4	seeded		plan-0 / liveness
+19368	immediate	159	139	seeded	sub 19354..19369 trial 0 head slot 139 vs 159	plan-26 / body offset 146
+24867	immediate	578	552	seeded	word 24865..24868 trial 0 head slot 552 vs 578	
+43976	immediate	152	70	seeded	word 43972..43977 trial 0 head slot 70 vs 152	plan-0 / body offset 184
+16649	move	0	2	seeded		
+11934	dest	7	6	seeded	set 11933..11934 trial 1 stationary center.fromLeft	
+8868	op	SEEK	FLAGS	seeded		plan-0 / liveness
+14764	immediate	75	308	seeded	word 14762..14767 trial 0 stationary compact.packet.ptr	
+16026	dest	5	1	seeded	word 16023..16028 trial 0 stationary compact.packet.test	
+9151	next	9152	29319	seeded	word 9149..9154 trial 0 exit 29319 vs 9155	plan-0 / body offset 4
+5838	next	5839	37077	seeded	branch 5838..5839 trial 0 exit 37077 vs 5840	plan-0 / body offset 4
+39357	alu	COPY	LT	seeded	word 39354..39359 trial 0 stationary compact.packet.test	
+13693	next	13694	28902	seeded	set 13693..13694 trial 0 exit 28902 vs 13695	plan-0 / body offset 4
+5836	next	5837	43366	seeded	word 5832..5837 trial 0 exit 43366 vs 5838	plan-0 / body offset 0
+22522	next	22523	42965	seeded	word 22520..22523 trial 0 exit 42965 vs 22524	plan-37 / liveness
+27925	immediate	569	624	seeded	branch 27925..27926 trial 0 head slot 624 vs 569	
+39208	op	SEEK	FLAGS	seeded		
+19011	move	0	1	seeded		
+2551	next	2552	38273	seeded	word 2551..2556 trial 0 exit 38273 vs 2557	plan-0 / body offset 4
+3465	op	SEEK	FLAGS	seeded		
+33693	move	0	1	seeded		
+36657	op	SEEK	FLAGS	seeded		
+43088	next	43089	19031	seeded	word 43084..43089 trial 0 exit 19031 vs 43090	
+27336	op	SEEK	FLAGS	seeded		
+16495	next	16496	5609	seeded	word 16492..16495 trial 0 exit 5609 vs 16496	
+10070	immediate	152	341	seeded	word 10066..10071 trial 0 head slot 341 vs 152	plan-0 / liveness
+39827	next	39828	2233	seeded	word 39822..39827 trial 0 exit 2233 vs 39828	
+11615	immediate	152	464	seeded	word 11611..11616 trial 0 head slot 464 vs 152	plan-0 / liveness
+14939	move	0	2	seeded		
+18993	op	SEEK	FLAGS	seeded		
+29029	move	0	1	seeded		
+31193	immediate	93	92	seeded	word 31191..31196 trial 7 stationary division.test	
+7633	next	7634	4286	seeded	set 7632..7633 trial 0 exit 4286 vs 7634	
+22175	immediate	485	342	seeded	word 22175..22180 trial 2 stationary compact.tuple.3.tape.flags.value	plan-34 / body offset 132
+11760	op	PASS	PUBLISH	seeded		
+30411	next	30352	32040	seeded	go 30411..30411 trial 0 exit 32040 vs 30352	
+8288	op	SEEK	FLAGS	seeded		plan-0 / liveness
+9249	dest	4	6	seeded	word 9248..9253 trial 0 stationary compact.packet.ptr	
+27643	op	SEEK	FLAGS	seeded		represented TEST / body offset 116
+28008	next	28009	31767	seeded	word 28007..28010 trial 0 exit 31767 vs 28011	
+19195	alu	ADD	OR	seeded	sub 19180..19195 trial 1 stationary compact.packet.abs	plan-26 / body offset 113
+30942	next	30943	31809	seeded	word 30937..30942 trial 0 exit 31809 vs 30943	
+2089	a	7	2	seeded	branch 2088..2089 trial 0 exit 2090 vs 2148	plan-0 / body offset 73
+4424	a	4	1	seeded		plan-0 / liveness
+9599	alu	COPY	ZERO	seeded	sub 9588..9603 trial 0 stationary compact.packet.left	plan-0 / liveness
+20567	op	SEEK	FLAGS	seeded		
+43627	immediate	152	234	seeded		plan-0 / liveness
+32185	op	SEEK	FLAGS	seeded		
+3603	immediate	169	527	seeded	set 3603..3604 trial 0 head slot 527 vs 169	
+14572	alu	COPY	SHR	seeded	sub 14559..14574 trial 0 stationary compact.packet.left	
+4498	next	4499	14066	seeded		plan-0 / liveness
+23087	immediate	245	68	seeded	word 23087..23090 trial 2 stationary dispatch.decode.aLo	
+3748	dest	7	6	seeded	word 3743..3748 trial 0 stationary compact.promotion.test	
+38316	dest	7	6	seeded	word 38313..38316 trial 2 stationary compact.tuple.3.outputs.2.hi	
+16765	op	SEEK	FLAGS	seeded		
+40783	immediate	159	467	seeded	word 40783..40788 trial 4 stationary compact.packet.test	
+27077	next	27078	22224	seeded	word 27076..27081 trial 0 exit 22224 vs 27082	
+16265	a	7	4	seeded	word 16264..16267 trial 0 stationary compact.tuple.3.X.tag	plan-0 / body offset 51
+20077	next	20078	26750	seeded	word 20072..20077 trial 0 exit 26750 vs 20078	
+3676	alu	COPY	ZERO	seeded	word 3675..3678 trial 0 stationary compact.lambda.state.lo	
+10259	dest	7	3	seeded	word 10256..10259 trial 1 stationary compact.packet.mask	
+43738	immediate	152	37	seeded	word 43734..43739 trial 0 head slot 37 vs 152	plan-0 / body offset 170
+14805	immediate	157	168	seeded	branch 14805..14806 trial 0 head slot 168 vs 157	
+10339	dest	7	1	seeded	word 10336..10339 trial 1 stationary compact.packet.mask	
+39718	alu	COPY	XOR	seeded	sub 39717..39732 trial 0 stationary subtract.complement	
+15019	op	SEEK	FLAGS	seeded		
+14742	next	14743	17764	seeded	word 14741..14746 trial 0 exit 17764 vs 14747	plan-0 / body offset 4
+12580	next	12581	25616	seeded	branch 12579..12580 trial 1 exit 25616 vs 12581	
+18869	next	18870	18732	seeded	sub 18857..18872 trial 0 exit 18732 vs 18873	
+34875	next	34876	24417	seeded	set 34874..34875 trial 0 exit 24417 vs 34876	
+6453	next	6454	15159	seeded		plan-0 / liveness
+18183	alu	COPY	EQ	seeded	word 18182..18187 trial 1 stationary compact.repetition.size	plan-52 / body offset 74
+18469	a	7	1	seeded	branch 18468..18469 trial 0 exit 18470 vs 18500	plan-23 / body offset 88
+42363	a	4	5	seeded		plan-0 / liveness
+35762	immediate	92	250	seeded	sub 35760..35775 trial 0 stationary subtract.complement	
+1166	next	1167	43478	seeded	word 1165..1168 trial 0 exit 43478 vs 1169	
+25188	next	25189	29199	seeded	word 25188..25191 trial 0 exit 29199 vs 25192	
+40480	next	40481	17736	seeded	sub 40471..40486 trial 0 exit 17736 vs 40487	
+28384	move	0	2	seeded		
+21384	next	21385	14067	seeded	sub 21378..21393 trial 0 exit 14067 vs 21394	
+39176	move	0	1	seeded		
+27262	move	0	1	seeded		
+26543	next	26544	4902	seeded	sub 26533..26548 trial 0 exit 4902 vs 26549	
+18979	op	SEEK	FLAGS	seeded		plan-26 / body offset 113
+8895	next	8896	20312	seeded	word 8893..8898 trial 0 exit 20312 vs 8899	plan-0 / body offset 4
+35401	alu	COPY	XOR	seeded	word 35398..35403 trial 0 stationary division.quotient	
+11471	move	0	2	seeded		
+2774	zero	2830	21147	seeded	branch 2773..2774 trial 0 exit 21147 vs 2830	plan-0 / body offset 4
+19055	immediate	160	382	seeded	word 19053..19058 trial 2 stationary compact.packet.test	
+23120	move	0	2	seeded		
+29131	immediate	334	146	seeded	word 29131..29134 trial 2 stationary dispatch.decode.aLo	
+30172	immediate	569	637	seeded	word 30168..30173 trial 0 head slot 637 vs 569	
+37468	op	SEEK	FLAGS	seeded		
+35564	next	35565	24090	seeded	word 35562..35567 trial 0 exit 24090 vs 35568	
+41394	next	41395	27470	seeded	word 41392..41397 trial 0 exit 27470 vs 41398	
+29843	move	0	1	seeded		
+39313	move	0	2	seeded		
+19501	immediate	92	287	seeded	sub 19499..19514 trial 0 stationary subtract.complement	plan-26 / body offset 113
+27857	next	27858	11646	seeded		represented PASS / body offset 1
+41636	dest	4	1	seeded	sub 41635..41650 trial 0 stationary subtract.complement	
+34592	a	7	6	seeded	word 34591..34596 trial 0 stationary dispatch.decode.test	
+21296	op	SEEK	FLAGS	seeded		
+11200	a	1	4	seeded		plan-0 / body offset 169
+14171	immediate	92	456	seeded	sub 14169..14184 trial 0 stationary subtract.complement	
+18642	b	5	2	seeded	sub 18627..18642 trial 0 stationary compact.repetition.step	plan-26 / body offset 113
+29578	op	SEEK	FLAGS	seeded		
+34370	immediate	569	404	seeded	word 34366..34371 trial 0 head slot 404 vs 569	
+360	next	361	18581	seeded	word 360..363 trial 0 exit 18581 vs 364	left donor / body offset 3
+13727	immediate	92	97	seeded	sub 13725..13740 trial 0 stationary subtract.complement	
+206	next	207	14919	seeded	set 205..206 trial 0 exit 14919 vs 207	
+39140	next	39141	8935	seeded	word 39138..39143 trial 0 exit 8935 vs 39144	
+41701	op	SEEK	FLAGS	seeded		
+43996	move	0	2	seeded		
+37473	next	37474	4467	seeded	word 37468..37473 trial 0 exit 4467 vs 37474	
+36465	op	SEEK	FLAGS	seeded		
+29128	move	0	1	seeded		
+31883	next	31884	3052	seeded	branch 31883..31884 trial 0 exit 3052 vs 31886	
+34930	next	34931	20390	seeded	word 34929..34932 trial 0 exit 20390 vs 34933	
+19290	next	19291	20480	seeded	word 19285..19290 trial 0 exit 20480 vs 19291	
+18282	next	18283	20222	seeded	sub 18267..18282 trial 0 exit 20222 vs 18283	plan-20 / body offset 88
+26750	move	0	2	seeded		
+17674	move	0	2	seeded		
+17467	immediate	532	592	seeded	word 17467..17472 trial 2 stationary compact.repetition.size	plan-35 / body offset 168
+26963	dest	4	5	seeded	word 26962..26965 trial 0 stationary division.quotient	
+2235	next	2236	34507	seeded	branch 2234..2235 trial 1 exit 34507 vs 2236	
+1080	immediate	75	631	seeded	word 1078..1083 trial 0 stationary division.quotient	
+41748	op	SEEK	FLAGS	seeded		
+35409	next	35410	35304	seeded	word 35409..35412 trial 0 exit 35304 vs 35413	
+29353	next	29354	22442	seeded	word 29351..29354 trial 0 exit 22442 vs 29355	
+17151	next	17152	143	seeded	word 17151..17156 trial 0 exit 143 vs 17157	
+22007	op	SEEK	FLAGS	seeded		
+8037	next	8038	23367	seeded	word 8034..8039 trial 0 exit 23367 vs 8040	plan-0 / body offset 4
+39385	immediate	159	132	seeded	word 39385..39390 trial 6 stationary compact.packet.test	
+19647	move	0	2	seeded		
+17237	move	0	1	seeded		
+11619	next	11620	19799	seeded	word 11619..11624 trial 0 exit 19799 vs 11625	plan-0 / body offset 4
+8961	alu	COPY	SHL	seeded	word 8960..8965 trial 1 stationary compact.packet.test	plan-0 / liveness
+23469	immediate	6	16383	seeded	set 23468..23469 trial 0 stationary dispatch.decode.constant	
+43100	immediate	75	19	seeded	sub 43094..43109 trial 0 stationary subtract.complement	plan-0 / liveness
+16288	op	SEEK	FLAGS	seeded		plan-0 / body offset 61
+35431	next	35432	25158	seeded	word 35429..35432 trial 0 exit 25158 vs 35433	
+29433	a	7	2	seeded	word 29432..29435 trial 0 stationary dispatch.decode.vLo	
+24195	move	0	1	seeded		
+3403	op	SEEK	FLAGS	seeded		
+22943	next	22944	458	seeded		
+5697	dest	7	6	seeded	set 5696..5697 trial 0 stationary compact.packet.mask	
+4490	next	4491	18732	seeded	set 4490..4491 trial 0 exit 18732 vs 4492	plan-0 / body offset 4
+3954	immediate	51	607	seeded	word 3952..3957 trial 6 stationary compact.packet.test	
+42547	move	0	2	seeded		
+22912	alu	AND	NOT	seeded		
+23884	immediate	1	10322	seeded	set 23883..23884 trial 0 stationary dispatch.left.move	
+41779	next	41780	26008	seeded	set 41779..41780 trial 0 exit 26008 vs 41781	
+38861	next	38862	25571	seeded	set 38861..38862 trial 0 exit 25571 vs 38863	left donor / body offset 3
+18018	move	0	1	seeded		
+20966	dest	5	2	seeded	sub 20953..20968 trial 0 stationary compact.packet.abs	
+29408	move	0	2	seeded		
+41553	alu	COPY	XOR	seeded	sub 41548..41563 trial 0 stationary subtract.complement	
+5321	next	5322	33315	seeded	word 5320..5325 trial 0 exit 33315 vs 5326	plan-0 / body offset 4
+9448	immediate	92	459	seeded	sub 9440..9455 trial 0 stationary subtract.complement	plan-0 / liveness
+18601	b	5	4	seeded	word 18596..18601 trial 3 stationary compact.packet.test	plan-25 / body offset 71
+43476	a	4	0	seeded		plan-0 / liveness
+35226	next	35227	13692	seeded	set 35226..35227 trial 0 exit 13692 vs 35228	
+10872	next	10873	10905	seeded	branch 10871..10872 trial 1 exit 10905 vs 10873	plan-0 / liveness
+14186	next	14187	2232	seeded	word 14186..14191 trial 0 exit 2232 vs 14192	plan-0 / body offset 46
+24494	immediate	579	240	seeded	word 24492..24495 trial 0 head slot 240 vs 579	
+2207	next	2208	40393	seeded	branch 2207..2208 trial 0 exit 40393 vs 2209	
+24461	next	24462	30659	seeded	word 24461..24466 trial 0 exit 30659 vs 24467	
+16739	next	16745	21629	seeded	branch 16738..16739 trial 1 exit 21629 vs 16745	plan-0 / body offset 73
+35660	op	SEEK	FLAGS	seeded		
+20087	next	20088	26272	seeded	sub 20083..20098 trial 0 exit 26272 vs 20099	
+28756	alu	COPY	SHR	seeded	word 28753..28758 trial 1 stationary dispatch.decode.pos	
+41522	alu	NOT	POPCOUNT	seeded	sub 41519..41534 trial 0 stationary subtract.complement	
+3251	a	7	2	seeded	word 3248..3253 trial 1 stationary out.leftLane	
+15497	op	SEEK	FLAGS	seeded		
+42000	immediate	156	36	seeded	sub 41986..42001 trial 0 head slot 36 vs 156	plan-0 / liveness
+20111	op	PASS	PUBLISH	seeded		
+19374	next	19375	20748	seeded	word 19372..19377 trial 0 exit 20748 vs 19378	plan-26 / body offset 113
+25342	move	0	2	seeded		
+15052	next	15053	13080	seeded	word 15052..15057 trial 0 exit 13080 vs 15058	
+1256	alu	COPY	OR	seeded	word 1253..1258 trial 0 stationary temporary.flag	
+13185	dest	7	5	seeded	set 13184..13185 trial 0 stationary compact.packet.value	
+18349	next	18350	10187	seeded	word 18347..18352 trial 0 exit 10187 vs 18353	plan-21 / body offset 1
+15060	next	15061	16271	seeded	word 15060..15065 trial 0 exit 16271 vs 15066	plan-0 / body offset 4
+28749	op	SEEK	FLAGS	seeded		represented SEEK / body offset 116
+29663	dest	7	3	seeded	set 29662..29663 trial 0 stationary dispatch.decode.constant	
+7773	op	SEEK	FLAGS	seeded		plan-0 / liveness
+19493	next	19494	6051	seeded	word 19488..19493 trial 0 exit 6051 vs 19494	
+38317	op	PASS	PUBLISH	seeded		
+14046	op	SEEK	FLAGS	seeded		plan-0 / liveness
+14744	alu	COPY	NOT	seeded	word 14741..14746 trial 0 stationary compact.packet.test	
+28328	next	28329	7244	seeded	word 28325..28328 trial 0 exit 7244 vs 28329	
+7999	op	SEEK	FLAGS	seeded		
+6833	next	6834	9611	seeded	capture 6832..6833 trial 0 exit 9611 vs 6834	plan-0 / liveness
+1579	dest	5	1	seeded	word 1576..1581 trial 1 stationary division.test	
+11949	next	11950	12211	seeded	word 11948..11953 trial 0 exit 12211 vs 11954	plan-0 / liveness
+40981	alu	COPY	XOR	seeded	sub 40968..40983 trial 0 stationary compact.packet.abs	
+2729	alu	COPY	XOR	seeded	word 2726..2731 trial 0 stationary temporary.flag	
+21755	move	0	1	seeded		
+31009	a	7	2	seeded	branch 31008..31009 trial 0 exit 31015 vs 31010	
+2074	alu	COPY	SHR	seeded	word 2071..2076 trial 2 stationary division.test	
+10830	immediate	75	592	seeded	word 10828..10833 trial 0 stationary compact.packet.ptr	plan-0 / liveness
+36009	immediate	96	554	seeded	word 36007..36010 trial 0 head slot 554 vs 96	
+8952	op	SEEK	FLAGS	seeded		strict equality stays / liveness
+3678	next	3679	22238	seeded	word 3675..3678 trial 0 exit 22238 vs 3679	plan-0 / body offset 4
+5644	move	0	1	seeded		
+18422	next	18423	3952	seeded	set 18421..18422 trial 0 exit 3952 vs 18423	
+31440	next	31441	20511	seeded	sub 31430..31445 trial 0 exit 20511 vs 31446	
+8765	op	SEEK	FLAGS	seeded		plan-0 / liveness
+15221	move	0	2	seeded		
+19574	immediate	1	51296	seeded	set 19573..19574 trial 0 stationary compact.packet.width	plan-26 / body offset 113
+44117	a	6	7	seeded		plan-0 / body offset 188
+9021	dest	4	5	seeded	word 9020..9025 trial 0 stationary compact.packet.test	plan-0 / liveness
+9011	a	6	7	seeded	capture 9010..9011 trial 0 stationary compact.packet.word	
+32728	immediate	562	265	seeded	capture 32728..32729 trial 0 head slot 265 vs 562	
+10573	op	SEEK	FLAGS	seeded		plan-0 / liveness
+41441	next	41442	7528	seeded	sub 41432..41447 trial 0 exit 7528 vs 41448	
+2972	zero	2974	22407	seeded	branch 2971..2972 trial 0 exit 22407 vs 2974	
+11342	next	11343	21730	seeded		plan-0 / body offset 4
+21101	alu	NOT	SHL	seeded	sub 21098..21113 trial 0 stationary subtract.complement	
+386	op	SEEK	FLAGS	seeded		
+1130	next	1131	42397	seeded	word 1126..1131 trial 0 exit 42397 vs 1132	
+18331	op	SEEK	FLAGS	seeded		plan-21 / body offset 0
+39891	next	39892	3172	seeded	sub 39891..39906 trial 0 exit 3172 vs 39907	
+13372	op	SEEK	FLAGS	seeded		
+27180	move	0	1	seeded		
+11468	immediate	75	106	seeded	word 11466..11471 trial 0 stationary compact.packet.ptr	plan-0 / liveness
+1253	op	SEEK	FLAGS	seeded		
+509	immediate	97	230	seeded	word 509..512 trial 2 stationary decode.handle	left donor / liveness
+33763	immediate	574	125	seeded	word 33761..33764 trial 0 head slot 125 vs 574	
+20647	next	20648	39318	seeded	sub 20634..20649 trial 0 exit 39318 vs 20650	
+44098	dest	4	1	seeded	word 44097..44100 trial 0 stationary compact.packet.word	plan-0 / body offset 188
+32801	dest	7	3	seeded	set 32800..32801 trial 1 stationary dispatch.decode.vHi	
+33371	op	SEEK	FLAGS	seeded		
+27513	next	27514	8447	seeded	word 27511..27514 trial 0 exit 8447 vs 27515	plan-37 / body offset 1
+16821	next	16822	1508	seeded	word 16819..16824 trial 0 exit 1508 vs 16825	
+22696	next	22697	24760	seeded	word 22694..22699 trial 0 exit 24760 vs 22700	
+21744	move	0	2	seeded		
+1522	op	SEEK	FLAGS	seeded		
+21360	dest	4	5	seeded		
+37513	alu	COPY	XOR	seeded	word 37510..37515 trial 0 stationary compact.tuple.3.invalid.value	
+41517	immediate	4	52635	seeded	set 41516..41517 trial 0 stationary compact.tuple.3.X.tag	
+11095	next	11096	43229	seeded	set 11095..11096 trial 0 exit 43229 vs 11097	plan-0 / liveness
+8587	a	4	5	seeded	word 8584..8587 trial 0 stationary compact.tuple.1.inputs.0.lo	plan-0 / body offset 61
+35048	op	SEEK	FLAGS	seeded		
+27453	next	27454	36230	seeded	word 27448..27453 trial 0 exit 36230 vs 27454	
+11796	next	11797	8392	seeded	word 11794..11799 trial 0 exit 8392 vs 11800	plan-0 / liveness
+11736	next	11737	16606	seeded	word 11734..11739 trial 0 exit 16606 vs 11740	ballot live / body offset 35
+27362	a	7	1	seeded	word 27361..27364 trial 0 stationary dispatch.left.word.2.lo	
+4850	b	5	0	seeded	sub 4841..4856 trial 0 stationary subtract.complement	
+19931	immediate	539	142	seeded	set 19931..19932 trial 0 head slot 142 vs 539	
+40658	next	40659	26914	seeded	sub 40649..40664 trial 0 exit 26914 vs 40665	
+25650	op	SEEK	FLAGS	seeded		
+4840	a	4	0	seeded	word 4837..4840 trial 0 stationary compact.packet.mask	
+12943	next	12944	34337	seeded	branch 12943..12944 trial 0 exit 34337 vs 16233	plan-0 / body offset 4
+3373	op	SEEK	FLAGS	seeded		plan-0 / liveness
+28161	next	28162	28445	seeded	word 28160..28163 trial 0 exit 28445 vs 28164	
+30671	immediate	95	82	seeded	branch 30671..30672 trial 0 head slot 82 vs 95	
+21476	move	0	2	seeded		
+13846	dest	5	0	seeded	word 13843..13848 trial 0 stationary compact.packet.test	
+8057	next	8058	31678	seeded	word 8054..8059 trial 0 exit 31678 vs 8060	plan-0 / body offset 4
+5655	a	4	0	seeded		plan-0 / liveness
+32730	move	0	1	seeded		
+27187	op	SEEK	FLAGS	seeded		
+22085	op	SEEK	FLAGS	seeded		plan-34 / body offset 133
+23631	dest	7	0	seeded	word 23626..23631 trial 0 stationary dispatch.decode.test	
+28811	op	SEEK	FLAGS	seeded		
+38718	next	38719	16669	seeded	word 38715..38718 trial 0 exit 16669 vs 38719	
+13187	alu	COPY	SHL	seeded	word 13186..13191 trial 1 stationary compact.packet.test	
+42323	next	42324	8988	seeded		
+33056	alu	COPY	EQ	seeded	word 33053..33056 trial 1 stationary dispatch.decode.bLo	
+12538	op	SEEK	FLAGS	seeded		
+3774	alu	EQ	ADD	seeded	word 3769..3774 trial 0 stationary compact.promotion.test	
+32922	alu	COPY	OR	seeded	word 32919..32922 trial 0 stationary dispatch.decode.aLo	
+6406	alu	ADD	ZERO	seeded	word 6401..6406 trial 2 stationary compact.packet.ptr	plan-0 / liveness
+8134	next	8135	25525	seeded	set 8134..8135 trial 0 exit 25525 vs 8136	plan-0 / body offset 4
+40044	op	SEEK	FLAGS	seeded		
+32713	dest	4	2	seeded		
+10203	next	10204	1220	seeded	branch 10203..10204 trial 0 exit 1220 vs 12096	plan-0 / liveness
+3126	immediate	94	72	seeded	word 3126..3131 trial 2 stationary division.test	
+43285	a	4	3	seeded		plan-0 / liveness
+1410	immediate	95	563	seeded	branch 1410..1411 trial 0 head slot 563 vs 95	
+30827	immediate	0	22111	seeded	set 30826..30827 trial 0 stationary division.remainder	
+5726	next	5727	3411	seeded	branch 5725..5726 trial 1 exit 3411 vs 5727	
+14938	next	14939	39284	seeded	word 14936..14941 trial 0 exit 39284 vs 14942	plan-0 / liveness
+37543	op	SEEK	FLAGS	seeded		
+38346	immediate	545	168	seeded		plan-47 / body offset 93
+8697	dest	7	1	seeded	sub 8682..8697 trial 0 stationary compact.packet.left	plan-0 / liveness
+33223	a	7	5	seeded	word 33222..33225 trial 0 stationary dispatch.decode.vHi	
+1152	next	1153	25013	seeded	word 1150..1153 trial 0 exit 25013 vs 1154	
+12876	next	12877	29958	seeded		plan-0 / body offset 4
+1574	op	SEEK	FLAGS	seeded		
+27328	dest	4	2	seeded	word 27327..27330 trial 0 stationary dispatch.left.word.0.hi	
+27883	next	27884	20767	seeded	word 27880..27885 trial 0 exit 20767 vs 27886	represented PASS / body offset 113
+12808	a	7	1	seeded	branch 12807..12808 trial 0 exit 12809 vs 16233	
+26236	alu	COPY	SHR	seeded	word 26235..26240 trial 1 stationary division.test	
+23717	move	0	1	seeded		
+28664	next	28665	15496	seeded	branch 28664..28665 trial 0 exit 15496 vs 28675	
+43119	next	43120	6410	seeded	word 43119..43124 trial 0 exit 6410 vs 43125	
+28962	next	28963	42661	seeded	word 28960..28965 trial 0 exit 42661 vs 28966	represented SEEK_WORD / liveness
+8592	next	8593	3464	seeded		plan-0 / liveness
+13848	move	0	1	seeded		
+12142	op	SEEK	FLAGS	seeded		
+6623	a	4	5	seeded	word 6620..6623 trial 0 stationary compact.tuple.0.tape.words.3.hi	
+43244	next	43245	3966	seeded	word 43242..43245 trial 0 exit 3966 vs 43246	
+17402	dest	5	6	seeded	word 17399..17404 trial 0 stationary compact.packet.test	plan-35 / body offset 96
+3423	op	SEEK	FLAGS	seeded		plan-0 / liveness
+7266	next	7267	31625	seeded		plan-0 / body offset 4
+27276	move	0	2	seeded		
+38810	move	0	1	seeded		
+13957	zero	13958	44175	seeded	branch 13956..13957 trial 0 exit 44175 vs 13958	plan-0 / liveness
+3771	op	SEEK	FLAGS	seeded		
+8639	next	8640	12288	seeded		plan-0 / liveness
+21881	immediate	500	347	seeded	set 21881..21882 trial 0 head slot 347 vs 500	
+24796	dest	7	6	seeded	set 24795..24796 trial 0 stationary dispatch.decode.constant	
+37234	alu	COPY	OR	seeded	word 37231..37234 trial 0 stationary dispatch.right.word.6.lo	
+40435	immediate	157	118	seeded	word 40431..40436 trial 0 head slot 118 vs 157	
+9031	dest	7	0	seeded	word 9028..9031 trial 2 stationary compact.tuple.1.outputs.0.lo	
+2171	op	SEEK	FLAGS	seeded		
+33408	dest	5	0	seeded	word 33405..33410 trial 0 stationary dispatch.decode.temp	
+13733	next	13734	32562	seeded	sub 13725..13740 trial 0 exit 32562 vs 13741	plan-0 / liveness
+11672	a	7	5	seeded	word 11669..11674 trial 0 stationary compact.packet.ptr	plan-0 / liveness
+32915	op	SEEK	FLAGS	seeded		
+37518	a	7	4	seeded	sub 37517..37532 trial 0 stationary subtract.complement	plan-46 / body offset 75
+14015	op	SEEK	FLAGS	seeded		
+30789	next	30730	134	seeded	go 30789..30789 trial 0 exit 134 vs 30730	
+3713	immediate	192	639	seeded	word 3709..3714 trial 0 head slot 639 vs 192	
+1037	op	SEEK	FLAGS	seeded		
+31183	op	SEEK	FLAGS	seeded		
+33265	alu	COPY	NOT	seeded	word 33264..33269 trial 0 stationary dispatch.decode.test	
+15388	move	0	2	seeded		
+24377	alu	COPY	ADD	seeded	word 24374..24377 trial 0 stationary dispatch.decode.vLo	
+14506	immediate	399	517	seeded	set 14506..14507 trial 0 head slot 517 vs 399	
+13880	alu	COPY	SHL	seeded	sub 13873..13888 trial 0 stationary subtract.complement	
+1780	next	1781	1500	seeded	word 1775..1780 trial 0 exit 1500 vs 1781	
+27704	op	SEEK	FLAGS	seeded		
+44019	alu	COPY	AND	seeded	word 44018..44023 trial 1 stationary compact.packet.ptr	plan-0 / liveness
+1837	alu	COPY	ADD	seeded	word 1834..1839 trial 0 stationary out.gradeRight	
+39524	immediate	159	194	seeded	sub 39514..39529 trial 2 stationary compact.packet.abs	
+7336	immediate	4	33651	seeded	set 7335..7336 trial 0 stationary compact.packet.value	
+23599	immediate	0	46857	seeded	set 23598..23599 trial 0 stationary dispatch.decode.vHi	
+26105	op	SEEK	FLAGS	seeded		
+570	next	571	34159	seeded	word 570..573 trial 0 exit 34159 vs 574	
+815	next	816	37839	seeded	set 814..815 trial 0 exit 37839 vs 816	missing center / liveness
+43877	dest	7	0	seeded	set 43876..43877 trial 0 stationary compact.packet.tag	plan-0 / body offset 179
+35946	op	SEEK	FLAGS	seeded		
+15598	next	15599	30436	seeded		
+20593	immediate	1	27947	seeded	set 20592..20593 trial 0 stationary compact.packet.width	
+11394	a	7	6	seeded	branch 11393..11394 trial 0 exit 11395 vs 12096	plan-0 / liveness
+38246	dest	5	0	seeded	word 38243..38248 trial 0 stationary compact.packet.test	plan-46 / body offset 75
+37902	dest	7	6	seeded	sub 37899..37914 trial 0 stationary subtract.complement	plan-42 / body offset 73
+9003	immediate	152	440	seeded		plan-0 / liveness
+30445	op	SEEK	FLAGS	seeded		
+43227	immediate	76	130	seeded		plan-0 / body offset 116
+26418	next	26419	13640	seeded	word 26418..26423 trial 0 exit 13640 vs 26424	
+30843	a	7	1	seeded	word 30840..30845 trial 1 stationary division.test	
+27916	next	27917	32416	seeded	branch 27915..27916 trial 1 exit 32416 vs 27917	represented WORD / body offset 154
+31437	move	0	2	seeded		
+1962	move	0	1	seeded		
+43384	next	43385	22156	seeded	set 43383..43384 trial 0 exit 22156 vs 43385	
+29461	a	7	0	seeded	branch 29460..29461 trial 0 exit 29462 vs 29467	
+19871	immediate	157	426	seeded	branch 19871..19872 trial 0 head slot 426 vs 157	
+37289	op	SEEK	FLAGS	seeded		
+3570	op	SEEK	FLAGS	seeded		
+42636	dest	4	0	seeded	word 42635..42640 trial 0 stationary compact.packet.ptr	
+32419	a	4	0	seeded	word 32416..32419 trial 0 stationary dispatch.right.word.4.hi	
+7740	alu	COPY	AND	seeded	word 7737..7742 trial 1 stationary compact.packet.test	
+18035	next	18036	42886	seeded	word 18035..18038 trial 0 exit 42886 vs 18039	plan-15 / body offset 0
+40828	move	0	1	seeded		
+24140	alu	COPY	NOT	seeded	word 24139..24142 trial 0 stationary dispatch.decode.aLo	
+3700	next	3701	4474	seeded	word 3699..3704 trial 0 exit 4474 vs 3705	
+16186	dest	7	2	seeded	set 16185..16186 trial 0 stationary compact.packet.value	
+28034	next	28035	19427	seeded	word 28033..28038 trial 0 exit 19427 vs 28039	represented WORD / body offset 113
+11321	immediate	152	11	seeded	word 11321..11326 trial 2 stationary compact.packet.ptr	plan-0 / liveness
+42376	next	42377	6799	seeded		plan-0 / liveness
+39207	next	39208	17311	seeded	word 39204..39209 trial 0 exit 17311 vs 39210	left donor / body offset 51
+2367	dest	5	3	seeded	sub 2360..2375 trial 0 stationary subtract.complement	
+32622	move	0	2	seeded		
+8047	next	8048	8962	seeded	word 8042..8047 trial 0 exit 8962 vs 8048	plan-0 / liveness
+40652	dest	7	4	seeded	sub 40649..40664 trial 0 stationary subtract.complement	
+20366	next	20367	35642	seeded	word 20362..20367 trial 0 exit 35642 vs 20368	
+36448	op	PASS	PUBLISH	seeded		
+10550	immediate	157	191	seeded	word 10546..10551 trial 0 head slot 191 vs 157	strict equality stays / body offset 179
+40945	op	SEEK	FLAGS	seeded		
+35147	op	SEEK	FLAGS	seeded		
+1196	next	1197	35255	seeded	sub 1192..1207 trial 0 exit 35255 vs 1208	
+19752	a	7	5	seeded	word 19749..19754 trial 0 stationary compact.packet.test	plan-26 / body offset 113
+48	move	0	1	seeded		
+20451	immediate	160	614	seeded	word 20449..20454 trial 2 stationary compact.packet.test	
+558	next	559	4735	seeded	word 558..561 trial 0 exit 4735 vs 562	
+4985	next	4986	22690	seeded	word 4985..4990 trial 0 exit 22690 vs 4991	
+4778	next	4779	34251	seeded	word 4778..4783 trial 0 exit 34251 vs 4784	plan-0 / body offset 4
+4106	a	4	0	seeded	sub 4097..4112 trial 0 stationary subtract.complement	
+6569	immediate	0	1	seeded		
+37148	alu	COPY	EQ	seeded	word 37147..37152 trial 1 stationary dispatch.decode.test	
+29563	immediate	569	426	seeded	word 29559..29564 trial 0 head slot 426 vs 569	
+3384	immediate	26	18	seeded		
+17966	next	17967	15246	seeded	word 17965..17970 trial 0 exit 15246 vs 17971	
+27666	a	4	2	seeded	word 27663..27666 trial 0 stationary division.mask	represented PUBLISH / body offset 115
+24862	move	0	2	seeded		
+25583	immediate	95	500	seeded	word 25579..25584 trial 0 head slot 500 vs 95	
+26453	next	26454	28222	seeded	word 26449..26454 trial 0 exit 28222 vs 26455	
+31422	move	0	1	seeded		
+15230	op	SEEK	FLAGS	seeded		
+20253	a	7	3	seeded	branch 20252..20253 trial 0 exit 20254 vs 20257	
+22567	dest	7	2	seeded	word 22564..22567 trial 1 stationary dispatch.decode.seam	
+4119	move	0	2	seeded		
+18679	op	SEEK	FLAGS	seeded		
+26702	immediate	242	317	seeded	word 26702..26705 trial 2 stationary dispatch.decode.aHi	
+18162	immediate	531	264	seeded	sub 18152..18167 trial 2 stationary compact.repetition.step	plan-18 / body offset 90
+39697	a	4	5	seeded	sub 39688..39703 trial 0 stationary subtract.complement	
+6368	a	7	5	seeded	sub 6367..6382 trial 0 stationary subtract.complement	
+2508	immediate	114	600	seeded	set 2508..2509 trial 0 head slot 600 vs 114	
+1681	next	1682	25768	seeded	word 1676..1681 trial 0 exit 25768 vs 1682	plan-0 / body offset 4
+35459	alu	COPY	NOT	seeded	word 35456..35461 trial 0 stationary division.remainder	
+34573	op	PASS	PUBLISH	seeded		
+31613	zero	31623	20749	seeded	branch 31612..31613 trial 0 exit 20749 vs 31623	represented TAG_OUT / body offset 120
+14183	next	14184	236	seeded	sub 14169..14184 trial 0 exit 236 vs 14185	plan-0 / liveness
+29899	op	SEEK	FLAGS	seeded		
+32523	immediate	96	404	seeded	word 32523..32528 trial 2 stationary division.remainder	
+33673	move	0	1	seeded		
+17941	immediate	92	39	seeded	sub 17937..17952 trial 0 stationary subtract.complement	plan-14 / body offset 88
+33390	op	SEEK	FLAGS	seeded		
+36366	immediate	94	643	seeded	word 36366..36371 trial 2 stationary division.test	
+30273	immediate	319	550	seeded	word 30273..30278 trial 2 stationary division.test	
+6331	op	SEEK	FLAGS	seeded		plan-0 / liveness
+31013	dest	7	2	seeded	word 31010..31013 trial 1 stationary division.mask	
+43246	immediate	75	504	seeded	sub 43246..43261 trial 0 stationary subtract.complement	plan-0 / liveness
+28830	immediate	323	19	seeded	word 28830..28833 trial 2 stationary dispatch.decode.aHi	
+12878	next	12879	44016	seeded	capture 12878..12879 trial 0 exit 44016 vs 12880	plan-0 / liveness
+42767	a	4	3	seeded	sub 42758..42773 trial 0 stationary subtract.complement	plan-0 / liveness
+28732	op	SEEK	FLAGS	seeded		represented GEOMETRY / body offset 132
+30854	op	SEEK	FLAGS	seeded		
+16239	op	SEEK	FLAGS	seeded		
+15401	alu	COPY	ZERO	seeded	word 15400..15405 trial 0 stationary compact.packet.ptr	plan-0 / liveness
+19017	dest	4	2	seeded	sub 19006..19021 trial 0 stationary compact.packet.abs	plan-26 / body offset 113
+1859	alu	SHR	ADD	seeded	word 1856..1859 trial 0 stationary division.half	
+9717	immediate	1	5538	seeded	set 9716..9717 trial 0 stationary compact.packet.value	plan-0 / liveness
+20104	alu	COPY	OR	seeded	word 20101..20106 trial 0 stationary compact.packet.test	
+23707	move	0	2	seeded		
+20061	next	20062	23252	seeded	sub 20054..20069 trial 0 exit 23252 vs 20070	
+7009	next	7010	8913	seeded	capture 7008..7009 trial 0 exit 8913 vs 7010	plan-0 / liveness
+8496	immediate	152	88	seeded	word 8496..8501 trial 2 stationary compact.packet.ptr	plan-0 / liveness
+7012	next	7013	15354	seeded	word 7010..7015 trial 0 exit 15354 vs 7016	plan-0 / liveness
+36553	next	36554	31380	seeded	word 36553..36556 trial 0 exit 31380 vs 36557	
+17291	move	0	1	seeded		
+39037	immediate	157	263	seeded	word 39037..39042 trial 2 stationary compact.packet.test	
+34084	op	SEEK	FLAGS	seeded		
+27737	a	4	2	seeded		represented PASS / body offset 116
+32408	immediate	408	558	seeded	word 32408..32411 trial 2 stationary dispatch.right.word.3.hi	
+30333	immediate	94	563	seeded	word 30331..30334 trial 0 head slot 563 vs 94	
+39792	move	0	1	seeded		
+42459	a	7	2	seeded		plan-0 / body offset 77
+27441	next	27442	6518	seeded	word 27441..27444 trial 0 exit 6518 vs 27445	
+40942	move	0	1	seeded		
+12358	alu	EQ	NOT	seeded	word 12353..12358 trial 0 stationary compact.packet.test	
+21787	alu	EQ	SHL	seeded	word 21782..21787 trial 0 stationary compact.packet.test	
+7560	immediate	152	608	seeded		plan-0 / liveness
+39606	dest	4	2	seeded	sub 39601..39616 trial 0 stationary subtract.complement	
+23962	dest	5	2	seeded	word 23959..23964 trial 0 stationary dispatch.decode.test	
+34470	immediate	11	3276	seeded	set 34469..34470 trial 0 stationary dispatch.decode.constant	
+35415	immediate	93	224	seeded	set 35415..35416 trial 0 head slot 224 vs 93	
+38784	next	38785	22565	seeded	set 38783..38784 trial 0 exit 22565 vs 38785	left donor / body offset 3
+12105	dest	7	0	seeded	set 12104..12105 trial 1 stationary center.rightLane	
+16594	next	16595	29981	seeded	word 16592..16595 trial 0 exit 29981 vs 16596	plan-0 / body offset 1
+9718	op	SEEK	FLAGS	seeded		
+34353	immediate	570	153	seeded		
+34050	op	SEEK	FLAGS	seeded		
+22563	move	0	2	seeded		
+11605	dest	5	6	seeded		plan-0 / liveness
+26426	next	26427	16370	seeded	word 26424..26429 trial 0 exit 16370 vs 26430	
+23271	alu	COPY	AND	seeded	word 23270..23275 trial 1 stationary dispatch.decode.test	
+36320	immediate	582	257	seeded	word 36318..36323 trial 4 stationary division.test	
+18777	immediate	283	239	seeded	word 18777..18780 trial 2 stationary compact.tuple.3.validationLetter.0.lo	plan-26 / body offset 106
+40336	next	40337	6844	seeded	sub 40326..40341 trial 0 exit 6844 vs 40342	
+24441	dest	7	0	seeded	set 24440..24441 trial 0 stationary dispatch.decode.constant	
+3791	next	3792	5109	seeded	word 3791..3796 trial 0 exit 5109 vs 3797	
+4147	immediate	154	353	seeded	word 4147..4150 trial 2 stationary compact.tuple.0.X.lo	
+41217	dest	7	1	seeded	set 41216..41217 trial 0 stationary compact.packet.width	
+598	move	0	2	seeded		
+23664	op	SEEK	FLAGS	seeded		
+12289	immediate	155	224	seeded	word 12287..12290 trial 0 head slot 224 vs 155	
+2292	move	0	2	seeded		
+41218	next	41219	3261	seeded	word 41218..41223 trial 0 exit 3261 vs 41224	
+23922	move	0	1	seeded		
+18450	op	SEEK	FLAGS	seeded		plan-23 / body offset 88
+5573	op	SEEK	FLAGS	seeded		
+33706	op	SEEK	FLAGS	seeded		
+6050	next	6051	35764	seeded	sub 6043..6058 trial 0 exit 35764 vs 6059	plan-0 / body offset 4
+33743	alu	COPY	ADD	seeded	word 33742..33745 trial 0 stationary dispatch.decode.aLo	
+32029	op	SEEK	FLAGS	seeded		
+4741	next	4742	37371	seeded	branch 4741..4742 trial 0 exit 37371 vs 7959	plan-0 / body offset 4
+26253	move	0	1	seeded		
+44225	alu	COPY	SHL	seeded	word 44222..44227 trial 0 stationary compact.packet.ptr	plan-0 / body offset 198
+20799	op	SEEK	FLAGS	seeded		
+33705	move	0	2	seeded		
+39720	a	4	7	seeded	sub 39717..39732 trial 2 stationary subtract.complement	
+20990	op	SEEK	FLAGS	seeded		
+33157	op	SEEK	FLAGS	seeded		
+42277	op	SEEK	FLAGS	seeded		plan-0 / liveness
+12837	alu	COPY	ZERO	seeded	word 12836..12841 trial 1 stationary compact.packet.test	
+3924	next	3925	14388	seeded	branch 3923..3924 trial 1 exit 14388 vs 3925	plan-0 / liveness
+9693	move	0	1	seeded		
+11850	dest	7	6	seeded	set 11849..11850 trial 0 stationary compact.packet.left	
+13805	move	0	2	seeded		
+14105	next	14114	41117	seeded	branch 14104..14105 trial 1 exit 41117 vs 14114	
+26120	op	SEEK	FLAGS	seeded		
+39411	a	4	0	seeded	sub 39396..39411 trial 0 stationary compact.packet.abs	
+6066	immediate	157	17	seeded	branch 6066..6067 trial 0 head slot 17 vs 157	
+39754	next	39755	5266	seeded	sub 39746..39761 trial 0 exit 5266 vs 39762	
+6580	move	0	2	seeded		
+5137	next	5138	1475	seeded	branch 5137..5138 trial 0 exit 1475 vs 7959	
+44245	a	7	2	seeded	sub 44232..44247 trial 0 stationary compact.packet.left	plan-0 / liveness
+4542	move	0	1	seeded		
+6152	immediate	155	142	seeded	set 6152..6153 trial 0 head slot 142 vs 155	represented PASS / liveness
+792	next	793	35982	seeded	word 789..794 trial 0 exit 35982 vs 795	missing center / liveness
+31874	a	7	3	seeded	word 31871..31876 trial 0 stationary division.remainder	
+13777	next	13778	32168	seeded	word 13775..13778 trial 0 exit 32168 vs 13779	plan-0 / body offset 4
+1242	alu	COPY	EQ	seeded	sub 1237..1252 trial 0 stationary subtract.complement	
+8818	immediate	157	0	seeded	branch 8818..8819 trial 0 head slot 0 vs 157	
+17206	op	SEEK	FLAGS	seeded		plan-1 / body offset 0
+24119	zero	24129	18100	seeded	branch 24118..24119 trial 0 exit 18100 vs 24129	
+5220	op	SEEK	FLAGS	seeded		
+31882	next	31883	33028	seeded	word 31877..31882 trial 0 exit 33028 vs 31883	
+18879	op	SEEK	FLAGS	seeded		
+27195	next	27196	37512	seeded	word 27193..27196 trial 0 exit 37512 vs 27197	
+30744	immediate	95	477	seeded	word 30740..30745 trial 0 head slot 477 vs 95	
+7020	immediate	158	634	seeded		
+43804	next	43805	11378	seeded	word 43802..43807 trial 0 exit 11378 vs 43808	
+34153	op	SEEK	FLAGS	seeded		
+37793	next	37794	34228	seeded	sub 37783..37798 trial 0 exit 34228 vs 37799	plan-40 / body offset 88
+9691	next	9692	14220	seeded		plan-0 / liveness
+39184	a	4	0	seeded	word 39179..39184 trial 1 stationary division.test	
+9813	next	9814	2263	seeded	branch 9813..9814 trial 0 exit 2263 vs 12096	plan-0 / body offset 46
+28021	next	28022	19196	seeded	branch 28020..28021 trial 1 exit 19196 vs 28022	
+7138	op	SEEK	FLAGS	seeded		
+32528	b	5	2	seeded	word 32523..32528 trial 0 stationary division.remainder	
+42111	alu	COPY	AND	seeded	word 42110..42115 trial 1 stationary compact.packet.ptr	plan-0 / liveness
+18326	next	18327	13449	seeded	sub 18323..18338 trial 0 exit 13449 vs 18339	plan-21 / liveness
+751	dest	7	5	seeded	word 746..751 trial 0 stationary temporary.flag	left donor / body offset 3
+38497	alu	COPY	LT	seeded	word 38496..38499 trial 0 stationary compact.tuple.3.outputs.1.tag	
+23663	zero	23831	36260	seeded	branch 23662..23663 trial 0 exit 36260 vs 23831	
+12559	immediate	158	500	seeded	set 12559..12560 trial 0 head slot 500 vs 158	
+33467	a	7	6	seeded	branch 33466..33467 trial 0 exit 33468 vs 33477	
+6420	a	4	7	seeded	word 6417..6420 trial 2 stationary compact.tuple.0.tape.words.0.lo	
+32175	next	32176	29148	seeded	set 32175..32176 trial 0 exit 29148 vs 32177	
+25389	move	0	2	seeded		
+10208	move	0	2	seeded		
+11631	op	SEEK	FLAGS	seeded		plan-0 / liveness
+20784	dest	4	5	seeded	sub 20779..20794 trial 0 stationary subtract.complement	
+14325	immediate	92	426	seeded	sub 14317..14332 trial 0 stationary subtract.complement	
+42968	next	42969	11399	seeded		
+20278	dest	5	1	seeded	word 20275..20280 trial 0 stationary compact.packet.test	
+3441	immediate	0	522	seeded		
+5342	alu	ADD	COPY	seeded	word 5337..5342 trial 0 stationary compact.packet.ptr	
+16456	op	SEEK	FLAGS	seeded		
+3672	a	4	2	seeded	word 3667..3672 trial 0 stationary compact.promotion.test	
+39954	dest	4	7	seeded	sub 39949..39964 trial 0 stationary subtract.complement	
+33262	op	SEEK	FLAGS	seeded		
+25945	op	SEEK	FLAGS	seeded		
+8104	dest	7	5	seeded	set 8103..8104 trial 0 stationary compact.packet.mask	plan-0 / liveness
+27428	next	27429	16309	seeded	set 27427..27428 trial 0 exit 16309 vs 27429	
+42234	alu	AND	SHR	seeded	word 42229..42234 trial 1 stationary compact.packet.tag	plan-0 / body offset 63
+11000	next	11001	23627	seeded	capture 11000..11001 trial 0 exit 23627 vs 11002	plan-0 / body offset 4
+11686	alu	COPY	EQ	seeded	word 11685..11688 trial 1 stationary compact.tuple.1.parameter.8.hi	plan-0 / body offset 185
+13065	immediate	1	36001	seeded	set 13064..13065 trial 0 stationary compact.packet.mask	
+15080	a	6	3	seeded	capture 15079..15080 trial 0 stationary compact.packet.word	
+23843	immediate	603	105	seeded	word 23841..23844 trial 0 head slot 105 vs 603	
+38587	immediate	532	49	seeded	sub 38587..38602 trial 2 stationary subtract.complement	plan-51 / body offset 93
+41430	next	41431	7203	seeded	set 41429..41430 trial 0 exit 7203 vs 41431	
+11068	next	11069	9167	seeded	word 11068..11073 trial 0 exit 9167 vs 11074	plan-0 / liveness
+21356	a	7	3	seeded	branch 21355..21356 trial 0 exit 21357 vs 21359	bad scalar high / body offset 113
+29098	next	29099	39406	seeded	word 29097..29100 trial 0 exit 39406 vs 29101	
+3886	next	3887	5225	seeded	branch 3886..3887 trial 0 exit 5225 vs 3952	
+18851	b	5	2	seeded	word 18846..18851 trial 0 stationary compact.packet.test	
+26784	dest	7	4	seeded	set 26783..26784 trial 0 stationary dispatch.decode.constant	
+27773	next	27774	15030	seeded		
+33555	next	33556	8161	seeded	word 33555..33560 trial 0 exit 8161 vs 33561	
+30391	next	30392	9975	seeded	sub 30385..30400 trial 0 exit 9975 vs 30401	
+25473	op	SEEK	FLAGS	seeded		
+8308	alu	COPY	OR	seeded	word 8305..8310 trial 0 stationary compact.packet.test	
+42875	a	4	5	seeded	word 42870..42875 trial 0 stationary compact.packet.ptr	plan-0 / liveness
+27541	immediate	619	634	seeded	word 27539..27542 trial 0 head slot 634 vs 619	represented SEEK_WORD / body offset 160
+1916	immediate	75	561	seeded	sub 1910..1925 trial 0 stationary subtract.complement	
+38153	dest	5	6	seeded	word 38150..38155 trial 0 stationary compact.packet.test	plan-45 / body offset 73
+1675	alu	LT	COPY	seeded	word 1670..1675 trial 1 stationary bond.a	final shift / body offset 186
+25012	alu	EQ	ADD	seeded	word 25007..25012 trial 0 stationary dispatch.decode.test	
+299	alu	COPY	EQ	seeded	word 298..301 trial 1 stationary decode.slotAge	left donor / liveness
+7117	op	SEEK	FLAGS	seeded		plan-0 / liveness
+8791	next	8792	29739	seeded	capture 8790..8791 trial 0 exit 29739 vs 8792	plan-0 / body offset 4
+18494	dest	7	2	seeded	set 18493..18494 trial 1 stationary compact.tuple.3.mail.0.tag	
+28884	dest	4	7	seeded	word 28883..28886 trial 0 stationary dispatch.decode.aLo	
+12638	dest	7	4	seeded	word 12633..12638 trial 0 stationary compact.packet.ptr	
+29471	immediate	570	142	seeded		
+4655	next	4656	35099	seeded	word 4655..4660 trial 0 exit 35099 vs 4661	plan-0 / body offset 4
+21497	immediate	310	168	seeded	word 21497..21500 trial 2 stationary compact.tuple.3.validationLetter.1.lo	
+40397	next	40398	15867	seeded	sub 40384..40399 trial 0 exit 15867 vs 40400	
+32251	move	0	1	seeded		
+5119	immediate	153	562	seeded		
+24961	immediate	30	59470	seeded	set 24960..24961 trial 0 stationary dispatch.decode.constant	
+23672	immediate	569	348	seeded	branch 23672..23673 trial 0 head slot 348 vs 569	
+32565	next	32566	12136	seeded	word 32565..32568 trial 0 exit 12136 vs 32569	
+5258	a	4	2	seeded		plan-0 / liveness
+5460	a	4	5	seeded	sub 5451..5466 trial 0 stationary subtract.complement	
+11549	next	11550	35810	seeded	capture 11549..11550 trial 0 exit 35810 vs 11551	
+3058	next	3059	38920	seeded	word 3058..3061 trial 0 exit 38920 vs 3062	plan-0 / body offset 51
+4203	immediate	152	573	seeded	word 4199..4204 trial 0 head slot 573 vs 152	
+19020	next	19021	17225	seeded	sub 19006..19021 trial 0 exit 17225 vs 19022	plan-26 / body offset 93
+37786	a	4	0	seeded	sub 37783..37798 trial 0 stationary subtract.complement	plan-40 / body offset 88
+20937	a	7	0	seeded	sub 20924..20939 trial 0 stationary compact.packet.abs	
+25879	alu	COPY	SHL	seeded	sub 25866..25881 trial 1 stationary division.remainder	
+2502	next	2503	30404	seeded	word 2500..2505 trial 0 exit 30404 vs 2506	
+24143	next	24144	950	seeded	word 24143..24146 trial 0 exit 950 vs 24147	
+34289	move	0	1	seeded		
+5771	move	0	2	seeded		
+43451	immediate	153	588	seeded	set 43451..43452 trial 0 head slot 588 vs 153	plan-0 / body offset 154
+23231	dest	7	4	seeded	set 23230..23231 trial 0 stationary dispatch.decode.constant	
+15287	move	0	2	seeded		
+12663	immediate	155	495	seeded	word 12661..12666 trial 3 stationary compact.tuple.2.inputs.0.tag	
+24792	next	24793	9143	seeded	word 24790..24793 trial 0 exit 9143 vs 24794	
+43431	alu	COPY	SHL	seeded	word 43428..43433 trial 0 stationary compact.packet.ptr	plan-0 / body offset 153
+4026	alu	ADD	ZERO	seeded	sub 4017..4032 trial 0 stationary subtract.complement	
+18562	op	SEEK	FLAGS	seeded		
+36716	op	SEEK	FLAGS	seeded		
+23739	move	0	1	seeded		
+43602	op	SEEK	FLAGS	seeded		plan-0 / liveness
+34161	a	7	5	seeded	word 34160..34165 trial 0 stationary dispatch.decode.test	
+28303	alu	XOR	SHR	seeded	word 28298..28303 trial 1 stationary dispatch.decode.vLo	
+9433	alu	COPY	LT	seeded	word 9430..9435 trial 0 stationary compact.tuple.1.mail.0.tag	plan-0 / liveness
+19616	a	7	2	seeded	sub 19615..19630 trial 0 stationary subtract.complement	
+37945	next	37946	32194	seeded	word 37945..37948 trial 0 exit 32194 vs 37949	plan-42 / body offset 73
+42417	a	4	1	seeded	word 42412..42417 trial 0 stationary compact.packet.ptr	plan-0 / liveness
+10000	immediate	158	290	seeded	set 10000..10001 trial 0 head slot 290 vs 158	plan-0 / liveness
+31999	move	0	2	seeded		
+3496	next	3497	14744	seeded	set 3495..3496 trial 0 exit 14744 vs 3497	plan-0 / liveness
+42336	next	42337	17764	seeded	word 42334..42337 trial 0 exit 17764 vs 42338	
+10769	dest	7	2	seeded	capture 10768..10769 trial 0 stationary compact.packet.word	
+40214	op	SEEK	FLAGS	seeded		
+33359	immediate	0	24318	seeded	set 33358..33359 trial 0 stationary dispatch.decode.vHi	
+10388	next	10389	37339	seeded	word 10384..10389 trial 0 exit 37339 vs 10390	plan-0 / body offset 4
+42952	a	5	1	seeded		plan-0 / body offset 106
+949	a	7	4	seeded	word 948..953 trial 1 stationary division.test	
+17195	op	SEEK	FLAGS	seeded		
+6234	op	SEEK	FLAGS	seeded		
+20018	op	SEEK	FLAGS	seeded		
+39245	a	7	1	seeded	word 39244..39247 trial 0 stationary division.remainder	
+27158	a	4	0	seeded	word 27155..27158 trial 0 stationary dispatch.decode.aHi	
+9985	op	SEEK	FLAGS	seeded		plan-0 / liveness
+33602	dest	4	7	seeded	word 33601..33604 trial 0 stationary dispatch.decode.aLo	
+17842	next	17843	6800	seeded	sub 17839..17854 trial 0 exit 6800 vs 17855	plan-12 / liveness
+7990	next	7991	39252	seeded	word 7989..7994 trial 0 exit 39252 vs 7995	plan-0 / body offset 4
+2633	immediate	114	363	seeded	set 2633..2634 trial 0 head slot 363 vs 114	
+33654	immediate	572	501	seeded	word 33650..33655 trial 0 head slot 501 vs 572	
+13472	zero	16233	22755	seeded	branch 13471..13472 trial 0 exit 22755 vs 16233	
+6465	immediate	158	633	seeded	set 6465..6466 trial 0 head slot 633 vs 158	
+28020	op	SEEK	FLAGS	seeded		
+15857	immediate	157	422	seeded	branch 15857..15858 trial 0 head slot 422 vs 157	
+2328	zero	2387	33750	seeded	branch 2327..2328 trial 0 exit 33750 vs 2387	
+17065	op	SEEK	FLAGS	seeded		
+36603	a	4	2	seeded	word 36598..36603 trial 0 stationary dispatch.decode.test	
+5738	dest	4	5	seeded	word 5737..5742 trial 0 stationary compact.tuple.0.validationLetter.0.tag	
+31156	move	0	2	seeded		
+40403	a	7	1	seeded	word 40402..40407 trial 1 stationary compact.packet.test	
+5955	move	0	2	seeded		
+24160	next	24161	20516	seeded	word 24158..24161 trial 0 exit 20516 vs 24162	
+9458	move	0	2	seeded		
+35019	move	0	2	seeded		
+30014	a	4	5	seeded	word 30009..30014 trial 2 stationary dispatch.decode.test	
+28124	immediate	577	26	seeded	word 28122..28125 trial 0 head slot 26 vs 577	
+16798	next	16799	3988	seeded	word 16798..16803 trial 0 exit 3988 vs 16804	
+35680	immediate	97	11	seeded	word 35676..35681 trial 0 head slot 11 vs 97	
+3298	immediate	42	583	seeded	word 3296..3299 trial 0 head slot 583 vs 42	
+16429	alu	COPY	EQ	seeded	word 16428..16431 trial 1 stationary compact.tuple.3.tape.head.value	plan-0 / body offset 116
+913	immediate	3	8559	seeded	set 912..913 trial 0 stationary decode.op	
+40393	move	0	2	seeded		
+24645	op	SEEK	FLAGS	seeded		
+31351	a	4	5	seeded	word 31346..31351 trial 0 stationary division.quotient	
+35722	move	0	2	seeded		
+1623	next	1624	28629	seeded	word 1621..1624 trial 0 exit 28629 vs 1625	plan-0 / body offset 4
+24588	dest	4	7	seeded	word 24587..24592 trial 0 stationary dispatch.decode.test	
+11950	immediate	75	222	seeded	word 11948..11953 trial 0 stationary compact.packet.ptr	
+39703	b	5	1	seeded	sub 39688..39703 trial 0 stationary compact.packet.abs	
+29342	alu	COPY	SHR	seeded	word 29339..29344 trial 1 stationary dispatch.decode.test	
+20434	alu	NOT	SHR	seeded	sub 20431..20446 trial 0 stationary subtract.complement	
+17911	next	17912	20643	seeded	word 17906..17911 trial 0 exit 20643 vs 17912	plan-13 / body offset 63
+22952	next	22953	680	seeded		
+15863	op	SEEK	FLAGS	seeded		
+31081	next	31082	1701	seeded	word 31079..31082 trial 0 exit 1701 vs 31083	
+22772	a	7	1	seeded	word 22771..22774 trial 0 stationary dispatch.decode.block	
+41277	dest	4	1	seeded	word 41276..41281 trial 1 stationary compact.packet.test	
+5528	immediate	157	507	seeded	branch 5528..5529 trial 0 head slot 507 vs 157	
+636	op	SEEK	FLAGS	seeded		
+31925	op	SEEK	FLAGS	seeded		
+33320	alu	AND	NOT	seeded	word 33315..33320 trial 0 stationary dispatch.decode.carry	
+39010	a	4	1	seeded	word 39005..39010 trial 1 stationary compact.packet.test	
+18166	immediate	531	617	seeded	sub 18152..18167 trial 0 head slot 617 vs 531	plan-52 / body offset 74
+28578	alu	COPY	ADD	seeded	word 28575..28578 trial 0 stationary dispatch.decode.aHi	
+32374	immediate	643	536	seeded	word 32372..32375 trial 0 head slot 536 vs 643	
+23738	move	0	1	seeded		
+20513	next	20514	21871	seeded	branch 20513..20514 trial 0 exit 21871 vs 20518	
+9023	dest	5	3	seeded	word 9020..9025 trial 0 stationary compact.packet.test	plan-0 / liveness
+12485	op	SEEK	FLAGS	seeded		
+14975	next	14976	2642	seeded	word 14973..14978 trial 0 exit 2642 vs 14979	plan-0 / body offset 46
+5419	op	SEEK	FLAGS	seeded		
+385	dest	5	4	seeded	word 382..387 trial 0 stationary division.test	
+9987	a	4	7	seeded		
+9799	next	9800	36463	seeded	word 9799..9804 trial 0 exit 36463 vs 9805	plan-0 / body offset 4
+2596	immediate	114	202	seeded	set 2596..2597 trial 0 head slot 202 vs 114	
+35404	next	35405	39252	seeded	word 35404..35407 trial 0 exit 39252 vs 35408	
+4974	a	7	0	seeded	branch 4973..4974 trial 0 exit 4975 vs 4991	
+25981	alu	ADD	LT	seeded	sub 25966..25981 trial 2 stationary division.remainder	
+43610	immediate	152	637	seeded		plan-0 / liveness
+27422	immediate	579	18	seeded	word 27422..27425 trial 2 stationary dispatch.left.word.5.hi	
+947	next	948	17401	seeded	word 944..947 trial 0 exit 17401 vs 948	
+20257	next	20258	124	seeded	sub 20257..20272 trial 0 exit 124 vs 20273	
+36717	alu	COPY	OR	seeded	word 36716..36719 trial 0 stationary division.mask	
+34035	dest	7	5	seeded	word 34032..34035 trial 2 stationary dispatch.decode.aHi	
+13635	next	13636	20649	seeded		plan-0 / body offset 4
+26477	immediate	93	329	seeded	set 26477..26478 trial 0 head slot 329 vs 93	
+33857	op	SEEK	FLAGS	seeded		
+35499	next	35500	193	seeded	word 35498..35501 trial 0 exit 193 vs 35502	
+7050	dest	5	7	seeded	word 7047..7052 trial 0 stationary compact.packet.test	
+20656	immediate	157	176	seeded	word 20652..20657 trial 0 head slot 176 vs 157	
+9414	immediate	157	182	seeded	word 9410..9415 trial 0 head slot 182 vs 157	plan-0 / liveness
+22297	op	SEEK	FLAGS	seeded		plan-35 / body offset 172
+9820	zero	9821	30309	seeded	branch 9819..9820 trial 0 exit 30309 vs 9821	strict equality stays / body offset 4
+37911	op	SEEK	FLAGS	seeded		plan-42 / body offset 73
+562	next	563	38091	seeded	word 562..567 trial 0 exit 38091 vs 568	
+39994	immediate	160	152	seeded	set 39994..39995 trial 0 head slot 152 vs 160	
+30342	a	7	1	seeded	branch 30341..30342 trial 0 exit 30348 vs 30343	
+13111	immediate	155	208	seeded	word 13111..13114 trial 2 stationary compact.packet.mask	
+27958	a	7	2	seeded	word 27957..27962 trial 0 stationary dispatch.decode.test	
+13768	move	0	1	seeded		
+21399	dest	5	1	seeded	word 21396..21401 trial 0 stationary compact.repetition.size	represented SEEK_WORD / body offset 120
+22870	dest	4	6	seeded		
+38815	op	SEEK	FLAGS	seeded		
+11334	alu	EQ	SHL	seeded	word 11329..11334 trial 0 stationary compact.packet.test	
+27849	move	0	2	seeded		
+39071	next	39072	33211	seeded	word 39069..39074 trial 0 exit 33211 vs 39075	
+25067	op	SEEK	FLAGS	seeded		
+34441	next	34442	29420	seeded	word 34441..34446 trial 0 exit 29420 vs 34447	
+15923	next	15924	40808	seeded	word 15923..15928 trial 0 exit 40808 vs 15929	plan-0 / body offset 4
+12676	alu	COPY	OR	seeded	sub 12671..12686 trial 0 stationary subtract.complement	
+5705	op	SEEK	FLAGS	seeded		plan-0 / liveness
+1968	next	1969	15457	seeded	word 1963..1968 trial 0 exit 15457 vs 1969	
+19518	dest	4	7	seeded	word 19517..19522 trial 1 stationary compact.packet.test	
+21637	move	0	2	seeded		
+14304	next	14305	4002	seeded	word 14299..14304 trial 0 exit 4002 vs 14305	
+7103	immediate	158	179	seeded	set 7103..7104 trial 0 head slot 179 vs 158	
+15599	immediate	153	270	seeded	capture 15599..15600 trial 0 head slot 270 vs 153	
+7514	move	0	2	seeded		
+10385	next	10386	14038	seeded	word 10384..10389 trial 0 exit 14038 vs 10390	plan-0 / liveness
+1324	op	SEEK	FLAGS	seeded		
+1020	immediate	93	499	seeded	word 1020..1023 trial 2 stationary division.mask	
+1053	op	SEEK	FLAGS	seeded		
+8048	immediate	157	461	seeded	branch 8048..8049 trial 0 head slot 461 vs 157	plan-0 / liveness
+6078	a	4	7	seeded		
+40414	alu	COPY	ADD	seeded	sub 40413..40428 trial 0 stationary subtract.complement	
+36278	dest	4	2	seeded	word 36277..36282 trial 1 stationary division.test	
+41905	immediate	442	95	seeded	word 41905..41908 trial 2 stationary compact.packet.word	plan-0 / body offset 35
+20011	move	0	1	seeded		
+14281	next	14282	14829	seeded	word 14279..14284 trial 0 exit 14829 vs 14285	
+19054	dest	4	5	seeded	word 19053..19058 trial 1 stationary compact.packet.test	
+23122	a	4	5	seeded	word 23117..23122 trial 2 stationary dispatch.decode.test	
+39478	next	39479	27487	seeded	word 39474..39479 trial 0 exit 27487 vs 39480	
+3729	op	SEEK	FLAGS	seeded		
+9436	immediate	155	400	seeded	word 9436..9439 trial 2 stationary compact.packet.mask	plan-0 / liveness
+8493	alu	COPY	AND	seeded	capture 8492..8493 trial 0 stationary compact.packet.tag	plan-0 / liveness
+5102	immediate	152	77	seeded		plan-0 / liveness
+7244	op	SEEK	FLAGS	seeded		plan-0 / liveness
+23451	immediate	574	515	seeded	word 23449..23454 trial 3 stationary dispatch.decode.carry	
+27741	dest	4	6	seeded		represented PASS / body offset 116
+17860	a	7	5	seeded	word 17857..17862 trial 0 stationary compact.packet.test	right move crosses seam / body offset 168
+14880	op	SEEK	FLAGS	seeded		plan-0 / liveness
+1907	next	1908	25145	seeded	branch 1907..1908 trial 0 exit 25145 vs 1910	plan-0 / body offset 4
+6193	next	6194	41812	seeded	word 6193..6198 trial 0 exit 41812 vs 6199	
+16507	move	0	1	seeded		
+38342	immediate	157	248	seeded	branch 38342..38343 trial 0 head slot 248 vs 157	plan-47 / body offset 94
+34564	next	34565	12154	seeded	word 34561..34566 trial 0 exit 12154 vs 34567	
+15059	immediate	5	56679	seeded	set 15058..15059 trial 0 stationary compact.packet.value	
+30419	op	SEEK	FLAGS	seeded		
+37569	next	37570	39388	seeded	branch 37569..37570 trial 0 exit 39388 vs 37572	plan-39 / body offset 51
+17847	immediate	92	47	seeded	sub 17839..17854 trial 0 stationary subtract.complement	plan-12 / body offset 58
+4861	move	0	2	seeded		
+32256	op	SEEK	FLAGS	seeded		
+20745	immediate	157	349	seeded	branch 20745..20746 trial 0 head slot 349 vs 157	
+30652	a	7	2	seeded	word 30651..30656 trial 1 stationary division.test	
+14328	alu	COPY	NOT	seeded	sub 14317..14332 trial 0 stationary compact.packet.left	
+34242	op	SEEK	FLAGS	seeded		
+42381	move	0	1	seeded		plan-0 / body offset 71
+20661	move	0	1	seeded		
+31938	next	31939	20318	seeded	word 31937..31940 trial 0 exit 20318 vs 31941	
+26045	b	5	4	seeded	word 26040..26045 trial 0 stationary division.remainder	
+34272	next	34273	28055	seeded	set 34272..34273 trial 0 exit 28055 vs 34274	
+14964	next	14965	33792	seeded	capture 14963..14964 trial 0 exit 33792 vs 14965	plan-0 / body offset 4
+15213	immediate	154	316	seeded	word 15213..15216 trial 2 stationary compact.tuple.2.external.1.lo	
+30208	dest	7	6	seeded	set 30207..30208 trial 1 stationary dispatch.decode.vHi	
+7077	a	7	5	seeded	word 7076..7081 trial 0 stationary compact.packet.test	
+2928	next	2929	43827	seeded	word 2927..2932 trial 0 exit 43827 vs 2933	
+2351	next	2352	25570	seeded	word 2351..2356 trial 0 exit 25570 vs 2357	
+9970	move	0	2	seeded		
+17868	alu	COPY	OR	seeded	word 17867..17872 trial 0 stationary compact.packet.test	
+18203	dest	4	0	seeded	word 18202..18205 trial 0 stationary compact.tuple.3.mail.0.lo	
+1627	move	0	1	seeded		
+25779	immediate	92	123	seeded	sub 25777..25792 trial 0 stationary subtract.complement	
+705	immediate	124	364	seeded	word 703..706 trial 0 head slot 364 vs 124	
+12601	next	12602	39045	seeded	sub 12591..12606 trial 0 exit 39045 vs 12607	plan-0 / body offset 4
+41825	op	SEEK	FLAGS	seeded		
+40827	immediate	92	149	seeded	sub 40823..40838 trial 0 stationary subtract.complement	
+33089	op	SEEK	FLAGS	seeded		
+33283	alu	COPY	XOR	seeded	word 33280..33285 trial 0 stationary dispatch.decode.carry	
+39438	move	0	1	seeded		
+17064	alu	COPY	SHL	seeded	word 17061..17066 trial 0 stationary division.remainder	
+36600	next	36601	42419	seeded	word 36598..36603 trial 0 exit 42419 vs 36604	
+42317	op	SEEK	FLAGS	seeded		plan-0 / body offset 69
+23412	next	23413	16780	seeded	word 23407..23412 trial 0 exit 16780 vs 23413	
+35878	next	35879	4481	seeded	word 35876..35879 trial 0 exit 4481 vs 35880	
+28521	immediate	570	264	seeded	set 28521..28522 trial 0 head slot 264 vs 570	
+32792	next	32793	23748	seeded	word 32788..32793 trial 0 exit 23748 vs 32794	
+39395	move	0	2	seeded		
+37403	move	0	1	seeded		
+4796	next	4797	7848	seeded		
+30308	next	30309	43091	seeded	sub 30296..30311 trial 0 exit 43091 vs 30312	
+17179	op	SEEK	FLAGS	seeded		
+29026	next	29027	1029	seeded	set 29026..29027 trial 0 exit 1029 vs 29028	
+4612	immediate	152	69	seeded	word 4608..4613 trial 0 head slot 69 vs 152	plan-0 / body offset 35
+16508	immediate	338	292	seeded	word 16508..16511 trial 2 stationary compact.tuple.3.external.1.lo	plan-0 / body offset 164
+13548	alu	COPY	SHR	seeded	word 13547..13552 trial 1 stationary compact.packet.test	
+41995	next	41996	21342	seeded	sub 41986..42001 trial 0 exit 21342 vs 42002	
+22997	a	7	5	seeded	word 22994..22999 trial 0 stationary dispatch.decode.test	
+25785	next	25786	1758	seeded	sub 25777..25792 trial 0 exit 1758 vs 25793	
+10351	alu	COPY	XOR	seeded	sub 10340..10355 trial 0 stationary compact.packet.left	
+21937	immediate	309	156	seeded	word 21937..21940 trial 2 stationary compact.repetition.temporary	plan-34 / body offset 134
+17872	b	5	4	seeded	word 17867..17872 trial 2 stationary compact.packet.test	
+7071	dest	5	0	seeded	word 7068..7073 trial 0 stationary compact.packet.ptr	
+12216	next	12217	15546	seeded	sub 12209..12224 trial 0 exit 15546 vs 12225	
+42207	alu	COPY	LT	seeded		plan-0 / body offset 62

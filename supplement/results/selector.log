@@ -1,0 +1,24 @@
+PASS least Rgeom = 2 and least dMoment = 5 from P<T, T+2<2^(2w), P=5*2^w
+short rho, compiled D, native auxiliary D, M = 38, 400, 467, 8000896
+PASS short compiled tree margin, center moment and rank tail
+PASS short separate native tree and radius margins (native packing degree plus one <= 100)
+long rho, compiled D, native auxiliary D, M = 16001848, 160018500, 192022187, 3200722040716
+PASS long compiled tree margin, center moment and rank tail
+PASS long separate native tree and radius margins (native packing degree plus one <= 100)
+PASS counts and odd majorities
+PASS reader, refresh, replica, majority powers (integer numerators)
+bRefresh, vRep, sRead, mCh, baseWidth = 8000916, 8000916, 32003669, 64014440814721, 64014440814725
+PASS prefix area and redundancy
+Cpref, hRed, BRed = 16001849, 3200738042570, 12802952170283
+PASS last work replica, unused endpoint, stride/radius
+Dstride, r0 = 401032432690863239881086, 802064865381726479762171
+PASS offset launch and product work encoding
+Swork = 6700010058831878201165039200817381376
+PASS all bins, bootstrap and paint extent before physical scaling
+PASS reader fit, binary logarithm induction bases for every x>=2^100
+PASS individual reader and forgetting group prefactors
+upper bounds on binary logs: reset, short, long = 274, 1632187219, 192043322444163
+PASS forgetting product <1/2 and each short/long fixed prefactor <1/p
+PASS native raw, rank cover and geometric series margins
+PASS compiled radius slack, covering degree, full threshold band
+PASS three instantiations of the postcompile padding bound (an illustration; the theorem uses only a sufficiently late tail, proofs/SELECTOR.md)

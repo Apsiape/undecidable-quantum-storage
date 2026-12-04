@@ -1,16 +1,16 @@
 cff-version: 1.2.0
 message: |-
-  Preprint. Version 3.1.0 matches the arXiv text. Text: CC BY 4.0. Script: MIT or Apache 2.0.
-  Previous version: 3.0.0 (10.5281/zenodo.24354983).
+  Preprint. Version 3.2.0 adds the finite-machine supplement. Version 3.1.0 is the text of arXiv:2611.29134. Text: CC BY 4.0. Lean sources and supplement programs: MIT or Apache 2.0.
+  Previous version: 3.1.0 (10.5281/zenodo.24431439).
 type: software
 title: "Undecidable quantum storage: no algorithm can tell from the noise rate whether a fixed circuit remembers"
-version: 3.1.0
+version: 3.2.0
 doi: "10.5281/zenodo.24254845"
 identifiers:
   - type: url
     value: "https://arxiv.org/abs/2611.29134"
     description: "arXiv preprint arXiv:2611.29134"
-date-released: '2026-11-21'
+date-released: '2026-12-03'
 license: [CC-BY-4.0, MIT, Apache-2.0]
 authors:
   - family-names: Douglas

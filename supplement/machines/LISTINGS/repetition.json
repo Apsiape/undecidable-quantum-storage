@@ -1,0 +1,271 @@
+{
+  "format": "repetition schedule v1",
+  "source": "Section 3.3 of the paper",
+  "status": "Native schedule with EVAL implemented by the typed word-tape listing and local arbitration.",
+  "inputRoutes": [
+    {
+      "supplier": -1,
+      "source": 1,
+      "dest": 1,
+      "bank": 0,
+      "k": 5
+    },
+    {
+      "supplier": -1,
+      "source": 2,
+      "dest": 1,
+      "bank": 1,
+      "k": 4
+    },
+    {
+      "supplier": -1,
+      "source": 3,
+      "dest": 1,
+      "bank": 2,
+      "k": 3
+    },
+    {
+      "supplier": 0,
+      "source": 1,
+      "dest": 2,
+      "bank": 0,
+      "k": 1
+    },
+    {
+      "supplier": 0,
+      "source": 2,
+      "dest": 2,
+      "bank": 1,
+      "k": 0
+    },
+    {
+      "supplier": 0,
+      "source": 3,
+      "dest": 2,
+      "bank": 2,
+      "k": -1
+    },
+    {
+      "supplier": 1,
+      "source": 1,
+      "dest": 3,
+      "bank": 0,
+      "k": -3
+    },
+    {
+      "supplier": 1,
+      "source": 2,
+      "dest": 3,
+      "bank": 1,
+      "k": -4
+    },
+    {
+      "supplier": 1,
+      "source": 3,
+      "dest": 3,
+      "bank": 2,
+      "k": -5
+    }
+  ],
+  "outputRoutes": [
+    {
+      "source": 2,
+      "dest": 0,
+      "k": -2
+    },
+    {
+      "source": 2,
+      "dest": 1,
+      "k": -1
+    },
+    {
+      "source": 2,
+      "dest": 2,
+      "k": 0
+    },
+    {
+      "source": 2,
+      "dest": 3,
+      "k": 1
+    },
+    {
+      "source": 2,
+      "dest": 4,
+      "k": 2
+    }
+  ],
+  "instructions": [
+    {
+      "op": "empty_output",
+      "reads": [],
+      "writes": [
+        "output[repetition]"
+      ]
+    },
+    {
+      "op": "input_routes",
+      "reads": [
+        "X",
+        "clock",
+        "address",
+        "upstream.mail"
+      ],
+      "writes": [
+        "directional_mail",
+        "selected_input_bank"
+      ]
+    },
+    {
+      "op": "vote_validate",
+      "reads": [
+        "input[0:3]",
+        "address"
+      ],
+      "writes": [
+        "validation[0].letter",
+        "validation[0].invalid"
+      ]
+    },
+    {
+      "op": "validate_or",
+      "repeat": "P0",
+      "reads": [
+        "own and in-fifth neighboring validation[0].invalid"
+      ],
+      "writes": [
+        "validation[0].invalid"
+      ]
+    },
+    {
+      "op": "gather_route",
+      "source": 1,
+      "dest": 2,
+      "k": 1,
+      "lane": 0,
+      "reads": [
+        "validation[0]",
+        "clock",
+        "address"
+      ],
+      "writes": [
+        "validation[1] on injection and shift",
+        "inputs[0 or 2] at receive",
+        "invalid for left record"
+      ]
+    },
+    {
+      "op": "gather_route",
+      "source": 3,
+      "dest": 2,
+      "k": -1,
+      "lane": 1,
+      "reads": [
+        "validation[0]",
+        "clock",
+        "address"
+      ],
+      "writes": [
+        "validation[1] on injection and shift",
+        "inputs[0 or 2] at receive",
+        "invalid for left record"
+      ]
+    },
+    {
+      "op": "init_tape",
+      "reads": [
+        "validation[0] in central fifth",
+        "validation[1].invalid",
+        "inputs[0]",
+        "inputs[2]",
+        "invalid for left record",
+        "address"
+      ],
+      "writes": [
+        "all tape fields",
+        "invalid=0",
+        "Y=empty"
+      ]
+    },
+    {
+      "op": "load",
+      "reads": [
+        "literal at u",
+        "external at u,u+1,u+2"
+      ],
+      "writes": [
+        "parameter latch at u",
+        "local external latch at each addressed site"
+      ]
+    },
+    {
+      "op": "load_shift",
+      "repeat": 2,
+      "reads": [
+        "local latch and right-neighbor latches across strict ordinary bond"
+      ],
+      "writes": [
+        "gathered external latches"
+      ]
+    },
+    {
+      "op": "eval",
+      "repeat": "w^64",
+      "reads": [
+        "compact tape",
+        "parameter latch",
+        "three external latches"
+      ],
+      "writes": [
+        "compact tape",
+        "result packet body",
+        "result-live flag"
+      ],
+      "implementation": "compact-evaluator.json; compact-quote.hex; typed-tape.json"
+    },
+    {
+      "op": "result_flag",
+      "repeat": "P0",
+      "reads": [
+        "local and in-fifth adjacent invalid tracks"
+      ],
+      "writes": [
+        "invalid"
+      ]
+    },
+    {
+      "op": "form_result",
+      "reads": [
+        "result flag",
+        "result packet body",
+        "address"
+      ],
+      "writes": [
+        "Y"
+      ]
+    },
+    {
+      "op": "output_routes",
+      "reads": [
+        "Y",
+        "clock",
+        "address",
+        "upstream.mail"
+      ],
+      "writes": [
+        "directional_mail",
+        "output[repetition]"
+      ]
+    },
+    {
+      "op": "idle_remainder",
+      "reads": [],
+      "writes": []
+    }
+  ],
+  "routeSemantics": {
+    "nonzero": "One injection at sites of the designated source fifth, blank same-direction lane at all other sites. Then exactly |k|*P0 shifts. A hop reads the old upstream lane if the bond is positive, else writes empty. One addressed overwrite at destination. Readout shifts stay in the source home.",
+    "zero": "One local addressed overwrite, including empty.",
+    "validation": "Reject on any local violation; take OR of old bit and in-fifth neighbors on a strict positive link. Send a missing gathered validation record as invalid. A parser also checks complete grammar.",
+    "scratch": "Store the vote and validation in lane 0, transport the two gathered records sequentially in lane 1. Store left invalid in the local invalid field and keep right invalid in lane 1 until INIT. INIT reuses invalid for the future result-live flag."
+  }
+}

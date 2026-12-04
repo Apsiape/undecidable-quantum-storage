@@ -1,0 +1,35 @@
+back-edge certificate: {"quote-copy":1,"parse-bits":78,"divmod":152,"quote-row-shift":3,"write-bits":26}
+
+Appendix A.1 native geometry and clock
+PASS w floors 2, 10^5, 10^9, 10^10
+PASS ordinary-start bands
+PASS remote deficit 2k <= 25A
+PASS stage-zero spare calls and whole seed trial search
+PASS guarded erasure, relaxation packing and two-sided attempts
+PASS Main idle handles
+PASS interior thresholds, wound band and depth
+PASS classification core and seed length
+PASS component bound
+PASS remote early reach
+PASS common span, collar and nested test
+PASS 24-site run and all verifier donor inequalities
+PASS response timing and early reach
+PASS terminal competitors and inheritance
+PASS transport and centered packet core
+PASS comparison dates and rear wall
+PASS end and directed advance
+PASS Grow floor, early overshoot and strict advance budget
+PASS T lower bound and nested dates
+PASS clock polynomial and non-stage-zero coefficient
+PASS Shrink(0) fraction > 17/20
+PASS T envelope including T+2 < 2^(2w)
+PASS service-to-read and both verifier plateaus
+
+Actual evaluator, packet, rank width and native alphabet
+PASS literal and quotation word width
+PASS J+2 <= P0 and right work interval fits
+PASS actual EVAL <= w^64 and compact time < P0
+COMPONENT CHECK Repetition plan at sample values: total(P0 = 1000, padding 50) = 36*1000 + 37 + 50, and 28*2 >= 37; the count 36 P0 + 37 for every P0 in COSTS.md
+COMPONENT CHECK Positive alphabet factors: Q >= 2, F >= 1, S + 3 + K >= 1; argument for N >= T+1 and the 16 P0 factor in TUPLE.md
+rows=44253 Q=44255 F=10368 K=9 tapeWords=8 allWordFields=20 workspace=645 quoteBlocks=692
+J <= 30000000229; compact cells <= 30000001569; EVAL <= 26551801400607450624896613

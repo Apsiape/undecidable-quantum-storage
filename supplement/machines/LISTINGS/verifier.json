@@ -1,0 +1,35 @@
+{
+  "format":"guarded commands v1",
+  "source":"Section 3.4 of the paper and the proof of Lemma 5.11",
+  "trackDomains":{"active":2,"rightLane":2,"leftLane":2,"fromLeft": "M+1","fromRight":"M+1"},
+  "defaults":{"active":0,"rightLane":0,"leftLane":0,"fromLeft":0,"fromRight":0},
+  "routines":{
+    "strict":[
+      [["or",["eq","$left",null],["eq","$right",null]],false],
+      [true,["and",["eq","$left.tau","$right.tau"],["ge","$left.pi",0],["lt","$right.pi","$P"],["eq","$right.pi",["add","$left.pi",1]]]]
+    ],
+    "verify":[
+      [["eq","$verifyOp","reset"],{"active":["if",["ge","$liveCount",2],1,0],"rightLane":0,"leftLane":0,"fromLeft":0,"fromRight":0}],
+      [["eq","$verifyOp","inject"],{"rightLane":"$c.active","leftLane":"$c.active","fromLeft":0,"fromRight":0}],
+      [["or",["eq","$verifyOp","shift"],["eq","$verifyOp","shift_last"]],{
+        "rightLane":"$rightLane","leftLane":"$leftLane",
+        "fromLeft":["min","$M",["add","$c.fromLeft","$rightLane"]],
+        "fromRight":["min","$M",["add","$c.fromRight","$leftLane"]],
+        "active":["if",["or",["eq","$c.active",1],["and",["eq","$verifyOp","shift_last"],["or",["gt",["add","$c.fromLeft","$rightLane"],"$theta"],["gt",["add","$c.fromRight","$leftLane"],"$theta"]]]],1,0]
+      }],
+      [true,{}]
+    ],
+    "ballot":[
+      [["eq","$c.active",0],"dead"],
+      [true,{"tau":0,"pi":["mod","$c.pi","$P"],"X":["if",["eq","$payloadVote",null],"$filler","$payloadVote"]}]
+    ]
+  },
+  "bindings":{
+    "rightLane":"old left.rightLane on strict(left,c), else 0",
+    "leftLane":"old right.leftLane on strict(c,right), else 0",
+    "theta":"4*d",
+    "liveCount":"number of old nonempty output letters",
+    "payloadVote":"letter vote of the three old output banks",
+    "ballot":"clear all scratch after patch; retain old cn and temp"
+  }
+}

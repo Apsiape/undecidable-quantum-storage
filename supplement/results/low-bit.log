@@ -1,0 +1,1 @@
+Two word widths, direct scalar reads, biased address, arbitrary inner tag, low half, both endpoints, neutral canonicality and exact 2^53+1 codec/verifier passed.

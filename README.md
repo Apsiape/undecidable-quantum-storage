@@ -1,8 +1,8 @@
 # Undecidable quantum storage: no algorithm can tell from the noise rate whether a fixed circuit remembers
 
-Seth Douglas and Nidhal Mghirbi. Preprint, version 3.1.0, November 2026. [Archive DOI](https://doi.org/10.5281/zenodo.24254845) (all versions); version 3.1.0: [10.5281/zenodo.24431439](https://doi.org/10.5281/zenodo.24431439)
+Seth Douglas and Nidhal Mghirbi. Preprint, version 3.2.0, December 2026. [Archive DOI](https://doi.org/10.5281/zenodo.24254845) (all versions); version 3.1.0: [10.5281/zenodo.24431439](https://doi.org/10.5281/zenodo.24431439); version 3.0.0: [10.5281/zenodo.24354983](https://doi.org/10.5281/zenodo.24354983); version 2.2.0: [10.5281/zenodo.24350319](https://doi.org/10.5281/zenodo.24350319); version 2.1.0: [10.5281/zenodo.24289384](https://doi.org/10.5281/zenodo.24289384); version 2.0.0: [10.5281/zenodo.24269020](https://doi.org/10.5281/zenodo.24269020); version 1.0.0: [10.5281/zenodo.24254846](https://doi.org/10.5281/zenodo.24254846)
 
-arXiv: [arXiv:2611.29134](https://arxiv.org/abs/2611.29134)
+Version 3.1.0 is also [arXiv:2611.29134](https://arxiv.org/abs/2611.29134).
 
 ## Abstract
 
@@ -13,7 +13,7 @@ Below a threshold noise rate, error correction lets larger quantum memories stor
 - **Theorem A (six dimensions).** For both noise models, the fidelity guarantee on nonhalting windows lasts through 2^⌊cₑL⌋ rounds above a computable size threshold. Proposition 9.9 gives a coarse exp(Oₙ(L⁴)) lifetime upper bound in rounds and Π⁰₁-complete certification of the specified exponential-horizon storage circuits.
 - **Theorem B (four dimensions).** Under whole-site depolarization, the guarantee lasts through ⌊exp(c₄L^α₄)⌋ elementary layers, including times between round boundaries. A full-register reset gives an exp(Oₙ(L⁴)) lifetime upper bound in elementary layers.
 - **Theorem C (three dimensions).** For both noise models, the optimal lifetime at fidelity 7/8 on nonhalting windows is at least ⌊cL⌋ and less than 201L + C₀ rounds above a computable size threshold. Theorem 8.3 gives exact, Π⁰₁-complete certification for the linear-horizon construction.
-- **Theorem D (one dimension).** On rings of L sites, under independent single-qubit depolarization after every elementary layer, one translation-invariant, time-periodic circuit has the same undecidable dichotomy: on nonhalting windows the fidelity guarantee lasts at least ⌊c₁L⌋ elementary layers above a computable size threshold; on halting windows every encoding forgets after a time independent of size and rate. The labels of scalable windows form a Π⁰₁-complete set.
+- **Theorem D (one dimension).** On rings of L sites, under independent single-qubit depolarization after every elementary layer, one translation-invariant, time-periodic circuit has the same undecidable dichotomy: on nonhalting windows the fidelity guarantee lasts at least ⌊c₁L⌋ elementary layers above a computable size threshold; on halting windows every encoding forgets after a time independent of size and rate. The labels of scalable windows form a Π⁰₁-complete set. The implementation lemmas of the two classical lanes on rings are proved in the finite-machine supplement (`supplement/`).
 - **Corollary 1.1 (a one-dimensional memory).** Without rate selection, the same construction is a translation-invariant, time-periodic memory on rings in which every wire, including all classical control, is noisy: from an initialized classical hierarchy it keeps Bell fidelity at least 15/16 for at least ⌊c_m L⌋ elementary layers, for all sufficiently large L, at every rate up to a fixed rational threshold. Dünnweber, Styliaris and Trivedi raised the one-dimensional case as open.
 - **Corollaries 1.2 and 1.3.** Both kinds of window accumulate at zero, ruling out a positive noise threshold. For each circuit, the labels with unbounded optimal lifetime at every rate in the window form a Π⁰₁-complete set. The corresponding decision problem on rational rates in the windows is undecidable.
 - **Appendix E.** A separate four-dimensional circuit under single-qubit depolarization has a reserved exponential-storage window and a tail family on which linear storage versus forgetting is undecidable.
@@ -25,6 +25,7 @@ On halting windows the forgetting time is uniform in lattice size and rate for a
 - `paper/` contains the manuscript PDF, the LaTeX source, figures, references and the abstract.
 - `lean/` contains the Lean 4 library, its 14 frozen statements in `Challenge.lean`, the proof imports and axiom checks in `Solution.lean`, and the verification evidence.
 - `lean-1d/` contains the second Lean development, for the one-dimensional construction and its classical inputs: its frozen statement file with 54 statements, the proofs, build and check scripts, and the comparator and kernel-replay evidence.
+- `supplement/` is the finite-machine supplement of the ring construction, new in version 3.2.0. It lists the two classical lanes used on rings, the low-bit structural evaluator R1 (44,253 rows, with the hardwired literal U(1)) and the selector evaluator R2 (44,390 rows) with its 1,618-state table V and its receiver, proves their implementation lemmas by written arguments in `supplement/proofs/`, and contains the Node.js programs that regenerate the listings and test them. [supplement/README.txt](supplement/README.txt) says what each file contains and how to run the programs.
 - `SHA256SUMS` lists the SHA-256 digest of each distributed file except the checksum list itself. Verify it from the archive root with `sha256sum -c SHA256SUMS`.
 
 ## Build the paper
@@ -38,6 +39,17 @@ pdflatex main.tex
 ```
 
 Appendix H gives the entry points for reconstructing the circuits, rate windows, encoders, decoders and exact fidelity queries. The tested engine is MiKTeX-pdfTeX 4.23 (MiKTeX 25.12).
+
+## Run the supplement programs
+
+From `supplement/` (Node.js 24, no packages), one of
+
+```sh
+powershell -ExecutionPolicy Bypass -File run-checks.ps1
+sh run-checks.sh
+```
+
+Both regenerate the listings, stop unless every regenerated file is byte-identical to the shipped one, and then run every program, one Node.js process at a time; each step writes `results/<step>.log`. The full run takes roughly a quarter of an hour, most of it in the mutation campaigns (`-SkipMutations` or `--skip-mutations` omits them). `python proofs/rom-alignment.py` (Python 3, standard library) aligns the R1 listing with the version 7.0.0 evaluator.
 
 ## Build and check the Lean library
 
@@ -75,6 +87,15 @@ Run `lake env lean -j1 -M5000` with each copy’s filename and compare the print
 
 From `lean-1d/`, with the same toolchain and Mathlib commit, run `lake exe cache get`, `lake build` and `lake comparator --config comparator.json`, or `scripts/check.sh` for the full chain (comparator, axiom audit and two independent kernel replays). The comparator and two independent kernel checkers accept all 54 frozen statements, and the 79 audited declarations use no axioms beyond `propext`, `Classical.choice` and `Quot.sound`. [Scope, statement-by-statement comparison and evidence](lean-1d/README.md)
 
+## Changes in version 3.2.0
+
+- The archive now includes the finite-machine supplement of the ring construction (`supplement/`): the listings of the two classical machines that the ring construction runs (R1 and R2), the written proofs of their implementation lemmas, and programs that regenerate and test the listings.
+- The ring sections now cite version 7.0.0 of the noise-diagram paper (10.5281/zenodo.24775399), with its numbering, in place of version 2.0.0.
+- Both machines are now given explicitly. The structural machine runs the listed universal machine on input 1, which never halts. The selector uses the listed table V, an explicit tuple of constants and the bin offset n_bin = 10^6, and only sufficiently late selector bins (Lemma 14.1).
+- On halting labels, the cut and ascent of the classical construction are applied at the rank where the simulated machine halts, K_halt = m+1+τ_V(m), and the finite list of tests runs through any larger rank (Lemma 17.1 and Section 15).
+- Three lemma statements change: Lemma 12.5 now uses the listed literal U(1) as its never-halting input, Lemma 14.1 now states the explicit selector tuple and the restriction to sufficiently late bins, and Lemma 15.1 states the existence of an integer J_pad, fixed last. Theorems A, B, C and D and Corollaries 1.1–1.3 are unchanged in statement.
+- Version 3.1.0 is [10.5281/zenodo.24431439](https://doi.org/10.5281/zenodo.24431439) and arXiv:2611.29134.
+
 ## Changes in version 3.1.0
 
 - The presentation was revised for the arXiv edition after version 3.0.0, with the mathematics unchanged: Section 1.3 adds an overview of the ring construction with Figure 4, Table 9 gives the terminology used on rings, Sections 12, 13, 14, 16 and 17 add proof-idea paragraphs, and the new Section 20 describes how the work was done.
@@ -93,6 +114,6 @@ From `lean-1d/`, with the same toolchain and Mathlib commit, run `lake exe cache
 
 ## Citation and license
 
-Douglas, Seth, and Nidhal Mghirbi (2026). *Undecidable quantum storage: no algorithm can tell from the noise rate whether a fixed circuit remembers*. Version 3.1.0. [Archive DOI](https://doi.org/10.5281/zenodo.24254845) · [Citation metadata](CITATION.cff)
+Douglas, Seth, and Nidhal Mghirbi (2026). *Undecidable quantum storage: no algorithm can tell from the noise rate whether a fixed circuit remembers*. Version 3.2.0. [Archive DOI](https://doi.org/10.5281/zenodo.24254845) · [Citation metadata](CITATION.cff)
 
-Paper and documentation are licensed under CC BY 4.0. The Lean sources are available under the MIT License or Apache License 2.0, at your option. [Licensing details](RIGHTS.md)
+Paper, documentation and the text of the supplement are licensed under CC BY 4.0. The Lean sources and the supplement programs are available under the MIT License or Apache License 2.0, at your option. [Licensing details](RIGHTS.md)

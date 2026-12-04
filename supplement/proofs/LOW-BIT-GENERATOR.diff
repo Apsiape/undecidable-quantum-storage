@@ -1,0 +1,168 @@
+--- v7/compact-evaluator.mjs
++++ machines/compact-evaluator.mjs
+@@ -224,10 +224,10 @@
+       m.test(p.left, label('letter'), label('end'));
+       m.mark(label('letter'));
+       sample(input);
+-      requireZero(p.word, failure, label('checkTag'));
+-      ifCode(p.tag, 2, label('shift'), label('nonzero'));
++      requireEqual(p.tag, 2, failure, label('checkDigit'));
++      m.test(p.word, label('nonzero'), label('shift'));
+       m.mark(label('nonzero'));
+-      requireEqual(p.tag, 3, failure, label('addBit'));
++      requireEqual(p.word, 1, failure, label('addBit'));
+       or(dest, dest, p.mask);
+       m.mark(label('shift'));
+       m.word('SHL', p.mask, p.mask);
+@@ -260,8 +260,8 @@
+       m.mark(label('read'));
+       m.copy(p.ptr, g.start);
+       sample(input);
+-      requireZero(p.word, label('fail'), label('checkLive'));
+-      requireEqual(p.tag, 3, label('fail'), label('readFields'));
++      requireEqual(p.tag, 2, label('fail'), label('checkLive'));
++      requireEqual(p.word, 1, label('fail'), label('readFields'));
+       for (const field of shape) {
+         const encoded = fields[field.id];
+         if (field.type === 'scalar') {
+@@ -307,8 +307,7 @@
+       m.test(p.left, label('write'), label('end'));
+       m.mark(label('write'));
+       and(p.tag, p.word, k.one);
+-      add(p.tag, p.tag, k.two);
+-      putTag(p.tag, k.zero);
++      putTag(k.two, p.tag);
+       m.word('SHR', p.word, p.word);
+       sub(p.left, p.left, k.one);
+       m.go(label('loop'));
+@@ -500,15 +499,18 @@
+         add(stencil.position, g.P0, g.P0);
+         add(stencil.position, stencil.position, c.offset);
+         neutralType(stencil.position, stencil.type);
++        // At a represented site the letter's word itself occupies two halves.
++        eq(p.test, letter[0], stencil.type);
++        not(dst, p.test);
+         eq(stencil.test, stencil.type, k.two);
+         m.branch(stencil.test, () => {
+-          type(p.test, letter[0], 2);
+-          type(stencil.test, letter[0], 3);
+-          or(p.test, p.test, stencil.test);
+-        }, () => eq(p.test, letter[0], stencil.type));
+-        not(dst, p.test);
+-        lt(p.test, stencil.type, consts.four);
+-        m.branch(p.test, () => {
++          lt(p.test, letter[1], k.two);
++          not(p.test, p.test);
++          or(p.test, p.test, letter[2]);
++          m.branch(p.test, () => m.set(dst, 1));
++        });
++        eq(stencil.test, stencil.type, k.one);
++        m.branch(stencil.test, () => {
+           or(p.test, letter[1], letter[2]);
+           m.branch(p.test, () => m.set(dst, 1));
+         });
+@@ -687,8 +689,7 @@
+ 
+   m.mark('serialize');
+   m.copy(p.ptr, g.start);
+-  m.set(p.tag, 3);
+-  putTag(p.tag, k.zero);
++  putTag(k.two, k.one);
+   for (const field of shape) {
+     const parts = result[field.id];
+     if (field.type === 'scalar') writeBits(parts[0], widthName[field.size] ?? 1);
+--- v7/packet-machine.mjs
++++ machines/packet-machine.mjs
+@@ -9,7 +9,6 @@
+ const pad = () => [tags.pad, 0n];
+ const bits = x => x === 0n ? 0 : x.toString(2).length;
+ const bi = BigInt;
+-const wideScalar = name => ['tau', 'pi', 'fromLeft', 'fromRight'].includes(name);
+ 
+ export function packetCodec({ P0, T, M, Q, F, K, width, tapeSlots = 8 }) {
+   P0 = bi(P0);
+@@ -34,7 +33,7 @@
+       else shape.push(...Array(f.width).fill('bit'));
+     }
+   }
+-  const neutralBody = () => shape.map(type => [type === 'bit' ? tags.bit0 : tags[type], 0n]);
++  const neutralBody = () => shape.map(type => [type === 'bit' ? tags.scalar : tags[type], 0n]);
+ 
+   function valid(offset, letter) {
+     if (!Array.isArray(letter) || letter.length !== 2) return false;
+@@ -42,7 +41,7 @@
+     if (typeof word !== 'bigint' || word < 0n || word >= half) return false;
+     if (offset < start || offset >= start + bi(bodyLength)) return tag === tags.pad && word === 0n;
+     const type = shape[Number(offset - start)];
+-    return type === 'bit' ? (tag === tags.bit0 || tag === tags.bit1) && word === 0n : tag === tags[type];
++    return type === 'bit' ? tag === tags.scalar && word <= 1n : tag === tags[type];
+   }
+ 
+   function packBody(state) {
+@@ -51,7 +50,7 @@
+     let ptr = 0;
+     function putBits(x, n) {
+       for (let i = 0; i < n; i++) {
+-        body[ptr++][0] = (x & 1n) === 1n ? tags.bit1 : tags.bit0;
++        body[ptr++][1] = x & 1n;
+         x >>= 1n;
+       }
+     }
+@@ -83,15 +82,21 @@
+     return body;
+   }
+ 
++  function allValid(letters, first) {
++    for (let i = 0; i < letters.length; i++) {
++      if (!valid(first + bi(i), letters[i])) return false;
++    }
++    return true;
++  }
++
+   function unpackBody(body, invalid = false) {
+     if (invalid || body.length !== bodyLength ||
+-        !body.every((letter, i) => valid(start + bi(i), letter))) return { ok: false, value: null };
++        !allValid(body, start)) return { ok: false, value: null };
+     let ptr = 0;
+-    const tag1 = tags.bit1;
+     function getBits(n) {
+       let x = 0n;
+       for (let i = 0; i < n; i++) {
+-        if (body[ptr++][0] === tag1) x |= 1n << bi(i);
++        if (body[ptr++][1] === 1n) x |= 1n << bi(i);
+       }
+       return x;
+     }
+@@ -111,7 +116,8 @@
+           const x = getBits(f.width);
+           if (x >= f.size) return { ok: false, value: null };
+           const numeric = x + f.first;
+-          values.push(wideScalar(f.name) ? numeric : Number(numeric));
++          values.push(f.name === 'tau' || f.name === 'pi' || numeric > BigInt(Number.MAX_SAFE_INTEGER)
++            ? numeric : Number(numeric));
+         } else if (f.type === 'word') {
+           values.push(getWord());
+         } else {
+@@ -134,7 +140,7 @@
+     return Array.from({ length: Number(P0) }, (_, i) => at(body, bi(i)));
+   }
+   function parse(packet) {
+-    if (bi(packet.length) !== P0 || !packet.every((letter, i) => valid(bi(i), letter))) {
++    if (bi(packet.length) !== P0 || !allValid(packet, 0n)) {
+       return { ok: false, value: null };
+     }
+     return unpackBody(packet.slice(Number(start), Number(start) + bodyLength));
+@@ -143,7 +149,7 @@
+     const state = {};
+     for (const f of fields) {
+       const value = f.type === 'word' ? 0n : f.type === 'letter' ? (f.required ? pad() : null)
+-        : wideScalar(f.name) ? 0n : 0;
++        : f.name === 'tau' || f.name === 'pi' ? 0n : 0;
+       state[f.name] = f.repeat ? Array(f.count).fill(value) : value;
+     }
+     return state;
+@@ -151,4 +157,3 @@
+   return { fields, start, valid, bodyLength, packBody, unpackBody, materialize, parse, at,
+     neutralBody, defaultState, half, P0 };
+ }
+-

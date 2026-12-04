@@ -1,0 +1,8 @@
+v7 rows 44390 ; R1 rows 44253 ; non-equal blocks 298
+rows of v7 in non-equal blocks: 598 ; rows of R1 in non-equal blocks: 461
+non-equal blocks by innermost listed R1 region: blocks, R1 rows, v7 rows
+    234     390     390  parse-bits@
+     52       0     156  write-bits@
+      6      36      12  parse-packet@
+      4      33      36  branch@
+      2       2       4  outside every listed region

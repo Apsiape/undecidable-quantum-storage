@@ -1,0 +1,61 @@
+family ROM (decoded) SHA256 920e41c1f1787d29be1c514930966c63e8ce58e781880bede10ab3b7275f07bf
+Exact parser and writer schemas: 46 expanded fields, all 3 input banks, live/dead publication.
+Exact divmod instances (dividend / divisor, count):
+1 left.tau / geometry.H0
+1 left.tau / geometry.d0
+3 decode.mainRemainder / geometry.H0
+3 decode.mainCycle / geometry.growStride
+1 right.tau / geometry.H0
+1 right.tau / geometry.d0
+4 residues.number / geometry.P
+1 center.tau / geometry.H0
+1 center.tau / geometry.d0
+1 geometry.s0 / geometry.d0
+1 decode.other / geometry.q
+1 verifier.delta / literal.epoch
+1 compact.pose.0.address / compact.geometry.P0
+1 compact.pose.1.address / compact.geometry.P0
+1 compact.pose.2.address / compact.geometry.P0
+3 dispatch.decode.pc / dispatch.decode.blockRows
+8 compact.tuple.0.tape.flags.value / dispatch.decode.pieces
+24 dispatch.decode.tiny / dispatch.decode.pieces
+8 compact.tuple.1.tape.flags.value / dispatch.decode.pieces
+8 compact.tuple.2.tape.flags.value / dispatch.decode.pieces
+1 compact.tuple.1.tape.flags.value / compact.repetition.cap
+1 compact.repetition.temporary / compact.literal.six
+1 compact.packet.abs / compact.geometry.P0
+All 3 represented head intents reduce to one 4897 row graph.
+Exact outer plan: 37 + 36 P0 + E.
+Receiver local table / three-site delivery cases: 65700
+Receiver rows, work symbols, stride, radius: 573 6700010058831878201165039200817381376 401032432690863239881086 802064865381726479762171
+Host codec wide-counter witness: 9007199254740993 decodes as 9007199254740993
+Reachable halt (U(0) or selector V(1)): {
+  steps: 95,
+  us: 'go.HALT',
+  head: 0,
+  ch: '@',
+  next: 'HALT',
+  write: '@',
+  dx: 0
+}
+Exact increment at 2^53: 9007199254740993
+Exact preamble: every literal, latch, SEARCH/LOCKED/halt branch and quotation-copy row.
+All fetches agree: 44390 rows, 694 blocks.
+Complete 4897-row represented intent matched: fetch, 14 opcodes, 12 ALUs, operands, effects, reject.
+Exact ordinary-position projections and all 53 transaction cases through the final dispatch.
+Structural ROM reduced to 475 word/control operations; IR SHA256 9cedd4a842d9b52bd61e0e7fe19b81d171172ba9195f11bf1f7b869b3739a552
+Exhaustive program partition [2..2, 3..3330, 3331..3831, 3832..7960, 7961..12089, 12090..16218, 16219..16219, 16220..16645, 16646..38745, 38746..41808, 41809..44388, 44389..44391]
+Receiver expanded instruction-site upper bound: 185 <= 256
+Geometry registers, over every path of the executing program (44369 reachable rows): of 8916 stationary-track writers, only the 42 GEOMETRY rows of the preamble (3331-3414) can write a geometry register, register i receiving literal i; the one writer at an unknown offset is the quote copy (3829, cells quoteBase+i); all 380 geometry-register reads, and the 3 stationary reads at unknown offsets (22767, 27664, 32561), follow the preamble loads on every path.
+Geometry literals at toy w=12 (whole-evaluator tests): all 42 equal their formulas, in the generator and in the tape machine.
+Geometry literals at paper form w=128: all 42 equal their formulas, in the generator and in the tape machine.
+Geometry literals at paper form w=1000: all 42 equal their formulas, in the generator and in the tape machine.
+Geometry literals at paper form w=2000: all 42 equal their formulas, in the generator and in the tape machine.
+Geometry literal assertion: 474 name-by-name comparisons with the formulas of GEOMETRY-LITERALS.md, 0 differences.
+Structural semantic cases by word width { '32': 59616, '128': 59400, '8192': 42840 }
+Operations never executed [ 754, 1344, 3011 ] branches missing an arm [ 752, 1342, 3009 ]
+Exhaustive small grid: 12192 ages x 32 addresses x 3 roles = 1170432; other fields fixed functions of age/address.
+All comparisons above hold.
+family 107 initialized executions; 24680 different executed PCs.
+family random {"n":2048,"local":1359,"whole":523,"either":1490,"unclassified":558}
+family hand {"n":21,"local":0,"whole":21,"either":21,"unclassified":0}

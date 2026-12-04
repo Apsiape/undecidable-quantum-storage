@@ -1,0 +1,44 @@
+{
+  "format":"packet layout v1",
+  "source":"Sections 3.1 and 3.3 of the paper",
+  "liveDiscriminant":1,
+  "packetTags":{"pad":1,"bit0":2,"bit1":3,"low":4,"high":5},
+  "wordTape":{
+    "choice":"The final evaluator has Q head marks, F auxiliary symbols, S=8 tape words, and K=9 parameter words.",
+    "headWords":["a","b","r"],
+    "words":["tape.in0","tape.in1","tape.in2","tape.out","tape.a","tape.b","tape.r","tape.work"],
+    "scalarNames":["tape.head","tape.flags"]
+  },
+  "fields":[
+    {"name":"tau","type":"scalar","size":"T"},
+    {"name":"pi","type":"scalar","size":"16*P0","first":"-11*P/10"},
+    {"name":"X","type":"letter","required":true},
+    {"name":"cn","type":"scalar","size":"2"},
+    {"name":"temp","type":"scalar","size":"2"},
+    {"name":"inputs","type":"letter","repeat":3},
+    {"name":"outputs","type":"letter","repeat":3},
+    {"name":"mail","type":"letter","repeat":2},
+    {"name":"Y","type":"letter"},
+    {"name":"validationLetter","type":"letter","repeat":2},
+    {"name":"validationBit","type":"scalar","size":"2","repeat":2},
+    {"name":"invalid","type":"scalar","size":"2"},
+    {"name":"tape.head","type":"scalar","size":"Q"},
+    {"name":"tape.flags","type":"scalar","size":"F"},
+    {"name":"tape.words","type":"word","repeat":"S"},
+    {"name":"external","type":"word","repeat":3},
+    {"name":"parameter","type":"word","repeat":"K"},
+    {"name":"active","type":"scalar","size":"2"},
+    {"name":"rightLane","type":"scalar","size":"2"},
+    {"name":"leftLane","type":"scalar","size":"2"},
+    {"name":"fromLeft","type":"scalar","size":"M+1"},
+    {"name":"fromRight","type":"scalar","size":"M+1"}
+  ],
+  "rules":{
+    "bounded":"Integers are unsigned after subtracting first, little endian, padded to bitlength(size-1). Reject codes greater than or equal to size. Encode 0 and 1 by their scalar tags with zero word.",
+    "letter":"Encode tag code in three scalar bits, then two typed half words. Code zero is message-empty and both halves must be zero. A required letter is never empty in a live packet. Codes 1 to 5 carry an arbitrary word.",
+    "word":"One low slot and one high slot, tagged separately. Each payload is exactly one child word. Slot type also comes from its fixed position in the declared layout.",
+    "dead":"The neutral packet is all live in the packet alphabet with a dead discriminant, every remaining scalar position zero, and every half word zero. A dead writer outputs message-empty at every offset. Both parse to D.",
+    "position":"Pack at floor((P0-bodyLength)/2). Reserve a live zero Pad tag at every outside offset, including both endpoints.",
+    "validation":"Local slot validity checks word size and expected tag types. Complete compact decoding also checks discriminant, scalar bounds, empty-letter canonicality and the exact dead body."
+  }
+}

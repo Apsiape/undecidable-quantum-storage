@@ -1,0 +1,4 @@
+PASS compiled receiver rows reproduce the trial table and all targets exist (1354 assertions)
+PASS receiver bin decision, stripe parity and exact range on full head runs (355 assertions)
+PASS launch literal, exact out-and-back cadence, and first-site overflow (25 assertions)
+PASS synchronous wall, CLEAN, RUN and display integration (6 assertions)

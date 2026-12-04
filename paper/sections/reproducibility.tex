@@ -1,6 +1,6 @@
 \needspace{6\baselineskip}
 \section{Reproducibility}\label{app:reproducibility}
-Archive and Lean sources:
+Archive, Lean sources and finite-machine supplement:
 \href{https://doi.org/10.5281/zenodo.24254845}{doi:10.5281/zenodo.24254845}.
 
 Fix the universal machine and compiler of Sections~\ref{intro:question} and~\ref{s:model}
@@ -44,6 +44,5 @@ Proposition~\ref{a:rational}, the six-dimensional adaptation in
 Proposition~\ref{v:certification}(ii) and, on rings, the calculation in
 Section~\ref{q1:effective}.
 
-These reconstructions are algorithms specified in the paper. The archive
-provides no programs other than the Lean developments of
-Appendix~\ref{app:lean}.
+These reconstructions are algorithms specified in the paper. Besides the Lean developments of
+Appendix~\ref{app:lean}, the archive contains, from version~3.2.0 on, the finite-machine supplement of the ring construction in its directory \texttt{supplement/}: the listings of the low-bit structural lane R1 and of the selector lane R2 with the table \(V\), the written proofs of their implementation lemmas, and Node.js programs that regenerate the listings and test them. Its file \texttt{README.txt} says how to run them.

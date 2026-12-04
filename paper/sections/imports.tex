@@ -1,5 +1,5 @@
 \section{Imported mathematical results}\label{app:imports}
-Table~\ref{tab:imports} specifies the Douglas--Mghirbi preprint inputs of the higher-dimensional constructions and their versions: version~1.4.0 of the classical noise diagram \cite{DMNoise2026}, \cite{DMPhase2026} and \cite{DMFixed2026}. Section~\ref{app:imports-1d} lists the inputs used on rings, from version~2.0.0 of the same noise-diagram preprint \cite{DMNoise1D2026}. These preprints do not use any result proved here. Each archive contains the corresponding paper's PDF. The other imported results are listed below with their source editions.
+Table~\ref{tab:imports} specifies the Douglas--Mghirbi preprint inputs of the higher-dimensional constructions and their versions: version~1.4.0 of the classical noise diagram \cite{DMNoise2026}, \cite{DMPhase2026} and \cite{DMFixed2026}. Section~\ref{app:imports-1d} lists the inputs used on rings, from version~7.0.0 of the same noise-diagram preprint \cite{DMNoise1D2026}. These preprints do not use any result proved here. Each archive contains the corresponding paper's PDF. The other imported results are listed below with their source editions.
 
 \begin{table}[!htbp]
 \caption{Source statements and proofs used in the construction.}\label{tab:imports}
@@ -18,8 +18,8 @@ The finite chart cover in Section~\ref{c:chart} uses the northeast-deterministic
 Lemma~\ref{f4:raw} applies the contour existence theorem of \cite[Theorem~22]{SST2026} to the three paired-box types. The source's Definitions~15\nobreakdash--17 and~20\nobreakdash--21 specify the graphs and their embeddings, (2.14) defines the associated monotone automaton, and Lemma~13 identifies the unique trajectory as the maximal one. The proof uses the finite explanation graph from Proposition~31 and Theorem~33, the zero-sum identity of Lemma~41 and the edge counts from the proofs of Lemmas~38 and~40. The locators use the journal numbering and also apply to \href{https://arxiv.org/abs/2202.10999v3}{arXiv:2202.10999v3}. For the marked spanning tree it uses \mbox{\cite[Definition~2.4, Lemma~2.5 and Theorem~2 (Tree Separator)]{Gacs2021}}, \href{https://arxiv.org/abs/2105.05968v1}{arXiv:2105.05968v1}, to extract a bounded-size subtree with many original sink marks.
 
 \subsection{One-dimensional classical inputs}\label{app:imports-1d}
-The one-dimensional construction uses version~2.0.0 of
-\cite{DMNoise1D2026}, with the numbering of that version.
+The one-dimensional construction uses version~7.0.0 of
+\cite{DMNoise1D2026}, with the numbering of that version. Section~6.7 and its supplement prove the original native claims. For the low-bit R1 and the valuation-machine R2 use the proofs and executable tests in the finite-machine supplement of this paper. That supplement is the directory \texttt{supplement/} of this paper's archive (Appendix~\ref{app:reproducibility}).
 Definition~\ref*{cl:def:sparse} and the paragraph preceding it give sparsity and
 the convention that restricted error sets are empty outside the restriction.
 Lemma~\ref*{cl:lem:sparse-witness} supplies only the deterministic mesh
@@ -35,7 +35,7 @@ Proposition~\ref*{cl:prop:organization},
 Definition~\ref*{cl:def:observations} and its lookahead bound,
 Lemmas~\ref*{cl:lem:endpoint} and~\ref*{cl:lem:two-period},
 the clean identity of Lemma~\ref*{cl:lem:clean}, and the boundary
-construction in the proof of Lemma~\ref*{cl:lem:past}.
+construction in the proof of Lemma~\ref*{cl:lem:past}. Apply the clean identity on an aligned, fully occupied ordinary child row with true operands and an unhalted child rule. For R1 this holds at every rank; for R2 use the homogeneous unhalted ranks in the clean unfolding, the separately protected SEARCH comparison below lock, and the cut at the least halted rank. For the initialized comparison cover every queried site, translated grid, residue and read lane by the buffered tests of Lemmas~\ref*{cl:lem:past} and~\ref*{cl:lem:clock-witness}.
 In the structural comparison the two-period tests have an empty top
 exception, positive served inputs in the specified common tribe and
 live prescribed outputs. The proof of

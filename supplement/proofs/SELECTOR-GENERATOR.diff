@@ -1,0 +1,80 @@
+--- v7/compact-evaluator.mjs
++++ machines/selector/compact-evaluator.mjs
+@@ -1,11 +1,11 @@
+ import { readFileSync, writeFileSync } from 'node:fs';
+ import { pathToFileURL } from 'node:url';
+-import { emitRepresentedHeadUpdate } from './represented-tape.mjs';
+-import { repetitionPlan } from './native-machine.mjs';
++import { emitRepresentedHeadUpdate } from '../represented-tape.mjs';
++import { repetitionPlan } from '../native-machine.mjs';
+ import { loadListing, packetCodec } from './packet-machine.mjs';
+-import { geometryRegisters, structuralOps, structuralProgram } from './structural-tape.mjs';
+-import { ISA, makeTapeMachine, rowBytes, tapeInterval } from './typed-tape.mjs';
+-import { loadUniversalTable } from './universal-machine.mjs';
++import { geometryRegisters, structuralOps, structuralProgram } from '../structural-tape.mjs';
++import { ISA, makeTapeMachine, rowBytes, tapeInterval } from '../typed-tape.mjs';
++import { loadUniversalTable } from './v-machine.mjs';
+ 
+ const D = 7, A = 4, B = 5, R = 6;
+ const format = loadListing('serializer');
+--- v7/packet-machine.mjs
++++ machines/selector/packet-machine.mjs
+@@ -9,7 +9,6 @@
+ const pad = () => [tags.pad, 0n];
+ const bits = x => x === 0n ? 0 : x.toString(2).length;
+ const bi = BigInt;
+-const wideScalar = name => ['tau', 'pi', 'fromLeft', 'fromRight'].includes(name);
+ 
+ export function packetCodec({ P0, T, M, Q, F, K, width, tapeSlots = 8 }) {
+   P0 = bi(P0);
+@@ -83,9 +82,16 @@
+     return body;
+   }
+ 
++  function allValid(letters, first) {
++    for (let i = 0; i < letters.length; i++) {
++      if (!valid(first + bi(i), letters[i])) return false;
++    }
++    return true;
++  }
++
+   function unpackBody(body, invalid = false) {
+     if (invalid || body.length !== bodyLength ||
+-        !body.every((letter, i) => valid(start + bi(i), letter))) return { ok: false, value: null };
++        !allValid(body, start)) return { ok: false, value: null };
+     let ptr = 0;
+     const tag1 = tags.bit1;
+     function getBits(n) {
+@@ -111,7 +117,8 @@
+           const x = getBits(f.width);
+           if (x >= f.size) return { ok: false, value: null };
+           const numeric = x + f.first;
+-          values.push(wideScalar(f.name) ? numeric : Number(numeric));
++          values.push(f.name === 'tau' || f.name === 'pi' || numeric > BigInt(Number.MAX_SAFE_INTEGER)
++            ? numeric : Number(numeric));
+         } else if (f.type === 'word') {
+           values.push(getWord());
+         } else {
+@@ -134,7 +141,7 @@
+     return Array.from({ length: Number(P0) }, (_, i) => at(body, bi(i)));
+   }
+   function parse(packet) {
+-    if (bi(packet.length) !== P0 || !packet.every((letter, i) => valid(bi(i), letter))) {
++    if (bi(packet.length) !== P0 || !allValid(packet, 0n)) {
+       return { ok: false, value: null };
+     }
+     return unpackBody(packet.slice(Number(start), Number(start) + bodyLength));
+@@ -143,7 +150,7 @@
+     const state = {};
+     for (const f of fields) {
+       const value = f.type === 'word' ? 0n : f.type === 'letter' ? (f.required ? pad() : null)
+-        : wideScalar(f.name) ? 0n : 0;
++        : f.name === 'tau' || f.name === 'pi' ? 0n : 0;
+       state[f.name] = f.repeat ? Array(f.count).fill(value) : value;
+     }
+     return state;
+@@ -151,4 +158,3 @@
+   return { fields, start, valid, bodyLength, packBody, unpackBody, materialize, parse, at,
+     neutralBody, defaultState, half, P0 };
+ }
+-

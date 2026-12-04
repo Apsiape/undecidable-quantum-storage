@@ -1,0 +1,32 @@
+{
+  "format": "compact evaluator manifest v2",
+  "source": [
+    "Section 3 of the paper",
+    "Appendix A.1 of the paper"
+  ],
+  "program": "compact-evaluator.json",
+  "quote": "compact-quote.hex",
+  "nativeOpcodes": "typed-tape.json",
+  "universalMachine": "U.json",
+  "packetLayout": "serializer.json",
+  "scheduledTransactions": "repetition.json",
+  "proof": "../COSTS.md",
+  "dimensions": {
+    "rows": 44390,
+    "headMarks": 44392,
+    "flags": 10368,
+    "tapeWords": 8,
+    "externalWords": 3,
+    "parameterWords": 9,
+    "workspaceCells": 645,
+    "quoteBytes": 710240,
+    "quoteBlocks": 694
+  },
+  "entry": 2,
+  "quotePreamble": "Clear the auxiliary flags in the disjoint quotation area and reconstruct 694 successive 64-row work words from the immutable quotation; represented dispatch reads and decodes the reconstructed words.",
+  "guard": "Read the actual latches, promote them and return dead if the promoted literal is halted before inspecting any represented packet.",
+  "validation": "Validate pad positions in parallel before EVAL. EVAL checks the compact tagged body, bounds and canonical empty letters independently.",
+  "dispatch": "Compute from three old represented tuples. Arbitrate tape requests stationary, from left, from right. An arrival replaces the three moving words after the source's local writes.",
+  "wordWidth": "At least max(8192, 2*w+8) in a deployed rank-zero alphabet; double at successive ranks."
+}
+

@@ -1,0 +1,1 @@
+U on unary input 1: 1200 instruction boundaries after the first, 19286423 transitions; at boundary i the registers are N = 1, X = i, all others 0, head at the origin; no HALT.

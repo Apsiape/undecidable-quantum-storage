@@ -1,0 +1,61 @@
+{
+  "format": "guarded commands v1",
+  "source": "Sections 3.1 and 3.2 of the paper",
+  "conventions": {
+    "positions": ["l", "c", "r"],
+    "dead": null,
+    "reads": "All guards and assignments read the old triple and decoded old-clock instruction.",
+    "priority": "First matching guard for a routine. Patch fields are simultaneous. A dead proposal has no scratch."
+  },
+  "routines": {
+    "grade": [
+      [["or", ["eq","$left",null], ["eq","$right",null]], 0],
+      [["ne","$left.tau","$right.tau"], 0],
+      [["ne",["mod",["sub","$right.pi","$left.pi"],"$P"],1], 0],
+      [["eq","$right.pi",["add","$left.pi",1]], 2],
+      [["and",["gt",["mul",2,"$left.pi"],"$P"],["lt",["mul",2,"$right.pi"],"$P"]], 1],
+      [true, 0]
+    ],
+    "structural": [
+      [["eq","$mode","halted"],"dead"],
+      [["eq","$c",null],"birth"],
+      [["eq","$op","purge_init"],{"cn":1}],
+      [["and",["eq","$op","purge_propagate"],["or",["lt","$gl",2],["eq","$l.cn",0]]],{"cn":0}],
+      [["and",["eq","$op","purge_kill"],["eq","$c.cn",0],["lt","$gr",2]],"dead"],
+      [["eq","$op","temp_reset"],{"temp":0}],
+      [["and",["eq","$op","retire"],["eq","$c.temp",1],["or",["and",["eq","$gl",0],["ne","$c.pi",0]],["and",["eq","$gr",0],["ne","$c.pi",["sub","$P",1]]]]],"dead"],
+      [["and",["eq","$op","withdraw"],["or",["and",["lt","$c.pi",0],["eq","$gl",0]],["and",["ge","$c.pi","$P"],["eq","$gr",0]]]],"dead"],
+      [["and",["eq","$op","shrink"],["or",["and",["eq","$gl",0],["gt","$c.pi",["mul",3,"$i","$A"]]],["and",["eq","$gr",0],["gt",["sub",["sub","$P",1],"$c.pi"],["mul",3,"$i","$A"]]]]],"dead"],
+      [true,{}]
+    ],
+    "bid": [
+      [["or",["eq","$donor",null],["and",["ne","$other",null],["ne","$donor.tau","$other.tau"]]],false],
+      [["or",["lt","$proposed","$piMin"],["ge","$proposed","$piEnd"]],false],
+      [["eq","$bidOp","provisional"],["or","$bidGrow",["and",["ge","$proposed",0],["lt","$proposed","$P"]]]],
+      [["eq","$bidOp","attack"],["or",["lt","$proposed",0],["ge","$proposed","$P"]]],
+      [true,false]
+    ],
+    "incumbent_advance": [
+      [true,{"tau":["mod",["add","$c.tau",1],"$T"],"pi":["if",["and","$grow",["ne","$c.tau",["sub","$s0",1]]],"$c.pi",["mod","$c.pi","$P"]]}]
+    ],
+    "birth_fields": [
+      [true,{"tau":["mod",["add","$donor.tau",1],"$T"],"pi":["if","$bidGrow","$proposed",["mod","$proposed","$P"]],"temp":["if",["eq","$bidOp","provisional"],1,0]}]
+    ]
+  },
+  "schedule": {
+    "fine": [["purge_init","1"],["purge_propagate","q"],["purge_kill","q"],["elementary","1"]],
+    "handle": [["temp_reset","1"],["provisional","B"],["retire","B"],["idle","2*A+2-2*B"],["main","1"]],
+    "main": [
+      {"count":"G", "repeat":[["attack","2*v"],["withdraw","v"]]},
+      {"count":"J0", "repeat":[["idle","q-1"],["shrink:0","1"]]},
+      {"count":"2*P", "repeat":[["idle","q-1"],["shrink:1","1"]]},
+      {"count":"2*P", "repeat":[["idle","q-1"],["shrink:2","1"]]},
+      {"count":"1", "repeat":[["idle","4*w^6"],["repetition:0","C"],["idle","P"],["repetition:1","C"],["idle","P"],["repetition:2","C"],["idle","4*w^6+9"],["ballot","1"]]}
+    ]
+  },
+  "external": {
+    "birth": "If c is D, try left then right. Derive bid instruction and Grow mode from the donor old clock, and apply birth_fields. Read the neutral packet at the proposed within-fifth offset with all other scratch default.",
+    "fine_verifier": "Apply verifier track rule on surviving old live sites using old inputs. A final ballot reads old active and has priority.",
+    "program": "On main repetition cycles, read repetition.json only on elementary Main ticks. The typed tape EVAL uses compact-quote.hex and the stated movement policy."
+  }
+}

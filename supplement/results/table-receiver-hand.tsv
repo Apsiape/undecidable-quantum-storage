@@ -1,0 +1,8 @@
+fault	row	field	old	new	killed
+publish wrong stripe	@publish_152	action	"publish1"	"publish0"	1
+invert reference	@read_ref_138	targets	["@home_484","@home_485"]	["@home_485","@home_484"]	1
+lose parity flip	@flip_135	a	"parity"	"seen"	1
+suppress new anchor	@imm_146	digit	1	0	1
+forget reference one	@imm_139	digit	1	0	1
+wrong second offset bit	c2	bit	1	0	1
+premature return from launch	c1	next	"c2"	"c_ret"	1

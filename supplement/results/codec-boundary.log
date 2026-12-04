@@ -1,0 +1,2 @@
+machines: shipped reader rejects a hole in the pad and a hole in a live body; dense live, neutral and explicit-null controls unchanged; the earlier every() form accepts the pad hole and throws on the body hole
+machines/selector: shipped reader rejects a hole in the pad and a hole in a live body; dense live, neutral and explicit-null controls unchanged; the earlier every() form accepts the pad hole and throws on the body hole

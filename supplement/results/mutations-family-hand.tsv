@@ -1,0 +1,22 @@
+pc	k	old	v	description	local	whole
+3510	next	44389	3511	Suppress already-halted guard		old halted valid triple / liveness
+3674	next	44389	3675	Suppress newly-halted guard		step into halt / liveness
+3688	alu	AND	OR	Preserve old bit on a write		right move crosses seam / body offset 178
+3604	immediate	1	0	Read blank even on an input stroke		plan-35 / body offset 176
+3819	alu	ZERO	COPY	Disable seam carry on rightward head motion		right move crosses seam / body offset 175
+3798	next	3799	3800	Move left even at cell zero		left move clamps / body offset 174
+3815	alu	SHL	COPY	Do not shift a right-moving head		right move crosses seam / body offset 174
+7967	next	12080	7968	Ignore gathered bad bit		gathered rejection / liveness
+7998	zero	12080	7999	Treat invalid discriminant as live		noncanonical dead / liveness
+8302	zero	12080	8303	Allow required X to be empty		bad required tag 0 / liveness
+8242	zero	12080	8243	Accept reserved inner tag		bad required tag 7 / liveness
+8610	next	12080	8611	Accept nonzero payload of empty input		empty carries half 1 / liveness
+12078	immediate	1	0	Remove successful parser commit		legal tuple / liveness
+44390	immediate	0	1	Dead writer publishes live		missing center / liveness
+44387	immediate	1	0	Live writer publishes empty		legal tuple / liveness
+3086	alu	LT	EQ	Drop verifier threshold at reset		reset at two / body offset 186
+3329	alu	OR	COPY	Keep only the old active bit at last shift		final shift / body offset 186
+7975	immediate	1	0	Alias left and central input tag ports		left discriminant wrong tag / liveness
+41809	immediate	135	75	Use out-of-body start at publication		legal tuple / liveness
+2	next	3331	3333	Skip first geometry load		legal tuple / liveness
+3688	alu	AND	XOR	Toggle other bits when clearing the old symbol plane		right move crosses seam / body offset 178

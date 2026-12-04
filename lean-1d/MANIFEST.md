@@ -12,7 +12,7 @@ Lean library for the one-dimensional sparsity estimates of [N] (Douglas and Mghi
 | `Flagship1D/Stage2.lean` | `8e3ecba2f450d7ebb1cd2869f9ae7e60c67d76ab9b7bdb6d72eb340af59800b6` |
 | `Flagship1D/Stage3.lean` | `62c7265f3ef602d8dc7de7eeb96cc9e945d90876d7f82bed38c97f3725f21c44` |
 | `Flagship1D/Stage4.lean` | `1c45efb893aace01ceae06538b9ae19c089f4c87eacbdf42623711b22ac8c543` |
-| `README.md` | `ead305ba5d1bfcc9a18cc60e1f11f1d78a972b9215566df15d07119976eb8f17` |
+| `README.md` | `0428fb223ecb677b36549c4e74e0b931355bc69bd34d27526eb5daf627548748` |
 | `comparator.json` | `8f4a6090712c7721e0842fe661152117054f423110d8c3107e312d01b2872dff` |
 | `evidence/AxiomAudit.log` | `1580160c6ede21a7ce93d393659cdd8fcaa15f8fbb54cc755477c080ee0998b3` |
 | `evidence/Build.receipt.json` | `7eb84e41f523ee3a509053930791f9532386e424603fd69bf4ba3ab66942b9f9` |

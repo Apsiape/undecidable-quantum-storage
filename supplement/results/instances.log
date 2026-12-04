@@ -1,0 +1,4 @@
+Flagship receiver, input U, R2 evaluator, native tables and shared semantics agree. R1 kernel matches every row under result-exit relocation.
+U 7545 transition triples and immutable lookup columns matched.
+V 8090 transition triples and immutable lookup columns matched.
+R1 true base literal is LOCKED U(1).

@@ -2,7 +2,7 @@
 
 These Lean 4 files formalize the finite sparsity and witness-tree estimates shared by two papers:
 
-* Douglas and Mghirbi, *An uncomputable noise diagram on the line and a finite-energy Gibbs diagram on the square lattice*, version 2.0.0, doi:10.5281/zenodo.24352353 (below: **[N]**): Definition 4.1, Lemma 4.2, the tools and raw-flag sum of Lemma 4.6, and 22 parameter inequalities;
+* Douglas and Mghirbi, *An uncomputable noise diagram on the line and a finite-energy Gibbs diagram on the square lattice*, version 2.0.0, doi:10.5281/zenodo.24352353 (below: **[N]**): Definition 4.1, Lemma 4.2, the tools and raw-flag sum of Lemma 4.6, and 22 parameter inequalities. These are the statement numbers of version 2.0.0, from which the formalization was made; in version 7.0.0 the same statements are Definition 8.1 and Lemmas 8.2 and 8.6. The implementation lemmas for the ring listings R1 and R2 are proved by written arguments in the finite-machine supplement (`supplement/`), not in Lean;
 * this paper, **Lemmas 12.1 and 12.2** (restricted witness trees and their probability; the effective radius-moment cutoff), the arithmetic of **Lemma 16.1** with its fidelity inputs supplied as hypotheses, and selected exponent calculations from **Lemmas 14.1 and 14.2**.
 
 All 54 statements are proved with no `sorry` and no axioms beyond `propext`, `Classical.choice` and `Quot.sound`. The official Lean comparator accepts the solution against the frozen challenge.

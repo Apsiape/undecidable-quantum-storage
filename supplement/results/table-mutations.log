@@ -1,0 +1,8 @@
+Flagship receiver, input U, R2 evaluator, native tables and shared semantics agree. R1 kernel matches every row under result-exit relocation.
+U 7545 transition triples and immutable lookup columns matched.
+V 8090 transition triples and immutable lookup columns matched.
+R1 true base literal is LOCKED U(1).
+U 22635 eligible single-field locations { local: 2044, cleanPrefix: 262 } of 2048
+V 24270 eligible single-field locations { local: 2045, cleanPrefix: 212 } of 2048
+receiver 2048 mutants from 1854 locations; 1662 killed; 386 unclassified
+receiver planted functional faults 7 of 7
